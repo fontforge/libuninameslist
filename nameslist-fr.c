@@ -6,26 +6,25 @@
 
 
 /*
-; Date : 2025-10-04, 11:41:38 UTC
+; Date : 2026-11-08, 10:42:31 UTC
 ;
-; Standard Unicode 17.0.0
+; Standard Unicode 18.0.0
 ; Liste des noms des caractères (version en langue française)
 ;
-; Le Consortium Unicode entretient une collaboration étroite
-;	et une liaison officielle avec le groupe de travail qui élabore
-;	la norme internationale ISO/CEI 10646. La version 17.0 du standard Unicode
-;	intègre 4.803 nouveaux caractères (dont 4.316 idéogrammes CJC),
-;	portant le total à 159.801 caractères.
+; Le Consortium Unicode entretient une collaboration étroite et une liaison
+;	officielle avec le groupe de travail qui élabore la norme internationale
+;	ISO/CEI 10646. La version 18.0 du standard Unicode intègre 13.007 nouveaux
+;	caractères, portant le total à 172.808 caractères.
 ;
 ; Le présent fichier peut être utilisé librement. Toutefois, aucune
 ;	modification n’y est autorisée ; toutes les copies doivent être
 ;	rigoureusement identiques au fichier original.
 ;
-; Le Consortium Unicode n’est pas responsable des erreurs ou omissions
-;	dans ce fichier.
+; Le Consortium Unicode n’est pas responsable des erreurs ou omissions dans
+;	ce fichier.
 ;
 ; Version originale (en anglais) de la liste des noms des caractères :
-;	https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt
+;	https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt
 ;
 ; Contributions à la version en langue française :
 ;
@@ -37,6 +36,7 @@
 ;	Marc Lodewijck, Belgique
 ;	Michel Suignard, États-Unis d’Amérique
 ;	François Yergeau, Canada (Québec)
+;
 */
 
 /* Retrieve a pointer to the name of a Unicode codepoint. */
@@ -62,7 +62,7 @@ const char *uniNamesList_annotFR(unsigned long uni) {
 /* Retrieve Nameslist.txt version number. */
 UN_DLL_EXPORT
 const char *uniNamesList_NamesListVersionFR(void) {
-	return( "Nameslist-Version: 17.0" );
+	return( "Nameslist-Version: 18.0" );
 }
 
 
@@ -588,6 +588,7 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x11d00, 0x11d5f, "Gondi de Masaram" },
 	{ 0x11d60, 0x11daf, "Gondi de Gunjala" },
 	{ 0x11db0, 0x11def, "Tolong siki" },
+	{ 0x11df0, 0x11dff, "Supplément bengali" },
 	{ 0x11ee0, 0x11eff, "Macassar" },
 	{ 0x11f00, 0x11f5f, "Kawi" },
 	{ 0x11fb0, 0x11fbf, "Supplément lissou" },
@@ -595,6 +596,7 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x12000, 0x123ff, "Cunéiforme" },
 	{ 0x12400, 0x1247f, "Ponctuation et nombres cunéiformes" },
 	{ 0x12480, 0x1254f, "Cunéiforme proto-dynastique" },
+	{ 0x12550, 0x1268f, "Numéraux cunéiformes archaïques" },
 	{ 0x12f90, 0x12fff, "Chypro-minoen" },
 	{ 0x13000, 0x1342f, "Hiéroglyphes égyptiens" },
 	{ 0x13430, 0x1345f, "Caractères de formatage des hiéroglyphes égyptiens" },
@@ -614,8 +616,10 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x17000, 0x187ff, "Tangoute" },
 	{ 0x18800, 0x18aff, "Composants tangoutes" },
 	{ 0x18b00, 0x18cff, "Petite écriture khitane" },
-	{ 0x18d00, 0x18d1e, "Supplément tangoute" },
+	{ 0x18d00, 0x18d20, "Supplément tangoute" },
 	{ 0x18d80, 0x18dff, "Supplément de composants tangoutes" },
+	{ 0x18e00, 0x19191, "Jürchen" },
+	{ 0x191a0, 0x191df, "Clés jürchen" },
 	{ 0x1aff0, 0x1afff, "Kana complémentaires B" },
 	{ 0x1b000, 0x1b0ff, "Supplément de kana" },
 	{ 0x1b100, 0x1b12f, "Kana complémentaires A" },
@@ -629,12 +633,14 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x1d000, 0x1d0ff, "Symboles musicaux byzantins" },
 	{ 0x1d100, 0x1d1ff, "Symboles musicaux" },
 	{ 0x1d200, 0x1d24f, "Notation musicale grecque ancienne" },
+	{ 0x1d250, 0x1d28f, "Supplément de symboles musicaux" },
 	{ 0x1d2c0, 0x1d2df, "Chiffres de Kaktovik" },
 	{ 0x1d2e0, 0x1d2ff, "Chiffres mayas" },
 	{ 0x1d300, 0x1d35f, "Symboles du Classique du mystère suprême" },
 	{ 0x1d360, 0x1d37f, "Barres numérales" },
 	{ 0x1d400, 0x1d7ff, "Symboles mathématiques alphanumériques" },
 	{ 0x1d800, 0x1daaf, "SignWriting de Sutton" },
+	{ 0x1db00, 0x1dbff, "Supplément de divers symboles et flèches" },
 	{ 0x1df00, 0x1dfff, "Latin étendu G" },
 	{ 0x1e000, 0x1e02f, "Supplément glagolitique" },
 	{ 0x1e030, 0x1e08f, "Cyrillique étendu D" },
@@ -669,7 +675,7 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x1ff80, 0x1ffff, "Points de code non attribués" },
 	{ 0x20000, 0x2a6df, "Supplément B aux idéogrammes unifiés CJC" },
 	{ 0x2a700, 0x2b73f, "Supplément C aux idéogrammes unifiés CJC" },
-	{ 0x2b740, 0x2b81d, "Supplément D aux idéogrammes unifiés CJC" },
+	{ 0x2b740, 0x2b81e, "Supplément D aux idéogrammes unifiés CJC" },
 	{ 0x2b820, 0x2cead, "Supplément E aux idéogrammes unifiés CJC" },
 	{ 0x2ceb0, 0x2ebe0, "Supplément F aux idéogrammes unifiés CJC" },
 	{ 0x2ebf0, 0x2ee5d, "Supplément I aux idéogrammes unifiés CJC" },
@@ -678,6 +684,7 @@ const struct unicode_block UnicodeBlockFR[] = {
 	{ 0x30000, 0x3134a, "Supplément G aux idéogrammes unifiés CJC" },
 	{ 0x31350, 0x323af, "Supplément H aux idéogrammes unifiés CJC" },
 	{ 0x323b0, 0x33479, "Supplément J aux idéogrammes unifiés CJC" },
+	{ 0x3d000, 0x3fc3f, "Petit sigillaire" },
 	{ 0x3ff80, 0x3ffff, "Points de code non attribués" },
 	{ 0x4ff80, 0x4ffff, "Points de code non attribués" },
 	{ 0x5ff80, 0x5ffff, "Points de code non attribués" },
@@ -794,7 +801,7 @@ static const struct unicode_nameannot unaFR_00_00[] = {
 /* 0024 */ { "SYMBOLE DOLLAR","	= milreis, escudo, piastre\n"
 	"	* utilisé pour de nombreuses monnaies portant le nom de « peso » en Amérique latine\n"
 	"	* le glyphe peut comporter une ou deux barres verticales\n"
-	"	* d'autres caractères de symboles monétaires sont codés à partir de la valeur 20A0\n"
+	"	* d'autres caractères de symboles monétaires commencent à 20A0\n"
 	"	x (symbole centime - 00A2)\n"
 	"	x (symbole monétaire - 00A4)\n"
 	"	x (symbole peso - 20B1)\n"
@@ -1164,7 +1171,7 @@ static const struct unicode_nameannot unaFR_00_00[] = {
 	"	x (symbole lire turque - 20BA)\n"
 	"	x (symbole romain demi-once - 10192)"},
 /* 00A4 */ { "SYMBOLE MONÉTAIRE","	* devise générique ou inconnue\n"
-	"	* d'autres caractères de symboles monétaires sont codés à partir de la valeur 20A0\n"
+	"	* d'autres caractères de symboles monétaires commencent à 20A0\n"
 	"	x (symbole dollar - 0024)"},
 /* 00A5 */ { "SYMBOLE YEN","	= symbole yuan (renminbi)\n"
 	"	* il n'y a pas d'autre caractère défini pour distinguer le yuan et le yen\n"
@@ -1189,7 +1196,7 @@ static const struct unicode_nameannot unaFR_00_00[] = {
 	"	x (symbole copyleft - 1F12F)\n"
 	"	x (symbole de topographie de circuit intégré - 1F1AD)"},
 /* 00AA */ { "INDICATEUR ORDINAL FÉMININ","	* castillan\n"
-	"	x (lettre modificative minuscule a - 1D43)\n"
+	"	x (lettre modificative a minuscule - 1D43)\n"
 	"	# <exp> 0061"},
 /* 00AB */ { "GUILLEMET GAUCHE","	= guillemet chevron pointant vers la gauche\n"
 	"	* habituellement ouvrant, mais dans certaines langues fermant\n"
@@ -1275,7 +1282,7 @@ static const struct unicode_nameannot unaFR_00_00[] = {
 	"	x (exposant zéro - 2070)\n"
 	"	# <exp> 0031"},
 /* 00BA */ { "INDICATEUR ORDINAL MASCULIN","	* castillan\n"
-	"	x (lettre modificative minuscule o - 1D52)\n"
+	"	x (lettre modificative o minuscule - 1D52)\n"
 	"	x (exposant zéro - 2070)\n"
 	"	x (symbole numéro - 2116)\n"
 	"	# <exp> 006F"},
@@ -1501,7 +1508,7 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 	"	: 0048 0302"},
 /* 0125 */ { "LETTRE MINUSCULE LATINE H ACCENT CIRCONFLEXE","	* espéranto\n"
 	"	: 0068 0302"},
-/* 0126 */ { "LETTRE MAJUSCULE LATINE H BARRÉ","	x (lettre modificative majuscule h barré - A7F8)"},
+/* 0126 */ { "LETTRE MAJUSCULE LATINE H BARRÉ","	x (lettre modificative h barré majuscule - A7F8)"},
 /* 0127 */ { "LETTRE MINUSCULE LATINE H BARRÉ","	* maltais, API, etc.\n"
 	"	x (lettre minuscule cyrillique tié - 045B)\n"
 	"	x (constante de planck sur deux pi - 210F)"},
@@ -1612,7 +1619,7 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 	"	x (lettre minuscule latine ae - 00E6)\n"
 	"	x (lettre latine petite capitale oe - 0276)\n"
 	"	x (lettre minuscule latine oe culbuté - 1D14)\n"
-	"	x (lettre modificative minuscule ligature oe - A7F9)\n"
+	"	x (lettre modificative ligature oe minuscule - A7F9)\n"
 	"	x (lettre minuscule latine oe renversé - AB40)\n"
 	"	x (lettre latine minuscule oe ouvert - AB62)"},
 /* 0154 */ { "LETTRE MAJUSCULE LATINE R ACCENT AIGU","	: 0052 0301"},
@@ -1750,7 +1757,7 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 /* 0190 */ { "LETTRE MAJUSCULE LATINE E OUVERT","	= epsilon majuscule\n"
 	"	* langues africaines\n"
 	"	* la minuscule est 025B\n"
-	"	* à ne pas confondre avec des variantes de glyphes de la majuscule E\n"
+	"	* à ne pas confondre avec des variantes de glyphe de la majuscule E\n"
 	"	x (constante d'euler - 2107)\n"
 	"	x (chiffre trois culbuté - 218B)\n"
 	"	x (lettre majuscule latine tresillo - A72A)"},
@@ -1762,7 +1769,8 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 /* 0193 */ { "LETTRE MAJUSCULE LATINE G CROSSE","	* langues africaines\n"
 	"	* la minuscule est 0260"},
 /* 0194 */ { "LETTRE MAJUSCULE LATINE GAMMA","	* langues africaines\n"
-	"	* la minuscule est 0263"},
+	"	* la minuscule est 0263\n"
+	"	x (lettre majuscule latine r à long fût - A7E2)"},
 /* 0195 */ { "LETTRE MINUSCULE LATINE HV","	= hwair\n"
 	"	* translittération du gotique\n"
 	"	* la majuscule est 01F6\n"
@@ -1811,7 +1819,8 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 	"	: 006F 031B"},
 /* 01A2 */ { "LETTRE MAJUSCULE LATINE GHA","	* le nom formel de ce caractère en anglais est erroné"},
 /* 01A3 */ { "LETTRE MINUSCULE LATINE GHA","	* le nom formel de ce caractère en anglais est erroné\n"
-	"	* alphabets latins panturcs, tadjik"},
+	"	* alphabets latins panturcs, tadjik\n"
+	"	x (lettre minuscule latine digramme oi - 1DF5E)"},
 /* 01A4 */ { "LETTRE MAJUSCULE LATINE P CROSSE",NULL},
 /* 01A5 */ { "LETTRE MINUSCULE LATINE P CROSSE","	* langues africaines"},
 /* 01A6 */ { "LETTRE LATINE YR","	* norrois\n"
@@ -1907,7 +1916,7 @@ static const struct unicode_nameannot unaFR_00_01[] = {
 	"	x (point d'exclamation - 0021)\n"
 	"	x (lettre latine c étiré - 0297)\n"
 	"	x (lettre modificative point d'exclamation haut - A71D)\n"
-	"	x (lettre latine clic rétroflexe avec hameçon rétroflexe - 1DF0A)"},
+	"	x (lettre latine clic rétroflexe à hameçon rétroflexe - 1DF0A)"},
 /* 01C4 */ { "LETTRE MAJUSCULE LATINE DZ CARON","	# 0044 017D"},
 /* 01C5 */ { "LETTRE MAJUSCULE LATINE D AVEC LETTRE MINUSCULE Z CARON","	# 0044 017E"},
 /* 01C6 */ { "LETTRE MINUSCULE LATINE DZ CARON","	x (lettre minuscule cyrillique djé - 045F)\n"
@@ -2061,7 +2070,8 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 0221 */ { "LETTRE MINUSCULE LATINE D BOUCLÉ","	* emploi phonétique en sinologie"},
 /* 0222 */ { "LETTRE MAJUSCULE LATINE OU","	x (lettre latine petite capitale ou - 1D15)"},
 /* 0223 */ { "LETTRE MINUSCULE LATINE OU","	* algonquien, huron\n"
-	"	x (chiffre huit - 0038)"},
+	"	x (chiffre huit - 0038)\n"
+	"	x (lettre minuscule latine digramme ou - 1DF5F)"},
 /* 0224 */ { "LETTRE MAJUSCULE LATINE Z HAMEÇON","	x (lettre majuscule latine z crampon - 2C6B)"},
 /* 0225 */ { "LETTRE MINUSCULE LATINE Z HAMEÇON","	* moyen haut-allemand"},
 /* 0226 */ { "LETTRE MAJUSCULE LATINE A POINT EN CHEF","	: 0041 0307"},
@@ -2083,7 +2093,7 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 0234 */ { "LETTRE MINUSCULE LATINE L BOUCLÉ",NULL},
 /* 0235 */ { "LETTRE MINUSCULE LATINE N BOUCLÉ",NULL},
 /* 0236 */ { "LETTRE MINUSCULE LATINE T BOUCLÉ",NULL},
-/* 0237 */ { "LETTRE MINUSCULE LATINE J SANS POINT","	* lettre à casse unique\n"
+/* 0237 */ { "LETTRE MINUSCULE LATINE J SANS POINT","	* lettre sans distinction de casse\n"
 	"	x (lettre grecque yot - 03F3)\n"
 	"	x (lettre minuscule cyrillique yé - 0458)\n"
 	"	x (minuscule mathématique italique j sans point - 1D6A5)"},
@@ -2119,7 +2129,7 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 0248 */ { "LETTRE MAJUSCULE LATINE J BARRÉ",NULL},
 /* 0249 */ { "LETTRE MINUSCULE LATINE J BARRÉ",NULL},
 /* 024A */ { "LETTRE MAJUSCULE LATINE PETIT Q HAMEÇON RÉTROFLEXE",NULL},
-/* 024B */ { "LETTRE MINUSCULE LATINE Q HAMEÇON RÉTROFLEXE",NULL},
+/* 024B */ { "LETTRE MINUSCULE LATINE Q HAMEÇON RÉTROFLEXE","	* il s'agit en réalité d'une lettre minuscule alpha à hameçon"},
 /* 024C */ { "LETTRE MAJUSCULE LATINE R BARRÉ",NULL},
 /* 024D */ { "LETTRE MINUSCULE LATINE R BARRÉ","	x (lettre minuscule latine r tilde médian - 1D72)"},
 /* 024E */ { "LETTRE MAJUSCULE LATINE Y BARRÉ",NULL},
@@ -2194,7 +2204,7 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 0266 */ { "LETTRE MINUSCULE LATINE H CROSSE","	* fricative glottale sonore\n"
 	"	* la majuscule est A7AA\n"
 	"	* la majuscule en nawdm est 0124\n"
-	"	x (lettre modificative minuscule h crosse - 02B1)"},
+	"	x (lettre modificative h crosse minuscule - 02B1)"},
 /* 0267 */ { "LETTRE MINUSCULE LATINE HENG CROSSE","	* fricative post-alvéolo-vélaire sourde\n"
 	"	* la plupart des dialectes du suédois possèdent cette consonne, connue comme le « son sj » (« sj-ljudet », en suédois)\n"
 	"	x (lettre minuscule latine heng - A727)"},
@@ -2253,23 +2263,26 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 0277 */ { "LETTRE MINUSCULE LATINE OMÉGA FERMÉ","	* voyelle pré-fermée postérieure arrondie\n"
 	"	* rendue obsolète par l'API en 1989\n"
 	"	* l'API recommande l'emploi de 028A (lettre minuscule latine upsilon)\n"
+	"	* la majuscule est A7DD\n"
 	"	x (lettre minuscule latine oméga - A7B7)\n"
-	"	x (lettre grecque petite capitale oméga - AB65)"},
+	"	x (lettre grecque petite capitale oméga - AB65)\n"
+	"	x (lettre minuscule latine oméga fermé à longue hampe - 1DF75)"},
 /* 0278 */ { "LETTRE MINUSCULE LATINE PHI","	* fricative bilabiale sourde\n"
-	"	* lettre à casse unique\n"
+	"	* lettre sans distinction de casse\n"
 	"	x (lettre minuscule grecque phi - 03C6)\n"
 	"	x (symbole grec phi - 03D5)\n"
 	"	x (lettre minuscule latine phi sans queue - 2C77)"},
 /* 0279 */ { "LETTRE MINUSCULE LATINE R CULBUTÉ","	* spirante alvéolaire sonore\n"
-	"	x (lettre modificative minuscule r culbuté - 02B4)"},
+	"	x (lettre modificative r culbuté minuscule - 02B4)"},
 /* 027A */ { "LETTRE MINUSCULE LATINE R CULBUTÉ À LONG FÛT","	* battue latérale alvéolaire sonore"},
 /* 027B */ { "LETTRE MINUSCULE LATINE R CROSSE CULBUTÉ","	* spirante rétroflexe sonore\n"
-	"	x (lettre modificative minuscule r crosse culbuté - 02B5)"},
+	"	x (lettre modificative r crosse culbuté minuscule - 02B5)"},
 /* 027C */ { "LETTRE MINUSCULE LATINE R À LONG FÛT","	* vibrante alvéolaire sonore rehaussée\n"
 	"	* rendue obsolète par l'API en 1989\n"
 	"	* en tchèque, ce son est orthographié avec 0159\n"
 	"	* la représentation phonétique privilégiée pour le son tchèque est 0072 031D\n"
 	"	* en usage dans les polices d'écriture gaélique, ou écriture irlandaise insulaire, comme variante de glyphe de 0072\n"
+	"	* la majuscule est A7E2\n"
 	"	x (lettre minuscule latine r insulaire - A783)\n"
 	"	x (lettre minuscule latine s insulaire - A785)"},
 /* 027D */ { "LETTRE MINUSCULE LATINE R HAMEÇON RÉTROFLEXE","	* battue rétroflexe sonore\n"
@@ -2287,13 +2300,13 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 	"	* R « grasseyé » (langues germaniques, norrois)\n"
 	"	* la majuscule est 01A6"},
 /* 0281 */ { "LETTRE LATINE PETITE CAPITALE R RENVERSÉ","	* fricative uvulaire sonore\n"
-	"	x (lettre modificative petite capitale r renversé - 02B6)"},
+	"	x (lettre modificative r renversé petite capitale - 02B6)"},
 /* 0282 */ { "LETTRE MINUSCULE LATINE S HAMEÇON RÉTROFLEXE","	* fricative rétroflexe sourde\n"
 	"	* la majuscule est A7C5"},
 /* 0283 */ { "LETTRE MINUSCULE LATINE ECH","	* fricative palato-alvéolaire sourde\n"
 	"	* la majuscule est 01A9\n"
 	"	x (intégrale - 222B)\n"
-	"	x (lettre minuscule latine ech sur la ligne - AB4D)"},
+	"	x (lettre minuscule latine ech sur la ligne de base - AB4D)"},
 /* 0284 */ { "LETTRE MINUSCULE LATINE J SANS POINT BARRÉ CROSSE","	* occlusive injective palatale\n"
 	"	* sur le plan typographique, repose sur 025F, non sur 0283"},
 /* 0285 */ { "LETTRE MINUSCULE LATINE R SANS OBIT RÉFLÉCHI HAMEÇON RÉTROFLEXE","	= i long à crochet gauche et queue\n"
@@ -2330,7 +2343,7 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 	"	x (lettre grecque petite capitale lambda - 1D27)\n"
 	"	x (et logique - 2227)"},
 /* 028D */ { "LETTRE MINUSCULE LATINE W CULBUTÉ","	* spirante labio-vélaire sourde\n"
-	"	x (lettre modificative minuscule w réfléchi - AB69)"},
+	"	x (lettre modificative w réfléchi minuscule - AB69)"},
 /* 028E */ { "LETTRE MINUSCULE LATINE Y CULBUTÉ","	* spirante latérale palatale sonore"},
 /* 028F */ { "LETTRE LATINE PETITE CAPITALE Y","	* voyelle pré-fermée antérieure arrondie"},
 /* 0290 */ { "LETTRE MINUSCULE LATINE Z HAMEÇON RÉTROFLEXE","	* fricative rétroflexe sonore"},
@@ -2363,7 +2376,7 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 	"	x (lettre latine clic rétroflexe - 01C3)\n"
 	"	x (complément - 2201)"},
 /* 0298 */ { "LETTRE LATINE CLIC BILABIAL","	= œil-de-bœuf\n"
-	"	* lettre à casse unique\n"
+	"	* lettre sans distinction de casse\n"
 	"	x (opérateur point cerclé - 2299)\n"
 	"	x (lettre majuscule cyrillique o monoculaire - A668)"},
 /* 0299 */ { "LETTRE LATINE PETITE CAPITALE B","	* consonne roulée bilabiale sonore\n"
@@ -2375,8 +2388,8 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 029B */ { "LETTRE LATINE PETITE CAPITALE G CROSSE","	* occlusive injective uvulaire"},
 /* 029C */ { "LETTRE LATINE PETITE CAPITALE H","	* fricative épiglottale sourde\n"
 	"	x (lettre minuscule cyrillique enne - 043D)\n"
-	"	x (lettre modificative majuscule h - 1D34)\n"
-	"	x (lettre modificative majuscule h barré - A7F8)"},
+	"	x (lettre modificative h majuscule - 1D34)\n"
+	"	x (lettre modificative h barré majuscule - A7F8)"},
 /* 029D */ { "LETTRE MINUSCULE LATINE J À QUEUE CROISÉE","	* fricative palatale sonore\n"
 	"	* la majuscule est A7B2"},
 /* 029E */ { "LETTRE MINUSCULE LATINE K CULBUTÉ","	* proposée pour le clic vélaire\n"
@@ -2403,30 +2416,31 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 02AC */ { "LETTRE LATINE PERCUSSION BILABIALE","	* baiser audible"},
 /* 02AD */ { "LETTRE LATINE PERCUSSION BIDENTALE","	* grincement de dents audible"},
 /* 02AE */ { "LETTRE MINUSCULE LATINE H HAMEÇON RÉTROFLEXE CULBUTÉ","	= h culbuté à crochet gauche\n"
-	"	* voyelle apico-dentale labialisée"},
+	"	* voyelle apico-dentale labialisée\n"
+	"	x (lettre minuscule latine h culbuté - 0265)"},
 /* 02AF */ { "LETTRE MINUSCULE LATINE H HAMEÇON RÉTROFLEXE ET CROSSE CULBUTÉ","	= h culbuté à crochet gauche et queue\n"
 	"	* voyelle rétroflexe apicale labialisée"},
-/* 02B0 */ { "LETTRE MODIFICATIVE MINUSCULE H","	* aspiré\n"
+/* 02B0 */ { "LETTRE MODIFICATIVE H MINUSCULE","	* aspiré\n"
 	"	# <exp> 0068"},
-/* 02B1 */ { "LETTRE MODIFICATIVE MINUSCULE H CROSSE","	* soufflé sonore, murmuré\n"
+/* 02B1 */ { "LETTRE MODIFICATIVE H CROSSE MINUSCULE","	* soufflé sonore, murmuré\n"
 	"	x (lettre minuscule latine h crosse - 0266)\n"
 	"	x (diacritique tréma souscrit - 0324)\n"
 	"	# <exp> 0266"},
-/* 02B2 */ { "LETTRE MODIFICATIVE MINUSCULE J","	* palatalisé\n"
+/* 02B2 */ { "LETTRE MODIFICATIVE J MINUSCULE","	* palatalisé\n"
 	"	x (diacritique hameçon palatal souscrit - 0321)\n"
 	"	# <exp> 006A"},
-/* 02B3 */ { "LETTRE MODIFICATIVE MINUSCULE R","	# <exp> 0072"},
-/* 02B4 */ { "LETTRE MODIFICATIVE MINUSCULE R CULBUTÉ","	x (lettre minuscule latine r culbuté - 0279)\n"
+/* 02B3 */ { "LETTRE MODIFICATIVE R MINUSCULE","	# <exp> 0072"},
+/* 02B4 */ { "LETTRE MODIFICATIVE R CULBUTÉ MINUSCULE","	x (lettre minuscule latine r culbuté - 0279)\n"
 	"	# <exp> 0279"},
-/* 02B5 */ { "LETTRE MODIFICATIVE MINUSCULE R CROSSE CULBUTÉ","	x (lettre minuscule latine r crosse culbuté - 027B)\n"
+/* 02B5 */ { "LETTRE MODIFICATIVE R CROSSE CULBUTÉ MINUSCULE","	x (lettre minuscule latine r crosse culbuté - 027B)\n"
 	"	# <exp> 027B"},
-/* 02B6 */ { "LETTRE MODIFICATIVE PETITE CAPITALE R RENVERSÉ","	* les quatre diacritiques ci-dessus servent à marquer une coloration en r\n"
+/* 02B6 */ { "LETTRE MODIFICATIVE R RENVERSÉ PETITE CAPITALE","	* les quatre diacritiques ci-dessus servent à marquer une coloration en r\n"
 	"	x (lettre latine petite capitale r renversé - 0281)\n"
 	"	# <exp> 0281"},
-/* 02B7 */ { "LETTRE MODIFICATIVE MINUSCULE W","	* labialisé\n"
+/* 02B7 */ { "LETTRE MODIFICATIVE W MINUSCULE","	* labialisé\n"
 	"	x (diacritique oméga souscrit - 032B)\n"
 	"	# <exp> 0077"},
-/* 02B8 */ { "LETTRE MODIFICATIVE MINUSCULE Y","	* palatalisé\n"
+/* 02B8 */ { "LETTRE MODIFICATIVE Y MINUSCULE","	* palatalisé\n"
 	"	* utilisée par les américanistes à la place de 02B2\n"
 	"	# <exp> 0079"},
 /* 02B9 */ { "LETTRE MODIFICATIVE PRIME","	* accentuation\n"
@@ -2505,7 +2519,8 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 /* 02C8 */ { "LETTRE MODIFICATIVE LIGNE VERTICALE","	* accent principal\n"
 	"	* précède la lettre ou la syllabe modifiée\n"
 	"	x (apostrophe - 0027)\n"
-	"	x (diacritique ligne verticale en chef - 030D)"},
+	"	x (diacritique ligne verticale en chef - 030D)\n"
+	"	x (lettre modificative ligne verticale haute et basse - 208F)"},
 /* 02C9 */ { "LETTRE MODIFICATIVE MACRON","	* ton haut\n"
 	"	* précède ou suit la lettre ou la syllabe modifiée\n"
 	"	* premier ton du mandarin\n"
@@ -2573,12 +2588,12 @@ static const struct unicode_nameannot unaFR_00_02[] = {
 	"	* souvent ligaturée : 025A = 0259 + 02DE ; 025D = 025C + 02DE"},
 /* 02DF */ { "LETTRE MODIFICATIVE ACCENT EN CROIX","	= accent cruciforme, accent croix de saint André\n"
 	"	* accent grave suédois"},
-/* 02E0 */ { "LETTRE MODIFICATIVE MINUSCULE GAMMA","	* ces lettres modificatives sont parfois utilisées dans la transcription des affriquées\n"
+/* 02E0 */ { "LETTRE MODIFICATIVE GAMMA MINUSCULE","	* ces lettres modificatives sont parfois utilisées dans la transcription des affriquées\n"
 	"	# <exp> 0263"},
-/* 02E1 */ { "LETTRE MODIFICATIVE MINUSCULE L","	# <exp> 006C"},
-/* 02E2 */ { "LETTRE MODIFICATIVE MINUSCULE S","	# <exp> 0073"},
-/* 02E3 */ { "LETTRE MODIFICATIVE MINUSCULE X","	# <exp> 0078"},
-/* 02E4 */ { "LETTRE MODIFICATIVE MINUSCULE COUP DE GLOTTE RENVERSÉ","	# <exp> 0295"},
+/* 02E1 */ { "LETTRE MODIFICATIVE L MINUSCULE","	# <exp> 006C"},
+/* 02E2 */ { "LETTRE MODIFICATIVE S MINUSCULE","	# <exp> 0073"},
+/* 02E3 */ { "LETTRE MODIFICATIVE X MINUSCULE","	# <exp> 0078"},
+/* 02E4 */ { "LETTRE MODIFICATIVE COUP DE GLOTTE RENVERSÉ MINUSCULE","	# <exp> 0295"},
 /* 02E5 */ { "LETTRE MODIFICATIVE BARRE DE TON TRÈS HAUT",NULL},
 /* 02E6 */ { "LETTRE MODIFICATIVE BARRE DE TON HAUT",NULL},
 /* 02E7 */ { "LETTRE MODIFICATIVE BARRE DE TON MOYEN",NULL},
@@ -2713,7 +2728,7 @@ static const struct unicode_nameannot unaFR_00_03[] = {
 	"	x (lettre modificative signe moins - 02D7)\n"
 	"	x (diacritique signe moins en chef - 1AE2)"},
 /* 0321 */ { "DIACRITIQUE HAMEÇON PALATAL SOUSCRIT","	* API : palatalisation\n"
-	"	x (lettre modificative minuscule j - 02B2)"},
+	"	x (lettre modificative j minuscule - 02B2)"},
 /* 0322 */ { "DIACRITIQUE HAMEÇON RÉTROFLEXE SOUSCRIT","	* API : rétroflexion"},
 /* 0323 */ { "DIACRITIQUE POINT SOUSCRIT","	= nang\n"
 	"	* API : voyelle fermée\n"
@@ -2722,7 +2737,7 @@ static const struct unicode_nameannot unaFR_00_03[] = {
 	"	* marque de ton vietnamienne\n"
 	"	x (lettre modificative taquet vers le haut - 02D4)"},
 /* 0324 */ { "DIACRITIQUE TRÉMA SOUSCRIT","	* API : voix soufflée ou murmure\n"
-	"	x (lettre modificative minuscule h crosse - 02B1)"},
+	"	x (lettre modificative h crosse minuscule - 02B1)"},
 /* 0325 */ { "DIACRITIQUE ROND SOUSCRIT","	* API : sourd, non voisé (dévoisement, dévocalisation)\n"
 	"	* vocalique (dans les translittérations latines des sonantes indiennes)\n"
 	"	* madurais\n"
@@ -2744,7 +2759,7 @@ static const struct unicode_nameannot unaFR_00_03[] = {
 /* 032B */ { "DIACRITIQUE OMÉGA SOUSCRIT","	= diacritique double voûte inversée souscrite\n"
 	"	= diacritique w souscrit\n"
 	"	* API : labialisation\n"
-	"	x (lettre modificative minuscule w - 02B7)\n"
+	"	x (lettre modificative w minuscule - 02B7)\n"
 	"	x (diacritique oméga en chef - 1AC7)"},
 /* 032C */ { "DIACRITIQUE CARON SOUSCRIT","	= diacritique chevron souscrit\n"
 	"	* API : sonore, voisé"},
@@ -3481,7 +3496,8 @@ static const struct unicode_nameannot unaFR_00_05[] = {
 /* 0555 */ { "LETTRE MAJUSCULE ARMÉNIENNE Ô",NULL},
 /* 0556 */ { "LETTRE MAJUSCULE ARMÉNIENNE FÉ",NULL},
 /* 0557 */ { NULL,NULL},
-/* 0558 */ { NULL,NULL},
+/* 0558 */ { "LETTRE MODIFICATIVE É MINUSCULE ARMÉNIEN","	* utilisée en dialectologie pour l'arménien du Karabakh ou de l'Artsakh\n"
+	"	# <exp> 0567"},
 /* 0559 */ { "LETTRE MODIFICATIVE ARMÉNIENNE DEMI-ROND GAUCHE","	x (lettre modificative virgule réfléchie - 02BD)\n"
 	"	x (lettre modificative demi-rond gauche - 02BF)\n"
 	"	x (diacritique virgule réfléchie en chef - 0314)"},
@@ -3543,8 +3559,8 @@ static const struct unicode_nameannot unaFR_00_05[] = {
 	"	* peut être utilisé aussi dans des textes historiques géorgiens\n"
 	"	x (deux-points - 003A)"},
 /* 058A */ { "TRAIT D'UNION ARMÉNIEN","	= yentamna"},
-/* 058B */ { NULL,NULL},
-/* 058C */ { NULL,NULL},
+/* 058B */ { "LETTRE MODIFICATIVE INI MINUSCULE ARMÉNIEN","	# <exp> 056B"},
+/* 058C */ { "LETTRE MODIFICATIVE HÎ MINUSCULE ARMÉNIEN","	# <exp> 0575"},
 /* 058D */ { "SIGNE ARMÉNIEN D'ÉTERNITÉ DEXTROGYRE",NULL},
 /* 058E */ { "SIGNE ARMÉNIEN D'ÉTERNITÉ LÉVOGYRE","	* correspondance avec AST 34.005:1997"},
 /* 058F */ { "SYMBOLE DRAM ARMÉNIEN",NULL},
@@ -3602,7 +3618,8 @@ static const struct unicode_nameannot unaFR_00_05[] = {
 /* 05BA */ { "POINT HÉBREU HOLAM HASSER POUR WAW",NULL},
 /* 05BB */ { "POINT HÉBREU KOUBOUTS",NULL},
 /* 05BC */ { "POINT HÉBREU DAGUÈCH OU MAPIQ","	= ou chourouk\n"
-	"	* s'inscrit à l'intérieur de la lettre de base"},
+	"	* s'inscrit à l'intérieur de la lettre de base\n"
+	"	* en tant que daguèch, utilisé soit de manière générique, soit comme daguèch qal dans les textes qui le distinguent du daguèch hazaq"},
 /* 05BD */ { "POINT HÉBREU METEG","	= silouq\n"
 	"	* peut être utilisé pour noter l'accent hébreu sof pasouq"},
 /* 05BE */ { "PONCTUATION HÉBRAÏQUE MAQAF",NULL},
@@ -3621,8 +3638,10 @@ static const struct unicode_nameannot unaFR_00_05[] = {
 /* 05C6 */ { "PONCTUATION HÉBRAÏQUE NOUN HAFOUKHA","	* sans rapport historique avec la lettre noun\n"
 	"	x (lettre hébraïque noun - 05E0)"},
 /* 05C7 */ { "POINT HÉBREU QAMATS QATAN","	x (point hébreu qamats - 05B8)"},
-/* 05C8 */ { NULL,NULL},
-/* 05C9 */ { NULL,NULL},
+/* 05C8 */ { "POINT HÉBREU CHEVA NA MOUDGACH","	x (point hébreu cheva - 05B0)\n"
+	"	* utilisé dans les textes qui distinguent le cheva na du cheva naḥ"},
+/* 05C9 */ { "POINT HÉBREU DAGUÈCH HAZAQ MOUDGACH","	x (point hébreu daguèch ou mapiq - 05BC)\n"
+	"	* utilisé dans les textes qui distinguent le daguèch hazaq du daguèch qal"},
 /* 05CA */ { NULL,NULL},
 /* 05CB */ { NULL,NULL},
 /* 05CC */ { NULL,NULL},
@@ -3943,7 +3962,8 @@ static const struct unicode_nameannot unaFR_00_06[] = {
 	"	* le nom formel de ce caractère en anglais est erroné\n"
 	"	: 06C1 0654"},
 /* 06C3 */ { "LETTRE ARABE TÉ' MARBOUTA GÔL","	* ourdou"},
-/* 06C4 */ { "LETTRE ARABE WAW ROND","	* cachemiri"},
+/* 06C4 */ { "LETTRE ARABE WAW ROND","	* cachemiri\n"
+	"	x (symbole mathématique arabe waw bouclé - 1EE85)"},
 /* 06C5 */ { "LETTRE ARABE KIRGHIZE EU","	* kirghize\n"
 	"	* il existe une variante de glyphe qui remplace la queue en forme de boucle par une queue diacritée d'une barre inscrite"},
 /* 06C6 */ { "LETTRE ARABE EU","	* ouïgour, kurde, kazakh, azéri, bosnien"},
@@ -3973,7 +3993,7 @@ static const struct unicode_nameannot unaFR_00_06[] = {
 /* 06D5 */ { "LETTRE ARABE E","	* ouïgour, kazakh, kirghize"},
 /* 06D6 */ { "PETITE LIGATURE ARABE EN CHEF ÇAD LAM ALIF MAKSOURA",NULL},
 /* 06D7 */ { "PETITE LIGATURE ARABE EN CHEF QAF LAM ALIF MAKSOURA",NULL},
-/* 06D8 */ { "PETIT MÎM INITIAL ARABE EN CHEF",NULL},
+/* 06D8 */ { "PETIT MÎM ARABE EN CHEF INITIAL",NULL},
 /* 06D9 */ { "PETIT LAM ALIF ARABE EN CHEF",NULL},
 /* 06DA */ { "PETIT DJÎM ARABE EN CHEF",NULL},
 /* 06DB */ { "TROIS POINTS ARABES EN CHEF",NULL},
@@ -3982,12 +4002,13 @@ static const struct unicode_nameannot unaFR_00_06[] = {
 /* 06DE */ { "DÉBUT DE ROUB EL HIZB ARABE","	* indique les limites des parties de section\n"
 	"	* généralement représenté sous la forme d'un symbole à huit côtés, qui peut ou non ressembler à une étoile"},
 /* 06DF */ { "PETIT ZÉRO ARRONDI ARABE EN CHEF","	* plus petit que la forme circulaire utilisée pour 0652"},
-/* 06E0 */ { "PETIT ZÉRO RECTANGULAIRE VERTICAL ARABE EN CHEF","	* le terme « zéro rectangulaire » est une traduction du nom arabe de ce signe"},
+/* 06E0 */ { "PETIT ZÉRO RECTANGULAIRE VERTICAL ARABE EN CHEF","	* le terme « zéro rectangulaire » est une traduction du nom arabe de ce signe\n"
+	"	x (petit zéro rectangulaire vertical arabe souscrit - 10EF0)"},
 /* 06E1 */ { "PETITE TÊTE DE KHA' SANS POINT ARABE EN CHEF","	= djezm arabe\n"
 	"	* la forme de présentation de 0652 avec le choix de la forme de variante par le biais de la police est recommandée\n"
 	"	* s'utilise dans certains corans pour indiquer l'absence d'une voyelle\n"
 	"	x (soukoun arabe - 0652)"},
-/* 06E2 */ { "PETIT MÎM ISOLÉ ARABE EN CHEF",NULL},
+/* 06E2 */ { "PETIT MÎM ARABE EN CHEF ISOLÉ",NULL},
 /* 06E3 */ { "PETIT SÎN ARABE SOUSCRIT",NULL},
 /* 06E4 */ { "PETIT MADDA ARABE EN CHEF","	* s'utilise généralement avec 06E5, 06E6, 06E7 et 08F3"},
 /* 06E5 */ { "PETIT WAW ARABE","	x (petit waw arabe souscrit - 08D3)\n"
@@ -4328,8 +4349,8 @@ static const struct unicode_nameannot unaFR_00_08[] = {
 /* 0817 */ { "DIACRITIQUE SAMARITAIN IN-ALAF",NULL},
 /* 0818 */ { "DIACRITIQUE SAMARITAIN OCCLUSION",NULL},
 /* 0819 */ { "DIACRITIQUE SAMARITAIN DAGUÈCH",NULL},
-/* 081A */ { "LETTRE MODIFICATIVE SAMARITAINE ÉPENTHÉTIQUE YOUT",NULL},
-/* 081B */ { "DIACRITIQUE SAMARITAIN ÉPENTHÉTIQUE YOUT",NULL},
+/* 081A */ { "LETTRE MODIFICATIVE SAMARITAINE YOUT ÉPENTHÉTIQUE",NULL},
+/* 081B */ { "DIACRITIQUE SAMARITAIN YOUT ÉPENTHÉTIQUE",NULL},
 /* 081C */ { "DIACRITIQUE VOYELLE SAMARITAINE É LONG","	= fatha al-nida"},
 /* 081D */ { "DIACRITIQUE VOYELLE SAMARITAINE É",NULL},
 /* 081E */ { "DIACRITIQUE VOYELLE SAMARITAINE Â TRÈS LONG","	= fatha al-ima"},
@@ -4437,7 +4458,7 @@ static const struct unicode_nameannot unaFR_00_08[] = {
 /* 0884 */ { "TATOUÏL ARABE WAW SUPERPOSÉ",NULL},
 /* 0885 */ { "TATOUÏL ARABE DEUX POINTS SOUSCRITS",NULL},
 /* 0886 */ { "LETTRE ARABE YA' MINCE","	* aucune forme finale ou isolée n'est attestée"},
-/* 0887 */ { "POINT ROND ARABE SUR LA LIGNE",NULL},
+/* 0887 */ { "POINT ROND ARABE SUR LA LIGNE DE BASE",NULL},
 /* 0888 */ { "POINT ROND ARABE ÉLEVÉ",NULL},
 /* 0889 */ { "LETTRE ARABE NOÛN PIGNON",NULL},
 /* 088A */ { "LETTRE ARABE HA' PIGNON SOUSCRIT",NULL},
@@ -4479,7 +4500,7 @@ static const struct unicode_nameannot unaFR_00_08[] = {
 /* 08A9 */ { "LETTRE ARABE YA' DEUX POINTS SOUSCRITS ET POINT EN CHEF","	* foulfouldé d'Adamaoua\n"
 	"	* nasale palatale sonore\n"
 	"	x (lettre minuscule latine n hameçon à gauche - 0272)"},
-/* 08AA */ { "LETTRE ARABE RA' BOUCLE",NULL},
+/* 08AA */ { "LETTRE ARABE RA' À ŒILLET",NULL},
 /* 08AB */ { "LETTRE ARABE WAW POINT INSCRIT",NULL},
 /* 08AC */ { "LETTRE ARABE ROHINGYA YA'",NULL},
 /* 08AD */ { "LETTRE ARABE ALIF BAS","	* bachkir, tatar"},
@@ -4528,7 +4549,7 @@ static const struct unicode_nameannot unaFR_00_08[] = {
 /* 08CE */ { "POINT ROND LARGE ARABE EN CHEF",NULL},
 /* 08CF */ { "POINT ROND LARGE ARABE SOUSCRIT",NULL},
 /* 08D0 */ { "SOUKOUN ARABE SOUSCRIT",NULL},
-/* 08D1 */ { "CERCLE LARGE ARABE SOUSCRIT",NULL},
+/* 08D1 */ { "GRAND CERCLE ARABE SOUSCRIT","	x (grand cercle arabe en chef - 10ECF)"},
 /* 08D2 */ { "POINT ROND LARGE ARABE DANS CERCLE SOUSCRIT",NULL},
 /* 08D3 */ { "PETIT WAW ARABE SOUSCRIT",NULL},
 /* 08D4 */ { "PETIT MOT ARABE EN CHEF AR-ROUB",NULL},
@@ -5219,8 +5240,8 @@ static const struct unicode_nameannot unaFR_00_0B[] = {
 /* 0B50 */ { NULL,NULL},
 /* 0B51 */ { NULL,NULL},
 /* 0B52 */ { NULL,NULL},
-/* 0B53 */ { NULL,NULL},
-/* 0B54 */ { NULL,NULL},
+/* 0B53 */ { "DIACRITIQUE ORIYA POINT EN CHEF","	* kui"},
+/* 0B54 */ { "DIACRITIQUE ORIYA DOUBLE POINT EN CHEF","	* kui"},
 /* 0B55 */ { "DIACRITIQUE ORIYA TIRET HAUT","	* kuvi, kui"},
 /* 0B56 */ { "SIGNE DE LONGUEUR ORIYA AI",NULL},
 /* 0B57 */ { "SIGNE DE LONGUEUR ORIYA AOU",NULL},
@@ -5419,7 +5440,7 @@ static const struct unicode_nameannot unaFR_00_0C[] = {
 /* 0C01 */ { "DIACRITIQUE TÉLOUGOU TCHANDRABINDOU","	= arasounna\n"
 	"	* indique une nasale élidée contextuellement"},
 /* 0C02 */ { "DIACRITIQUE TÉLOUGOU ANOUSVÂRA","	= sounna\n"
-	"	* utilisé dans les textes en langue prâkrit pour indiquer la gémination de la consonne suivante"},
+	"	* utilisé dans des textes en langue prâkrit pour indiquer la gémination de la consonne suivante"},
 /* 0C03 */ { "DIACRITIQUE TÉLOUGOU VISARGA",NULL},
 /* 0C04 */ { "DIACRITIQUE TÉLOUGOU ANOUSVÂRA SUSCRIT","	* utilisé dans des textes en langue prâkrit pour l'anousvâra linguistique"},
 /* 0C05 */ { "LETTRE TÉLOUGOU A",NULL},
@@ -5693,7 +5714,7 @@ UN_DLL_LOCAL
 static const struct unicode_nameannot unaFR_00_0D[] = {
 /* 0D00 */ { "DIACRITIQUE MALAYALAM ANOUSVÂRA SUSCRIT",NULL},
 /* 0D01 */ { "DIACRITIQUE MALAYALAM TCHANDRABINDOU",NULL},
-/* 0D02 */ { "DIACRITIQUE MALAYALAM ANOUSVÂRA","	* utilisé dans les textes en langue prâkrit pour indiquer la gémination de la consonne suivante"},
+/* 0D02 */ { "DIACRITIQUE MALAYALAM ANOUSVÂRA","	* utilisé dans des textes en langue prâkrit pour indiquer la gémination de la consonne suivante"},
 /* 0D03 */ { "DIACRITIQUE MALAYALAM VISARGA",NULL},
 /* 0D04 */ { "LETTRE MALAYALAM ANOUSVÂRA VÉDIQUE",NULL},
 /* 0D05 */ { "LETTRE MALAYALAM A",NULL},
@@ -6852,7 +6873,7 @@ static const struct unicode_nameannot unaFR_00_10[] = {
 /* 10F9 */ { "LETTRE GÉORGIENNE GAN CULBUTÉ",NULL},
 /* 10FA */ { "LETTRE GÉORGIENNE 'AÏN",NULL},
 /* 10FB */ { "SÉPARATEUR DE PARAGRAPHES GÉORGIEN","	x (trois-points - 2056)"},
-/* 10FC */ { "LETTRE MODIFICATIVE GÉORGIENNE NAR","	# <exp> 10DC"},
+/* 10FC */ { "LETTRE MODIFICATIVE NAR GÉORGIEN","	# <exp> 10DC"},
 /* 10FD */ { "LETTRE GÉORGIENNE AÈN",NULL},
 /* 10FE */ { "LETTRE GÉORGIENNE SIGNE DUR",NULL},
 /* 10FF */ { "LETTRE GÉORGIENNE SIGNE LABIAL",NULL}
@@ -9455,7 +9476,7 @@ static const struct unicode_nameannot unaFR_00_1A[] = {
 /* 1ABE */ { "DIACRITIQUE PARENTHÈSES COUVRANTES","	* destiné à encadrer une lettre de base\n"
 	"	* le placement exact dépend de la police"},
 /* 1ABF */ { "DIACRITIQUE LETTRE MINUSCULE LATINE W SOUSCRIT","	* indique une labialisation sonore\n"
-	"	x (lettre modificative minuscule w - 02B7)"},
+	"	x (lettre modificative w minuscule - 02B7)"},
 /* 1AC0 */ { "DIACRITIQUE LETTRE MINUSCULE LATINE W CULBUTÉ SOUSCRIT","	* indique une labialisation sourde"},
 /* 1AC1 */ { "DIACRITIQUE PARENTHÈSE GAUCHE EN CHEF À GAUCHE",NULL},
 /* 1AC2 */ { "DIACRITIQUE PARENTHÈSE DROITE EN CHEF À DROITE",NULL},
@@ -9490,8 +9511,8 @@ static const struct unicode_nameannot unaFR_00_1A[] = {
 /* 1ADB */ { "DIACRITIQUE TAQUET VERS LE BAS EN CHEF","	x (diacritique taquet vers le bas souscrit - 031E)"},
 /* 1ADC */ { "DIACRITIQUE TRÉMA AVEC POINT ÉLEVÉ À GAUCHE",NULL},
 /* 1ADD */ { "DIACRITIQUE POINT-ET-ROND SOUSCRIT",NULL},
-/* 1ADE */ { NULL,NULL},
-/* 1ADF */ { NULL,NULL},
+/* 1ADE */ { "DIACRITIQUE GRAVE-POINT",NULL},
+/* 1ADF */ { "DIACRITIQUE POINT-AIGU",NULL},
 /* 1AE0 */ { "DIACRITIQUE TAQUET À GAUCHE EN CHEF","	x (diacritique taquet à gauche souscrit - 0318)\n"
 	"	x (diacritique cyrillique psili pneumata - 0486)\n"
 	"	x (diacritique copte esprit doux - 2CF1)"},
@@ -9512,11 +9533,13 @@ static const struct unicode_nameannot unaFR_00_1A[] = {
 	"	x (diacritique angle gauche souscrit - 0349)"},
 /* 1AEA */ { "DIACRITIQUE FLÈCHE VERS LE HAUT EN CHEF","	x (diacritique flèche vers le haut souscrite - 034E)"},
 /* 1AEB */ { "DIACRITIQUE DOUBLE FLÈCHE VERS LA DROITE EN CHEF","	x (diacritique double flèche vers la droite souscrite - 0362)"},
-/* 1AEC */ { NULL,NULL},
-/* 1AED */ { NULL,NULL},
-/* 1AEE */ { NULL,NULL},
-/* 1AEF */ { NULL,NULL},
-/* 1AF0 */ { NULL,NULL},
+/* 1AEC */ { "DIACRITIQUE CARON-AIGU",NULL},
+/* 1AED */ { "DIACRITIQUE LIGNE-VERTICALE-DOUBLE-AIGU",NULL},
+/* 1AEE */ { "DIACRITIQUE DOUBLE ACCENT GRAVE SOUSCRIT",NULL},
+/* 1AEF */ { "DIACRITIQUE DOUBLE ACCENT AIGU SOUSCRIT",NULL},
+/* 1AF0 */ { "DIACRITIQUE DOUBLE VIRGULE EN CHEF","	x (diacritique virgule en chef - 0313)\n"
+	"	x (lettre modificative double apostrophe - 02EE)\n"
+	"	x (diacritique double ouverture souscrite - 1AB8)"},
 /* 1AF1 */ { NULL,NULL},
 /* 1AF2 */ { NULL,NULL},
 /* 1AF3 */ { NULL,NULL},
@@ -10103,7 +10126,7 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D06 */ { "LETTRE LATINE PETITE CAPITALE ETH",NULL},
 /* 1D07 */ { "LETTRE LATINE PETITE CAPITALE E",NULL},
 /* 1D08 */ { "LETTRE MINUSCULE LATINE E OUVERT CULBUTÉ","	x (lettre minuscule latine e ouvert réfléchi - 025C)\n"
-	"	x (lettre modificative minuscule e ouvert culbuté - 1D4C)"},
+	"	x (lettre modificative e ouvert culbuté minuscule - 1D4C)"},
 /* 1D09 */ { "LETTRE MINUSCULE LATINE I CULBUTÉ",NULL},
 /* 1D0A */ { "LETTRE LATINE PETITE CAPITALE J",NULL},
 /* 1D0B */ { "LETTRE LATINE PETITE CAPITALE K","	x (lettre minuscule latine kra - 0138)\n"
@@ -10111,7 +10134,7 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D0C */ { "LETTRE LATINE PETITE CAPITALE L BARRÉ OBLIQUEMENT",NULL},
 /* 1D0D */ { "LETTRE LATINE PETITE CAPITALE M",NULL},
 /* 1D0E */ { "LETTRE LATINE PETITE CAPITALE N RÉFLÉCHI","	x (lettre minuscule cyrillique i - 0438)\n"
-	"	x (lettre modificative majuscule n réfléchi - 1D3B)"},
+	"	x (lettre modificative n réfléchi majuscule - 1D3B)"},
 /* 1D0F */ { "LETTRE LATINE PETITE CAPITALE O",NULL},
 /* 1D10 */ { "LETTRE LATINE PETITE CAPITALE O OUVERT","	x (lettre minuscule latine o ouvert - 0254)\n"
 	"	x (lettre minuscule latine c réfléchi - 2184)"},
@@ -10146,75 +10169,75 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D2A */ { "LETTRE GRECQUE PETITE CAPITALE PSI",NULL},
 /* 1D2B */ { "LETTRE CYRILLIQUE PETITE CAPITALE ELLE","	* dans un contexte italique, cette lettre est penchée au lieu d'avoir un tracé italique\n"
 	"	x (lettre minuscule cyrillique elle - 043B)"},
-/* 1D2C */ { "LETTRE MODIFICATIVE MAJUSCULE A","	# <exp> 0041"},
-/* 1D2D */ { "LETTRE MODIFICATIVE MAJUSCULE AE","	# <exp> 00C6"},
-/* 1D2E */ { "LETTRE MODIFICATIVE MAJUSCULE B","	# <exp> 0042"},
-/* 1D2F */ { "LETTRE MODIFICATIVE MAJUSCULE B BARRÉ",NULL},
-/* 1D30 */ { "LETTRE MODIFICATIVE MAJUSCULE D","	# <exp> 0044"},
-/* 1D31 */ { "LETTRE MODIFICATIVE MAJUSCULE E","	# <exp> 0045"},
-/* 1D32 */ { "LETTRE MODIFICATIVE MAJUSCULE E RÉFLÉCHI","	# <exp> 018E"},
-/* 1D33 */ { "LETTRE MODIFICATIVE MAJUSCULE G","	# <exp> 0047"},
-/* 1D34 */ { "LETTRE MODIFICATIVE MAJUSCULE H","	# <exp> 0048\n"
+/* 1D2C */ { "LETTRE MODIFICATIVE A MAJUSCULE","	# <exp> 0041"},
+/* 1D2D */ { "LETTRE MODIFICATIVE AE MAJUSCULE","	# <exp> 00C6"},
+/* 1D2E */ { "LETTRE MODIFICATIVE B MAJUSCULE","	# <exp> 0042"},
+/* 1D2F */ { "LETTRE MODIFICATIVE B BARRÉ MAJUSCULE",NULL},
+/* 1D30 */ { "LETTRE MODIFICATIVE D MAJUSCULE","	# <exp> 0044"},
+/* 1D31 */ { "LETTRE MODIFICATIVE E MAJUSCULE","	# <exp> 0045"},
+/* 1D32 */ { "LETTRE MODIFICATIVE E RÉFLÉCHI MAJUSCULE","	# <exp> 018E"},
+/* 1D33 */ { "LETTRE MODIFICATIVE G MAJUSCULE","	# <exp> 0047"},
+/* 1D34 */ { "LETTRE MODIFICATIVE H MAJUSCULE","	# <exp> 0048\n"
 	"		Une différence typographique entre une majuscule et une petite capitale ne constitue pas un signe distinctif pour ce caractère dans le contexte de l'alphabet phonétique international.\n"
 	"	* réalisation sourde épiglottalisée (API étendu)\n"
 	"	x (lettre latine petite capitale h - 029C)\n"
-	"	x (lettre modificative cyrillique enne - 1D78)"},
-/* 1D35 */ { "LETTRE MODIFICATIVE MAJUSCULE I","	# <exp> 0049"},
-/* 1D36 */ { "LETTRE MODIFICATIVE MAJUSCULE J","	# <exp> 004A"},
-/* 1D37 */ { "LETTRE MODIFICATIVE MAJUSCULE K","	# <exp> 004B"},
-/* 1D38 */ { "LETTRE MODIFICATIVE MAJUSCULE L","	# <exp> 004C"},
-/* 1D39 */ { "LETTRE MODIFICATIVE MAJUSCULE M","	# <exp> 004D"},
-/* 1D3A */ { "LETTRE MODIFICATIVE MAJUSCULE N","	# <exp> 004E"},
-/* 1D3B */ { "LETTRE MODIFICATIVE MAJUSCULE N RÉFLÉCHI",NULL},
-/* 1D3C */ { "LETTRE MODIFICATIVE MAJUSCULE O","	# <exp> 004F"},
-/* 1D3D */ { "LETTRE MODIFICATIVE MAJUSCULE OU","	# <exp> 0222"},
-/* 1D3E */ { "LETTRE MODIFICATIVE MAJUSCULE P","	# <exp> 0050"},
-/* 1D3F */ { "LETTRE MODIFICATIVE MAJUSCULE R","	# <exp> 0052"},
-/* 1D40 */ { "LETTRE MODIFICATIVE MAJUSCULE T","	# <exp> 0054"},
-/* 1D41 */ { "LETTRE MODIFICATIVE MAJUSCULE U","	# <exp> 0055"},
-/* 1D42 */ { "LETTRE MODIFICATIVE MAJUSCULE W","	# <exp> 0057"},
-/* 1D43 */ { "LETTRE MODIFICATIVE MINUSCULE A","	# <exp> 0061"},
-/* 1D44 */ { "LETTRE MODIFICATIVE MINUSCULE A CULBUTÉ","	# <exp> 0250"},
-/* 1D45 */ { "LETTRE MODIFICATIVE MINUSCULE ALPHA","	# <exp> 0251"},
-/* 1D46 */ { "LETTRE MODIFICATIVE MINUSCULE AE CULBUTÉ","	# <exp> 1D02"},
-/* 1D47 */ { "LETTRE MODIFICATIVE MINUSCULE B","	# <exp> 0062"},
-/* 1D48 */ { "LETTRE MODIFICATIVE MINUSCULE D","	# <exp> 0064"},
-/* 1D49 */ { "LETTRE MODIFICATIVE MINUSCULE E","	# <exp> 0065"},
-/* 1D4A */ { "LETTRE MODIFICATIVE MINUSCULE SCHWA","	# <exp> 0259"},
-/* 1D4B */ { "LETTRE MODIFICATIVE MINUSCULE E OUVERT","	# <exp> 025B"},
-/* 1D4C */ { "LETTRE MODIFICATIVE MINUSCULE E OUVERT CULBUTÉ","	* 1D08 serait probablement une meilleure équivalence\n"
+	"	x (lettre modificative enne cyrillique - 1D78)"},
+/* 1D35 */ { "LETTRE MODIFICATIVE I MAJUSCULE","	# <exp> 0049"},
+/* 1D36 */ { "LETTRE MODIFICATIVE J MAJUSCULE","	# <exp> 004A"},
+/* 1D37 */ { "LETTRE MODIFICATIVE K MAJUSCULE","	# <exp> 004B"},
+/* 1D38 */ { "LETTRE MODIFICATIVE L MAJUSCULE","	# <exp> 004C"},
+/* 1D39 */ { "LETTRE MODIFICATIVE M MAJUSCULE","	# <exp> 004D"},
+/* 1D3A */ { "LETTRE MODIFICATIVE N MAJUSCULE","	# <exp> 004E"},
+/* 1D3B */ { "LETTRE MODIFICATIVE N RÉFLÉCHI MAJUSCULE",NULL},
+/* 1D3C */ { "LETTRE MODIFICATIVE O MAJUSCULE","	# <exp> 004F"},
+/* 1D3D */ { "LETTRE MODIFICATIVE OU MAJUSCULE","	# <exp> 0222"},
+/* 1D3E */ { "LETTRE MODIFICATIVE P MAJUSCULE","	# <exp> 0050"},
+/* 1D3F */ { "LETTRE MODIFICATIVE R MAJUSCULE","	# <exp> 0052"},
+/* 1D40 */ { "LETTRE MODIFICATIVE T MAJUSCULE","	# <exp> 0054"},
+/* 1D41 */ { "LETTRE MODIFICATIVE U MAJUSCULE","	# <exp> 0055"},
+/* 1D42 */ { "LETTRE MODIFICATIVE W MAJUSCULE","	# <exp> 0057"},
+/* 1D43 */ { "LETTRE MODIFICATIVE A MINUSCULE","	# <exp> 0061"},
+/* 1D44 */ { "LETTRE MODIFICATIVE A CULBUTÉ MINUSCULE","	# <exp> 0250"},
+/* 1D45 */ { "LETTRE MODIFICATIVE ALPHA MINUSCULE","	# <exp> 0251"},
+/* 1D46 */ { "LETTRE MODIFICATIVE AE CULBUTÉ MINUSCULE","	# <exp> 1D02"},
+/* 1D47 */ { "LETTRE MODIFICATIVE B MINUSCULE","	# <exp> 0062"},
+/* 1D48 */ { "LETTRE MODIFICATIVE D MINUSCULE","	# <exp> 0064"},
+/* 1D49 */ { "LETTRE MODIFICATIVE E MINUSCULE","	# <exp> 0065"},
+/* 1D4A */ { "LETTRE MODIFICATIVE SCHWA MINUSCULE","	# <exp> 0259"},
+/* 1D4B */ { "LETTRE MODIFICATIVE E OUVERT MINUSCULE","	# <exp> 025B"},
+/* 1D4C */ { "LETTRE MODIFICATIVE E OUVERT CULBUTÉ MINUSCULE","	* 1D08 serait probablement une meilleure équivalence\n"
 	"	# <exp> 025C"},
-/* 1D4D */ { "LETTRE MODIFICATIVE MINUSCULE G","	# <exp> 0067"},
-/* 1D4E */ { "LETTRE MODIFICATIVE MINUSCULE I CULBUTÉ",NULL},
-/* 1D4F */ { "LETTRE MODIFICATIVE MINUSCULE K","	# <exp> 006B"},
-/* 1D50 */ { "LETTRE MODIFICATIVE MINUSCULE M","	# <exp> 006D"},
-/* 1D51 */ { "LETTRE MODIFICATIVE MINUSCULE ENG","	# <exp> 014B"},
-/* 1D52 */ { "LETTRE MODIFICATIVE MINUSCULE O","	# <exp> 006F"},
-/* 1D53 */ { "LETTRE MODIFICATIVE MINUSCULE O OUVERT","	# <exp> 0254"},
-/* 1D54 */ { "LETTRE MODIFICATIVE MINUSCULE MOITIÉ SUPÉRIEURE DE O","	# <exp> 1D16"},
-/* 1D55 */ { "LETTRE MODIFICATIVE MINUSCULE MOITIÉ INFÉRIEURE DE O","	# <exp> 1D17"},
-/* 1D56 */ { "LETTRE MODIFICATIVE MINUSCULE P","	# <exp> 0070"},
-/* 1D57 */ { "LETTRE MODIFICATIVE MINUSCULE T","	# <exp> 0074"},
-/* 1D58 */ { "LETTRE MODIFICATIVE MINUSCULE U","	# <exp> 0075"},
-/* 1D59 */ { "LETTRE MODIFICATIVE MINUSCULE U COUCHÉ","	# <exp> 1D1D"},
-/* 1D5A */ { "LETTRE MODIFICATIVE MINUSCULE M CULBUTÉ","	# <exp> 026F"},
-/* 1D5B */ { "LETTRE MODIFICATIVE MINUSCULE V","	# <exp> 0076"},
-/* 1D5C */ { "LETTRE MODIFICATIVE MINUSCULE 'AÏN","	x (lettre minuscule latine 'aïn égyptologique - A725)\n"
+/* 1D4D */ { "LETTRE MODIFICATIVE G MINUSCULE","	# <exp> 0067"},
+/* 1D4E */ { "LETTRE MODIFICATIVE I CULBUTÉ MINUSCULE",NULL},
+/* 1D4F */ { "LETTRE MODIFICATIVE K MINUSCULE","	# <exp> 006B"},
+/* 1D50 */ { "LETTRE MODIFICATIVE M MINUSCULE","	# <exp> 006D"},
+/* 1D51 */ { "LETTRE MODIFICATIVE ENG MINUSCULE","	# <exp> 014B"},
+/* 1D52 */ { "LETTRE MODIFICATIVE O MINUSCULE","	# <exp> 006F"},
+/* 1D53 */ { "LETTRE MODIFICATIVE O OUVERT MINUSCULE","	# <exp> 0254"},
+/* 1D54 */ { "LETTRE MODIFICATIVE MOITIÉ SUPÉRIEURE DE O MINUSCULE","	# <exp> 1D16"},
+/* 1D55 */ { "LETTRE MODIFICATIVE MOITIÉ INFÉRIEURE DE O MINUSCULE","	# <exp> 1D17"},
+/* 1D56 */ { "LETTRE MODIFICATIVE P MINUSCULE","	# <exp> 0070"},
+/* 1D57 */ { "LETTRE MODIFICATIVE T MINUSCULE","	# <exp> 0074"},
+/* 1D58 */ { "LETTRE MODIFICATIVE U MINUSCULE","	# <exp> 0075"},
+/* 1D59 */ { "LETTRE MODIFICATIVE U COUCHÉ MINUSCULE","	# <exp> 1D1D"},
+/* 1D5A */ { "LETTRE MODIFICATIVE M CULBUTÉ MINUSCULE","	# <exp> 026F"},
+/* 1D5B */ { "LETTRE MODIFICATIVE V MINUSCULE","	# <exp> 0076"},
+/* 1D5C */ { "LETTRE MODIFICATIVE 'AÏN MINUSCULE","	x (lettre minuscule latine 'aïn égyptologique - A725)\n"
 	"	# <exp> 1D25"},
-/* 1D5D */ { "LETTRE MODIFICATIVE MINUSCULE BÊTA","	# <exp> 03B2"},
-/* 1D5E */ { "LETTRE MODIFICATIVE MINUSCULE GRECQUE GAMMA","	# <exp> 03B3"},
-/* 1D5F */ { "LETTRE MODIFICATIVE MINUSCULE DELTA","	# <exp> 03B4"},
-/* 1D60 */ { "LETTRE MODIFICATIVE MINUSCULE GRECQUE PHI","	# <exp> 03C6"},
-/* 1D61 */ { "LETTRE MODIFICATIVE MINUSCULE KHI","	# <exp> 03C7"},
-/* 1D62 */ { "INDICE LETTRE MINUSCULE LATINE I","	# <souscrite> 0069"},
-/* 1D63 */ { "INDICE LETTRE MINUSCULE LATINE R","	# <souscrite> 0072"},
-/* 1D64 */ { "INDICE LETTRE MINUSCULE LATINE U","	# <souscrite> 0075"},
-/* 1D65 */ { "INDICE LETTRE MINUSCULE LATINE V","	# <souscrite> 0076"},
-/* 1D66 */ { "INDICE LETTRE MINUSCULE GRECQUE BÊTA","	# <souscrite> 03B2"},
-/* 1D67 */ { "INDICE LETTRE MINUSCULE GRECQUE GAMMA","	# <souscrite> 03B3"},
-/* 1D68 */ { "INDICE LETTRE MINUSCULE GRECQUE RHÔ","	# <souscrite> 03C1"},
-/* 1D69 */ { "INDICE LETTRE MINUSCULE GRECQUE PHI","	# <souscrite> 03C6"},
-/* 1D6A */ { "INDICE LETTRE MINUSCULE GRECQUE KHI","	# <souscrite> 03C7"},
+/* 1D5D */ { "LETTRE MODIFICATIVE BÊTA MINUSCULE","	# <exp> 03B2"},
+/* 1D5E */ { "LETTRE MODIFICATIVE GAMMA GREC MINUSCULE","	# <exp> 03B3"},
+/* 1D5F */ { "LETTRE MODIFICATIVE DELTA MINUSCULE","	# <exp> 03B4"},
+/* 1D60 */ { "LETTRE MODIFICATIVE PHI GREC MINUSCULE","	# <exp> 03C6"},
+/* 1D61 */ { "LETTRE MODIFICATIVE KHI MINUSCULE","	# <exp> 03C7"},
+/* 1D62 */ { "INDICE LETTRE MINUSCULE LATINE I","	# <indice> 0069"},
+/* 1D63 */ { "INDICE LETTRE MINUSCULE LATINE R","	# <indice> 0072"},
+/* 1D64 */ { "INDICE LETTRE MINUSCULE LATINE U","	# <indice> 0075"},
+/* 1D65 */ { "INDICE LETTRE MINUSCULE LATINE V","	# <indice> 0076"},
+/* 1D66 */ { "INDICE LETTRE MINUSCULE GRECQUE BÊTA","	# <indice> 03B2"},
+/* 1D67 */ { "INDICE LETTRE MINUSCULE GRECQUE GAMMA","	# <indice> 03B3"},
+/* 1D68 */ { "INDICE LETTRE MINUSCULE GRECQUE RHÔ","	# <indice> 03C1"},
+/* 1D69 */ { "INDICE LETTRE MINUSCULE GRECQUE PHI","	# <indice> 03C6"},
+/* 1D6A */ { "INDICE LETTRE MINUSCULE GRECQUE KHI","	# <indice> 03C7"},
 /* 1D6B */ { "LETTRE MINUSCULE LATINE UE",NULL},
 /* 1D6C */ { "LETTRE MINUSCULE LATINE B TILDE MÉDIAN",NULL},
 /* 1D6D */ { "LETTRE MINUSCULE LATINE D TILDE MÉDIAN",NULL},
@@ -10229,8 +10252,8 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D76 */ { "LETTRE MINUSCULE LATINE Z TILDE MÉDIAN",NULL},
 /* 1D77 */ { "LETTRE MINUSCULE LATINE G CULBUTÉ","	* transcription du géorgien\n"
 	"	x (lettre géorgienne gan culbuté - 10F9)"},
-/* 1D78 */ { "LETTRE MODIFICATIVE CYRILLIQUE ENNE","	* remplace parfois 1D34 dans l'API étendu\n"
-	"	x (lettre modificative majuscule h - 1D34)\n"
+/* 1D78 */ { "LETTRE MODIFICATIVE ENNE CYRILLIQUE","	* remplace parfois 1D34 dans l'API étendu\n"
+	"	x (lettre modificative h majuscule - 1D34)\n"
 	"	# <exp> 043D"},
 /* 1D79 */ { "LETTRE MINUSCULE LATINE G INSULAIRE","	* ancienne notation phonétique irlandaise\n"
 	"	* la majuscule est A77D\n"
@@ -10252,7 +10275,7 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D80 */ { "LETTRE MINUSCULE LATINE B HAMEÇON PALATAL",NULL},
 /* 1D81 */ { "LETTRE MINUSCULE LATINE D HAMEÇON PALATAL",NULL},
 /* 1D82 */ { "LETTRE MINUSCULE LATINE F HAMEÇON PALATAL",NULL},
-/* 1D83 */ { "LETTRE MINUSCULE LATINE G HAMEÇON PALATAL",NULL},
+/* 1D83 */ { "LETTRE MINUSCULE LATINE G HAMEÇON PALATAL","	x (lettre minuscule latine g cursif - 0261)"},
 /* 1D84 */ { "LETTRE MINUSCULE LATINE K HAMEÇON PALATAL",NULL},
 /* 1D85 */ { "LETTRE MINUSCULE LATINE L HAMEÇON PALATAL",NULL},
 /* 1D86 */ { "LETTRE MINUSCULE LATINE M HAMEÇON PALATAL","	x (lettre minuscule latine m hameçon - 0271)"},
@@ -10277,51 +10300,51 @@ static const struct unicode_nameannot unaFR_00_1D[] = {
 /* 1D98 */ { "LETTRE MINUSCULE LATINE ECH HAMEÇON RÉTROFLEXE",NULL},
 /* 1D99 */ { "LETTRE MINUSCULE LATINE U HAMEÇON RÉTROFLEXE",NULL},
 /* 1D9A */ { "LETTRE MINUSCULE LATINE EJ HAMEÇON RÉTROFLEXE",NULL},
-/* 1D9B */ { "LETTRE MODIFICATIVE MINUSCULE ALPHA CULBUTÉ","	# <exp> 0252"},
-/* 1D9C */ { "LETTRE MODIFICATIVE MINUSCULE C","	# <exp> 0063"},
-/* 1D9D */ { "LETTRE MODIFICATIVE MINUSCULE C BOUCLÉ","	# <exp> 0255"},
-/* 1D9E */ { "LETTRE MODIFICATIVE MINUSCULE ED","	# <exp> 00F0"},
-/* 1D9F */ { "LETTRE MODIFICATIVE MINUSCULE E OUVERT RÉFLÉCHI","	# <exp> 025C"},
-/* 1DA0 */ { "LETTRE MODIFICATIVE MINUSCULE F","	# <exp> 0066"},
-/* 1DA1 */ { "LETTRE MODIFICATIVE MINUSCULE J SANS POINT BARRÉ","	# <exp> 025F"},
-/* 1DA2 */ { "LETTRE MODIFICATIVE MINUSCULE G CURSIF","	# <exp> 0261"},
-/* 1DA3 */ { "LETTRE MODIFICATIVE MINUSCULE H CULBUTÉ","	# <exp> 0265"},
-/* 1DA4 */ { "LETTRE MODIFICATIVE MINUSCULE I BARRÉ","	# <exp> 0268"},
-/* 1DA5 */ { "LETTRE MODIFICATIVE MINUSCULE IOTA","	# <exp> 0269"},
-/* 1DA6 */ { "LETTRE MODIFICATIVE PETITE CAPITALE I","	* pas destiné à l'APO\n"
-	"	x (lettre modificative majuscule i - 1D35)\n"
+/* 1D9B */ { "LETTRE MODIFICATIVE ALPHA CULBUTÉ MINUSCULE","	# <exp> 0252"},
+/* 1D9C */ { "LETTRE MODIFICATIVE C MINUSCULE","	# <exp> 0063"},
+/* 1D9D */ { "LETTRE MODIFICATIVE C BOUCLÉ MINUSCULE","	# <exp> 0255"},
+/* 1D9E */ { "LETTRE MODIFICATIVE ED MINUSCULE","	# <exp> 00F0"},
+/* 1D9F */ { "LETTRE MODIFICATIVE E OUVERT RÉFLÉCHI MINUSCULE","	# <exp> 025C"},
+/* 1DA0 */ { "LETTRE MODIFICATIVE F MINUSCULE","	# <exp> 0066"},
+/* 1DA1 */ { "LETTRE MODIFICATIVE J SANS POINT BARRÉ MINUSCULE","	# <exp> 025F"},
+/* 1DA2 */ { "LETTRE MODIFICATIVE G CURSIF MINUSCULE","	# <exp> 0261"},
+/* 1DA3 */ { "LETTRE MODIFICATIVE H CULBUTÉ MINUSCULE","	# <exp> 0265"},
+/* 1DA4 */ { "LETTRE MODIFICATIVE I BARRÉ MINUSCULE","	# <exp> 0268"},
+/* 1DA5 */ { "LETTRE MODIFICATIVE IOTA MINUSCULE","	# <exp> 0269"},
+/* 1DA6 */ { "LETTRE MODIFICATIVE I PETITE CAPITALE","	* pas destiné à l'APO\n"
+	"	x (lettre modificative i majuscule - 1D35)\n"
 	"	# <exp> 026A"},
-/* 1DA7 */ { "LETTRE MODIFICATIVE PETITE CAPITALE I BARRÉ","	# <exp> 1D7B"},
-/* 1DA8 */ { "LETTRE MODIFICATIVE MINUSCULE J À QUEUE CROISÉE","	# <exp> 029D"},
-/* 1DA9 */ { "LETTRE MODIFICATIVE MINUSCULE L HAMEÇON RÉTROFLEXE","	# <exp> 026D"},
-/* 1DAA */ { "LETTRE MODIFICATIVE MINUSCULE L HAMEÇON PALATAL","	# <exp> 1D85"},
-/* 1DAB */ { "LETTRE MODIFICATIVE PETITE CAPITALE L","	* pas destiné à l'APO\n"
-	"	x (lettre modificative majuscule l - 1D38)\n"
+/* 1DA7 */ { "LETTRE MODIFICATIVE I BARRÉ PETITE CAPITALE","	# <exp> 1D7B"},
+/* 1DA8 */ { "LETTRE MODIFICATIVE J À QUEUE CROISÉE MINUSCULE","	# <exp> 029D"},
+/* 1DA9 */ { "LETTRE MODIFICATIVE L HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 026D"},
+/* 1DAA */ { "LETTRE MODIFICATIVE L HAMEÇON PALATAL MINUSCULE","	# <exp> 1D85"},
+/* 1DAB */ { "LETTRE MODIFICATIVE L PETITE CAPITALE","	* pas destiné à l'APO\n"
+	"	x (lettre modificative l majuscule - 1D38)\n"
 	"	# <exp> 029F"},
-/* 1DAC */ { "LETTRE MODIFICATIVE MINUSCULE M HAMEÇON","	# <exp> 0271"},
-/* 1DAD */ { "LETTRE MODIFICATIVE MINUSCULE M CULBUTÉ À LONG FÛT","	# <exp> 0270"},
-/* 1DAE */ { "LETTRE MODIFICATIVE MINUSCULE N HAMEÇON À GAUCHE","	# <exp> 0272"},
-/* 1DAF */ { "LETTRE MODIFICATIVE MINUSCULE N HAMEÇON RÉTROFLEXE","	# <exp> 0273"},
-/* 1DB0 */ { "LETTRE MODIFICATIVE PETITE CAPITALE N","	* pas destiné à l'APO\n"
-	"	x (lettre modificative majuscule n - 1D3A)\n"
+/* 1DAC */ { "LETTRE MODIFICATIVE M HAMEÇON MINUSCULE","	# <exp> 0271"},
+/* 1DAD */ { "LETTRE MODIFICATIVE M CULBUTÉ À LONG FÛT MINUSCULE","	# <exp> 0270"},
+/* 1DAE */ { "LETTRE MODIFICATIVE N HAMEÇON À GAUCHE MINUSCULE","	# <exp> 0272"},
+/* 1DAF */ { "LETTRE MODIFICATIVE N HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0273"},
+/* 1DB0 */ { "LETTRE MODIFICATIVE N PETITE CAPITALE","	* pas destiné à l'APO\n"
+	"	x (lettre modificative n majuscule - 1D3A)\n"
 	"	# <exp> 0274"},
-/* 1DB1 */ { "LETTRE MODIFICATIVE MINUSCULE O BARRÉ","	# <exp> 0275"},
-/* 1DB2 */ { "LETTRE MODIFICATIVE MINUSCULE PHI","	# <exp> 0278"},
-/* 1DB3 */ { "LETTRE MODIFICATIVE MINUSCULE S HAMEÇON RÉTROFLEXE","	# <exp> 0282"},
-/* 1DB4 */ { "LETTRE MODIFICATIVE MINUSCULE ECH","	# <exp> 0283"},
-/* 1DB5 */ { "LETTRE MODIFICATIVE MINUSCULE T HAMEÇON PALATAL","	# <exp> 01AB"},
-/* 1DB6 */ { "LETTRE MODIFICATIVE MINUSCULE U BARRÉ","	# <exp> 0289"},
-/* 1DB7 */ { "LETTRE MODIFICATIVE MINUSCULE UPSILON","	# <exp> 028A"},
-/* 1DB8 */ { "LETTRE MODIFICATIVE PETITE CAPITALE U","	* pas destiné à l'APO\n"
-	"	x (lettre modificative majuscule u - 1D41)\n"
+/* 1DB1 */ { "LETTRE MODIFICATIVE O BARRÉ MINUSCULE","	# <exp> 0275"},
+/* 1DB2 */ { "LETTRE MODIFICATIVE PHI MINUSCULE","	# <exp> 0278"},
+/* 1DB3 */ { "LETTRE MODIFICATIVE S HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0282"},
+/* 1DB4 */ { "LETTRE MODIFICATIVE ECH MINUSCULE","	# <exp> 0283"},
+/* 1DB5 */ { "LETTRE MODIFICATIVE T HAMEÇON PALATAL MINUSCULE","	# <exp> 01AB"},
+/* 1DB6 */ { "LETTRE MODIFICATIVE U BARRÉ MINUSCULE","	# <exp> 0289"},
+/* 1DB7 */ { "LETTRE MODIFICATIVE UPSILON MINUSCULE","	# <exp> 028A"},
+/* 1DB8 */ { "LETTRE MODIFICATIVE U PETITE CAPITALE","	* pas destiné à l'APO\n"
+	"	x (lettre modificative u majuscule - 1D41)\n"
 	"	# <exp> 1D1C"},
-/* 1DB9 */ { "LETTRE MODIFICATIVE MINUSCULE V CROSSE","	# <exp> 028B"},
-/* 1DBA */ { "LETTRE MODIFICATIVE MINUSCULE V CULBUTÉ","	# <exp> 028C"},
-/* 1DBB */ { "LETTRE MODIFICATIVE MINUSCULE Z","	# <exp> 007A"},
-/* 1DBC */ { "LETTRE MODIFICATIVE MINUSCULE Z HAMEÇON RÉTROFLEXE","	# <exp> 0290"},
-/* 1DBD */ { "LETTRE MODIFICATIVE MINUSCULE Z BOUCLÉ","	# <exp> 0291"},
-/* 1DBE */ { "LETTRE MODIFICATIVE MINUSCULE EJ","	# <exp> 0292"},
-/* 1DBF */ { "LETTRE MODIFICATIVE MINUSCULE THÊTA","	# <exp> 03B8"},
+/* 1DB9 */ { "LETTRE MODIFICATIVE V CROSSE MINUSCULE","	# <exp> 028B"},
+/* 1DBA */ { "LETTRE MODIFICATIVE V CULBUTÉ MINUSCULE","	# <exp> 028C"},
+/* 1DBB */ { "LETTRE MODIFICATIVE Z MINUSCULE","	# <exp> 007A"},
+/* 1DBC */ { "LETTRE MODIFICATIVE Z HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0290"},
+/* 1DBD */ { "LETTRE MODIFICATIVE Z BOUCLÉ MINUSCULE","	# <exp> 0291"},
+/* 1DBE */ { "LETTRE MODIFICATIVE EJ MINUSCULE","	# <exp> 0292"},
+/* 1DBF */ { "LETTRE MODIFICATIVE THÊTA MINUSCULE","	# <exp> 03B8"},
 /* 1DC0 */ { "DIACRITIQUE ACCENT GRAVE POINTÉ","	x (diacritique accent grave - 0300)\n"
 	"	x (tréma et accent grave grecs - 1FED)"},
 /* 1DC1 */ { "DIACRITIQUE ACCENT AIGU POINTÉ","	x (diacritique accent aigu - 0301)\n"
@@ -10605,7 +10628,7 @@ static const struct unicode_nameannot unaFR_00_1E[] = {
 	"	* la minuscule est 00DF\n"
 	"	x (lettre minuscule latine s dur - 00DF)\n"
 	"	x (lettre majuscule latine s moyen scots - A7D6)"},
-/* 1E9F */ { "LETTRE MINUSCULE LATINE DELTA","	* lettre à casse unique\n"
+/* 1E9F */ { "LETTRE MINUSCULE LATINE DELTA","	* lettre sans distinction de casse\n"
 	"	x (lettre minuscule grecque delta - 03B4)"},
 /* 1EA0 */ { "LETTRE MAJUSCULE LATINE A POINT SOUSCRIT","	: 0041 0323"},
 /* 1EA1 */ { "LETTRE MINUSCULE LATINE A POINT SOUSCRIT","	: 0061 0323"},
@@ -10702,8 +10725,8 @@ static const struct unicode_nameannot unaFR_00_1E[] = {
 /* 1EFB */ { "LETTRE MINUSCULE LATINE LL MOYEN GALLOIS",NULL},
 /* 1EFC */ { "LETTRE MAJUSCULE LATINE V MOYEN GALLOIS",NULL},
 /* 1EFD */ { "LETTRE MINUSCULE LATINE V MOYEN GALLOIS",NULL},
-/* 1EFE */ { "LETTRE MAJUSCULE LATINE Y BOUCLÉ",NULL},
-/* 1EFF */ { "LETTRE MINUSCULE LATINE Y BOUCLÉ",NULL}
+/* 1EFE */ { "LETTRE MAJUSCULE LATINE Y À ŒILLET",NULL},
+/* 1EFF */ { "LETTRE MINUSCULE LATINE Y À ŒILLET",NULL}
 };
 
 UN_DLL_LOCAL
@@ -11251,38 +11274,41 @@ static const struct unicode_nameannot unaFR_00_20[] = {
 /* 207E */ { "EXPOSANT PARENTHÈSE DROITE","	# <exp> 0029"},
 /* 207F */ { "EXPOSANT LETTRE MINUSCULE LATINE N","	* fonctionne comme une lettre modificative\n"
 	"	# <exp> 006E"},
-/* 2080 */ { "INDICE ZÉRO","	# <souscrite> 0030"},
-/* 2081 */ { "INDICE UN","	# <souscrite> 0031"},
-/* 2082 */ { "INDICE DEUX","	# <souscrite> 0032"},
-/* 2083 */ { "INDICE TROIS","	# <souscrite> 0033"},
-/* 2084 */ { "INDICE QUATRE","	# <souscrite> 0034"},
-/* 2085 */ { "INDICE CINQ","	# <souscrite> 0035"},
-/* 2086 */ { "INDICE SIX","	# <souscrite> 0036"},
-/* 2087 */ { "INDICE SEPT","	# <souscrite> 0037"},
-/* 2088 */ { "INDICE HUIT","	# <souscrite> 0038"},
-/* 2089 */ { "INDICE NEUF","	# <souscrite> 0039"},
-/* 208A */ { "INDICE SIGNE PLUS","	# <souscrite> 002B"},
-/* 208B */ { "INDICE SIGNE MOINS","	# <souscrite> 2212"},
-/* 208C */ { "INDICE SIGNE ÉGAL","	# <souscrite> 003D"},
-/* 208D */ { "INDICE PARENTHÈSE GAUCHE","	# <souscrite> 0028"},
-/* 208E */ { "INDICE PARENTHÈSE DROITE","	# <souscrite> 0029"},
-/* 208F */ { NULL,NULL},
-/* 2090 */ { "INDICE LETTRE MINUSCULE LATINE A","	# <souscrite> 0061"},
-/* 2091 */ { "INDICE LETTRE MINUSCULE LATINE E","	# <souscrite> 0065"},
-/* 2092 */ { "INDICE LETTRE MINUSCULE LATINE O","	# <souscrite> 006F"},
-/* 2093 */ { "INDICE LETTRE MINUSCULE LATINE X","	# <souscrite> 0078"},
-/* 2094 */ { "INDICE LETTRE MINUSCULE LATINE SCHWA","	# <souscrite> 0259"},
-/* 2095 */ { "INDICE LETTRE MINUSCULE LATINE H","	# <souscrite> 0068"},
-/* 2096 */ { "INDICE LETTRE MINUSCULE LATINE K","	# <souscrite> 006B"},
-/* 2097 */ { "INDICE LETTRE MINUSCULE LATINE L","	# <souscrite> 006C"},
-/* 2098 */ { "INDICE LETTRE MINUSCULE LATINE M","	# <souscrite> 006D"},
-/* 2099 */ { "INDICE LETTRE MINUSCULE LATINE N","	# <souscrite> 006E"},
-/* 209A */ { "INDICE LETTRE MINUSCULE LATINE P","	# <souscrite> 0070"},
-/* 209B */ { "INDICE LETTRE MINUSCULE LATINE S","	# <souscrite> 0073"},
-/* 209C */ { "INDICE LETTRE MINUSCULE LATINE T","	# <souscrite> 0074"},
-/* 209D */ { NULL,NULL},
-/* 209E */ { NULL,NULL},
-/* 209F */ { NULL,NULL},
+/* 2080 */ { "INDICE ZÉRO","	# <indice> 0030"},
+/* 2081 */ { "INDICE UN","	# <indice> 0031"},
+/* 2082 */ { "INDICE DEUX","	# <indice> 0032"},
+/* 2083 */ { "INDICE TROIS","	# <indice> 0033"},
+/* 2084 */ { "INDICE QUATRE","	# <indice> 0034"},
+/* 2085 */ { "INDICE CINQ","	# <indice> 0035"},
+/* 2086 */ { "INDICE SIX","	# <indice> 0036"},
+/* 2087 */ { "INDICE SEPT","	# <indice> 0037"},
+/* 2088 */ { "INDICE HUIT","	# <indice> 0038"},
+/* 2089 */ { "INDICE NEUF","	# <indice> 0039"},
+/* 208A */ { "INDICE SIGNE PLUS","	# <indice> 002B"},
+/* 208B */ { "INDICE SIGNE MOINS","	# <indice> 2212"},
+/* 208C */ { "INDICE SIGNE ÉGAL","	# <indice> 003D"},
+/* 208D */ { "INDICE PARENTHÈSE GAUCHE","	# <indice> 0028"},
+/* 208E */ { "INDICE PARENTHÈSE DROITE","	# <indice> 0029"},
+/* 208F */ { "LETTRE MODIFICATIVE LIGNE VERTICALE HAUTE ET BASSE","	* accent primaire ou secondaire variable\n"
+	"	* précède la lettre ou la syllabe modifiée\n"
+	"	x (lettre modificative ligne verticale - 02C8)\n"
+	"	x (lettre modificative ligne verticale basse - 02CC)"},
+/* 2090 */ { "INDICE LETTRE MINUSCULE LATINE A","	# <indice> 0061"},
+/* 2091 */ { "INDICE LETTRE MINUSCULE LATINE E","	# <indice> 0065"},
+/* 2092 */ { "INDICE LETTRE MINUSCULE LATINE O","	# <indice> 006F"},
+/* 2093 */ { "INDICE LETTRE MINUSCULE LATINE X","	# <indice> 0078"},
+/* 2094 */ { "INDICE LETTRE MINUSCULE LATINE SCHWA","	# <indice> 0259"},
+/* 2095 */ { "INDICE LETTRE MINUSCULE LATINE H","	# <indice> 0068"},
+/* 2096 */ { "INDICE LETTRE MINUSCULE LATINE K","	# <indice> 006B"},
+/* 2097 */ { "INDICE LETTRE MINUSCULE LATINE L","	# <indice> 006C"},
+/* 2098 */ { "INDICE LETTRE MINUSCULE LATINE M","	# <indice> 006D"},
+/* 2099 */ { "INDICE LETTRE MINUSCULE LATINE N","	# <indice> 006E"},
+/* 209A */ { "INDICE LETTRE MINUSCULE LATINE P","	# <indice> 0070"},
+/* 209B */ { "INDICE LETTRE MINUSCULE LATINE S","	# <indice> 0073"},
+/* 209C */ { "INDICE LETTRE MINUSCULE LATINE T","	# <indice> 0074"},
+/* 209D */ { "INDICE LETTRE MINUSCULE LATINE W","	# <indice> 0077"},
+/* 209E */ { "INDICE LETTRE MINUSCULE LATINE Y","	# <indice> 0079"},
+/* 209F */ { "INDICE LETTRE MINUSCULE LATINE Z","	# <indice> 007A"},
 /* 20A0 */ { "SYMBOLE ÉCU","	* caractère prévu pour l'ECU, unité de compte électronique obsolète de la Communauté européenne ; ce caractère est caduc et n'a guère été utilisé\n"
 	"	* l'ECU n'est pas l'euro !\n"
 	"	x (symbole euro - 20AC)"},
@@ -11309,13 +11335,14 @@ static const struct unicode_nameannot unaFR_00_20[] = {
 /* 20AC */ { "SYMBOLE EURO","	* symbole monétaire pour l'Union monétaire européenne\n"
 	"	* l'euro n'est pas l'ECU\n"
 	"	x (symbole écu - 20A0)"},
-/* 20AD */ { "SYMBOLE KIP","	* Laos"},
+/* 20AD */ { "SYMBOLE KIP","	* Laos\n"
+	"	x (lettre majuscule latine k barré horizontalement - 1DF48)"},
 /* 20AE */ { "SYMBOLE TOUGRIK","	* Mongolie\n"
 	"	* translittération aussi en tougroug, tougric, tougrog, togrog"},
 /* 20AF */ { "SYMBOLE DRACHME","	* Grèce"},
 /* 20B0 */ { "SYMBOLE PFENNIG","	* Allemagne\n"
 	"	* forme stylisée de la lettre minuscule d (pour « denarius », denier) en écriture cursive allemande (Kurrentschrift)"},
-/* 20B1 */ { "SYMBOLE PESO","	= symbole peso philippin\n"
+/* 20B1 */ { "SYMBOLE PESO","	= symbole du peso philippin\n"
 	"	* Philippines\n"
 	"	* le symbole dollar s'utilise pour le peso dans de nombreux pays d'Amérique latine\n"
 	"	x (symbole dollar - 0024)\n"
@@ -11323,7 +11350,7 @@ static const struct unicode_nameannot unaFR_00_20[] = {
 /* 20B2 */ { "SYMBOLE GUARANI","	* Paraguay\n"
 	"	* souvent représenté au moyen de « G. » ou de « Gs. »"},
 /* 20B3 */ { "SYMBOLE AUSTRAL","	* Argentine\n"
-	"	* symbole pour l'austral, unité monétaire remplacée par le peso argentin"},
+	"	* il a été remplacé par le peso argentin (sous le nom de « peso convertible »)"},
 /* 20B4 */ { "SYMBOLE HRYVNIA","	* Ukraine"},
 /* 20B5 */ { "SYMBOLE CEDI","	* Ghana\n"
 	"	* le glyphe peut ressembler à 023B ou à un C avec une petite barre verticale traversant l'arc supérieur\n"
@@ -11347,9 +11374,10 @@ static const struct unicode_nameannot unaFR_00_20[] = {
 /* 20BF */ { "SYMBOLE BITCOIN","	* une crypto-monnaie"},
 /* 20C0 */ { "SYMBOLE SOM","	* Kirghizistan"},
 /* 20C1 */ { "SYMBOLE RIYAL SAOUDIEN","	* Arabie saoudite"},
-/* 20C2 */ { NULL,NULL},
-/* 20C3 */ { NULL,NULL},
-/* 20C4 */ { NULL,NULL},
+/* 20C2 */ { "SYMBOLE RUFIYAA","	= symbole de la roupie maldivienne\n"
+	"	* Maldives"},
+/* 20C3 */ { "SYMBOLE DIRHAM ÉMIRATI","	= symbole du dirham des Émirats arabes unis"},
+/* 20C4 */ { "SYMBOLE RIYAL OMANAIS",NULL},
 /* 20C5 */ { NULL,NULL},
 /* 20C6 */ { NULL,NULL},
 /* 20C7 */ { NULL,NULL},
@@ -11510,7 +11538,7 @@ static const struct unicode_nameannot unaFR_00_21[] = {
 /* 211E */ { "ORDONNANCES","	= prescriptions"},
 /* 211F */ { "RÉPONS",NULL},
 /* 2120 */ { "SYMBOLE MARQUE DE SERVICE","	# <exp> 0053 004D"},
-/* 2121 */ { "SYMBOLE TÉLÉPHONE","	* le symbole peut être présenté sous la forme d'une minuscule, d'une petite capitale ou d'une lettre suscrite\n"
+/* 2121 */ { "SYMBOLE TÉLÉPHONE","	* le symbole peut être présenté sous la forme d'une minuscule, d'une petite capitale ou d'une lettre en exposant\n"
 	"	x (téléphone noir - 260E)\n"
 	"	x (symbole d'emplacement du téléphone - 2706)\n"
 	"	x (récepteur téléphonique - 1F4DE)\n"
@@ -11593,7 +11621,7 @@ static const struct unicode_nameannot unaFR_00_21[] = {
 	"	# <police> 0069 lettre minuscule latine i"},
 /* 213A */ { "MAJUSCULE Q COUCHÉ","	* marque de cahier en reliure, indice de collationnement\n"
 	"	* tiré de la norme ISO 5426-2:1996"},
-/* 213B */ { "SYMBOLE TÉLÉCOPIE","	* le symbole peut être présenté sous la forme d'une minuscule, d'une petite capitale ou d'une lettre suscrite\n"
+/* 213B */ { "SYMBOLE TÉLÉCOPIE","	* le symbole peut être présenté sous la forme d'une minuscule, d'une petite capitale ou d'une lettre en exposant\n"
 	"	x (symbole téléphone - 2121)\n"
 	"	x (télécopieur - 1F4E0)\n"
 	"	# 0046 0041 0058"},
@@ -11691,7 +11719,8 @@ static const struct unicode_nameannot unaFR_00_21[] = {
 /* 2188 */ { "CHIFFRE ROMAIN CENT MILLE",NULL},
 /* 2189 */ { "FRACTION ORDINAIRE ZÉRO TIERS","	* s'utilise pour les scores de baseball, tiré d'ARIB STD-B24\n"
 	"	# <fraction> 0030 2044 0033"},
-/* 218A */ { "CHIFFRE DEUX CULBUTÉ","	* chiffre pour 10 dans certains systèmes duodécimaux"},
+/* 218A */ { "CHIFFRE DEUX CULBUTÉ","	* chiffre pour 10 dans certains systèmes duodécimaux\n"
+	"	x (lettre majuscule latine r cursif - AB6C)"},
 /* 218B */ { "CHIFFRE TROIS CULBUTÉ","	* chiffre pour 11 dans certains systèmes duodécimaux\n"
 	"	x (lettre majuscule latine e ouvert - 0190)\n"
 	"	x (constante d'euler - 2107)\n"
@@ -11739,8 +11768,8 @@ static const struct unicode_nameannot unaFR_00_21[] = {
 /* 21A8 */ { "FLÈCHE HAUT-BAS SUR BASE",NULL},
 /* 21A9 */ { "FLÈCHE VERS LA GAUCHE À CROCHET",NULL},
 /* 21AA */ { "FLÈCHE VERS LA DROITE À CROCHET",NULL},
-/* 21AB */ { "FLÈCHE VERS LA GAUCHE À BOUCLE",NULL},
-/* 21AC */ { "FLÈCHE VERS LA DROITE À BOUCLE",NULL},
+/* 21AB */ { "FLÈCHE VERS LA GAUCHE À ŒILLET",NULL},
+/* 21AC */ { "FLÈCHE VERS LA DROITE À ŒILLET",NULL},
 /* 21AD */ { "FLÈCHE GAUCHE-DROITE ONDULÉE",NULL},
 /* 21AE */ { "FLÈCHE GAUCHE-DROITE BARRÉE","	* négation de 2194\n"
 	"	: 2194 0338"},
@@ -11808,8 +11837,8 @@ static const struct unicode_nameannot unaFR_00_21[] = {
 /* 21E5 */ { "FLÈCHE VERS LA DROITE JUSQU'À UN TAQUET","	= tabulation"},
 /* 21E6 */ { "FLÈCHE BLANCHE VERS LA GAUCHE","	x (flèche blanche nord-est - 2B00)"},
 /* 21E7 */ { "FLÈCHE BLANCHE VERS LE HAUT","	= majuscules\n"
-	"	= sélection du niveau 2 (ISO 9995-7)"},
-/* 21E8 */ { "FLÈCHE BLANCHE VERS LA DROITE","	= sélection de groupe (ISO 9995-7)"},
+	"	= sélection du niveau 2 (ISO/CEI 9995-7)"},
+/* 21E8 */ { "FLÈCHE BLANCHE VERS LA DROITE","	= sélection de groupe (ISO/CEI 9995-7)"},
 /* 21E9 */ { "FLÈCHE BLANCHE VERS LE BAS",NULL},
 /* 21EA */ { "FLÈCHE BLANCHE D'UN TAQUET VERS LE HAUT","	= verrouillage des majuscules"},
 /* 21EB */ { "FLÈCHE BLANCHE VERS LE HAUT SUR SOCLE","	= verrouillage niveau 2"},
@@ -11911,7 +11940,7 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 	"	x (angle droit réfléchi - 2BFE)"},
 /* 2220 */ { "ANGLE","	* utilisé dans des contextes astrologiques pour l'aspect semi-carré\n"
 	"	x (angle aigu - 299F)"},
-/* 2221 */ { "ANGLE MESURÉ",NULL},
+/* 2221 */ { "ANGLE MESURÉ","	x (angle mesuré à double arc - 1CEF9)"},
 /* 2222 */ { "ANGLE SPHÉRIQUE","	= arc angulaire"},
 /* 2223 */ { "EST UN DIVISEUR DE","	= tel que\n"
 	"	= tige APL\n"
@@ -11966,23 +11995,26 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 	"	x (signe négation - 00AC)\n"
 	"	x (petit tilde - 02DC)"},
 /* 223D */ { "OPÉRATEUR TILDE RÉFLÉCHI","	= s couché\n"
-	"	* le tilde renversé et le s couché sont des variantes de glyphes"},
+	"	* le tilde réfléchi et le s couché sont des variantes de glyphe\n"
+	"	~ 223D FE00 utilisant le S couché"},
 /* 223E */ { "S COUCHÉ RENVERSÉ","	= le plus positif"},
-/* 223F */ { "SINUSOÏDE","	= courant alternatif"},
-/* 2240 */ { "PRODUIT EN COURONNE",NULL},
+/* 223F */ { "SINUSOÏDE","	= courant alternatif\n"
+	"	x (courant alternatif - 23E6)"},
+/* 2240 */ { "PRODUIT EN COURONNE","	x (tilde vertical - 2E2F)"},
 /* 2241 */ { "NON TILDE","	= pas équivalent à\n"
 	"	: 223C 0338"},
-/* 2242 */ { "MOINS TILDE",NULL},
-/* 2243 */ { "ASYMPTOTIQUEMENT ÉGAL À",NULL},
+/* 2242 */ { "MOINS TILDE","	~ 2242 FE00 utilisant le S couché"},
+/* 2243 */ { "ASYMPTOTIQUEMENT ÉGAL À","	~ 2243 FE00 utilisant le S couché"},
 /* 2244 */ { "NON ASYMPTOTIQUEMENT ÉGAL À","	: 2243 0338"},
 /* 2245 */ { "APPROXIMATIVEMENT ÉGAL À","	x (approximativement égal ou égal à - 2A70)"},
 /* 2246 */ { "APPROXIMATIVEMENT MAIS NON STRICTEMENT ÉGAL À",NULL},
 /* 2247 */ { "NI APPROXIMATIVEMENT NI STRICTEMENT ÉGAL À","	: 2245 0338"},
-/* 2248 */ { "PRESQUE ÉGAL À","	= asymptotique à"},
+/* 2248 */ { "PRESQUE ÉGAL À","	= asymptotique à\n"
+	"	~ 2248 FE00 utilisant le S couché"},
 /* 2249 */ { "NON PRESQUE ÉGAL À","	: 2248 0338"},
 /* 224A */ { "PRESQUE ÉGAL OU ÉGAL À",NULL},
 /* 224B */ { "TRIPLE TILDE",NULL},
-/* 224C */ { "ENTIÈREMENT ÉGAL À","	* le tilde renversé et le s couché sont des variantes de glyphes"},
+/* 224C */ { "ENTIÈREMENT ÉGAL À","	* le tilde réfléchi et le s couché sont des variantes de glyphe"},
 /* 224D */ { "ÉQUIVALENT À",NULL},
 /* 224E */ { "GÉOMÉTRIQUEMENT ÉQUIVALENT À",NULL},
 /* 224F */ { "DIFFÉRENCE ENTRE",NULL},
@@ -12009,8 +12041,10 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 /* 2261 */ { "IDENTIQUE À","	= congru à, identiteur"},
 /* 2262 */ { "NON IDENTIQUE À","	: 2261 0338"},
 /* 2263 */ { "STRICTEMENT ÉQUIVALENT À",NULL},
-/* 2264 */ { "INFÉRIEUR OU ÉGAL À","	x (signe inférieur à - 003C)"},
-/* 2265 */ { "SUPÉRIEUR OU ÉGAL À","	x (signe supérieur à - 003E)"},
+/* 2264 */ { "INFÉRIEUR OU ÉGAL À","	x (signe inférieur à - 003C)\n"
+	"	x (angle avec barre souscrite - 29A4)"},
+/* 2265 */ { "SUPÉRIEUR OU ÉGAL À","	x (signe supérieur à - 003E)\n"
+	"	x (angle réfléchi avec barre souscrite - 29A5)"},
 /* 2266 */ { "INFÉRIEUR À SUR ÉGAL À",NULL},
 /* 2267 */ { "SUPÉRIEUR À SUR ÉGAL À",NULL},
 /* 2268 */ { "INFÉRIEUR MAIS PAS ÉGAL À","	x (inférieur à et pas égal à en une ligne - 2A87)\n"
@@ -12036,10 +12070,12 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 /* 227A */ { "PRÉCÈDE","	= est dominé (notation de Hardy)\n"
 	"	x (précède sous relation - 22B0)"},
 /* 227B */ { "SUIT","	x (suit sous relation - 22B1)"},
-/* 227C */ { "PRÉCÈDE OU EST ÉGAL À",NULL},
-/* 227D */ { "SUIT OU EST ÉGAL À",NULL},
-/* 227E */ { "PRÉCÈDE OU EST ÉQUIVALENT À",NULL},
-/* 227F */ { "SUIT OU EST ÉQUIVALENT À",NULL},
+/* 227C */ { "PRÉCÈDE OU EST ÉGAL À","	x (précède sur signe égal en une ligne - 2AAF)\n"
+	"	x (précède sur signe égal - 2AB3)"},
+/* 227D */ { "SUIT OU EST ÉGAL À","	x (suit sur signe égal en une ligne - 2AB0)\n"
+	"	x (suit sur signe égal - 2AB4)"},
+/* 227E */ { "PRÉCÈDE OU EST ÉQUIVALENT À","	x (précède sur presque égal à - 2AB7)"},
+/* 227F */ { "SUIT OU EST ÉQUIVALENT À","	x (suit sur presque égal à - 2AB8)"},
 /* 2280 */ { "NE PRÉCÈDE PAS","	: 227A 0338"},
 /* 2281 */ { "NE SUIT PAS","	: 227B 0338"},
 /* 2282 */ { "SOUS-ENSEMBLE DE","	x (crampillon couché gauche - 2E26)"},
@@ -12167,7 +12203,7 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 /* 22CA */ { "PRODUIT SEMI-DIRECT À DROITE DE FACTEUR NORMAL",NULL},
 /* 22CB */ { "PRODUIT SEMI-DIRECT À GAUCHE",NULL},
 /* 22CC */ { "PRODUIT SEMI-DIRECT À DROITE","	x (lambda d'insertion - 2041)"},
-/* 22CD */ { "ÉGAL TILDE RENVERSÉ",NULL},
+/* 22CD */ { "ÉGAL TILDE RENVERSÉ","	~ 22CD FE00 utilisant le S couché"},
 /* 22CE */ { "OU LOGIQUE RECOURBÉ",NULL},
 /* 22CF */ { "ET LOGIQUE RECOURBÉ",NULL},
 /* 22D0 */ { "SOUS-ENSEMBLE DOUBLE",NULL},
@@ -12182,8 +12218,10 @@ static const struct unicode_nameannot unaFR_00_22[] = {
 /* 22D9 */ { "CONSIDÉRABLEMENT SUPÉRIEUR À",NULL},
 /* 22DA */ { "INFÉRIEUR OU ÉGAL OU SUPÉRIEUR À","	~ 22DA FE00 avec un égal incliné"},
 /* 22DB */ { "SUPÉRIEUR OU ÉGAL OU INFÉRIEUR À","	~ 22DB FE00 avec un égal incliné"},
-/* 22DC */ { "ÉGAL OU INFÉRIEUR À",NULL},
-/* 22DD */ { "ÉGAL OU SUPÉRIEUR À",NULL},
+/* 22DC */ { "ÉGAL OU INFÉRIEUR À","	x (égal à incliné ou inférieur à - 2A95)\n"
+	"	~ 22DC FE00 avec un égal horizontal"},
+/* 22DD */ { "ÉGAL OU SUPÉRIEUR À","	x (égal à incliné ou supérieur à - 2A96)\n"
+	"	~ 22DD FE00 avec un égal horizontal"},
 /* 22DE */ { "ÉGAL OU PRÉCÈDE",NULL},
 /* 22DF */ { "ÉGAL OU SUIT",NULL},
 /* 22E0 */ { "NI PRÉCÉDANT NI ÉGAL À","	: 227C 0338"},
@@ -12262,17 +12300,18 @@ static const struct unicode_nameannot unaFR_00_23[] = {
 /* 2312 */ { "ARC","	= position d'une ligne\n"
 	"	x (demi-cercle supérieur - 25E0)"},
 /* 2313 */ { "SEGMENT","	= position d'une surface"},
-/* 2314 */ { "SECTEUR",NULL},
+/* 2314 */ { "SECTEUR","	x (secteur à corde - 1CEF6)"},
 /* 2315 */ { "ENREGISTREUR TÉLÉPHONIQUE",NULL},
 /* 2316 */ { "REPÈRE DE CALAGE","	= croix de repérage\n"
 	"	x (repère de calage carré - 2BD0)"},
 /* 2317 */ { "CARRÉ DE VISUALISATION","	x (égal et parallèle à - 22D5)"},
 /* 2318 */ { "SYMBOLE DE POINT D'INTÉRÊT","	= touche commande (1.0)\n"
-	"	= touche du système d'exploitation (ISO 9995-7)"},
+	"	= touche du système d'exploitation (ISO/CEI 9995-7)"},
 /* 2319 */ { "SIGNE NÉGATION CULBUTÉ","	= repère de ligne"},
 /* 231A */ { "MONTRE","	x (réveille-matin - 23F0)\n"
 	"	x (cadran d'horloge à une heure - 1F550)"},
-/* 231B */ { "SABLIER","	= symbole alchimique de l'heure"},
+/* 231B */ { "SABLIER","	= symbole alchimique de l'heure\n"
+	"	x (sablier blanc - 29D6)"},
 /* 231C */ { "COIN NORD-OUEST","	x (anglet de substitution - 2E00)\n"
 	"	x (anglet supérieur gauche - 2E22)"},
 /* 231D */ { "COIN NORD-EST",NULL},
@@ -12331,7 +12370,7 @@ static const struct unicode_nameannot unaFR_00_23[] = {
 /* 2347 */ { "SYMBOLE DE FONCTION APL QUADRAT LIBÉRAL",NULL},
 /* 2348 */ { "SYMBOLE DE FONCTION APL QUADRAT CONSERVATEUR",NULL},
 /* 2349 */ { "SYMBOLE DE FONCTION APL SATURNE","	x (ensemble vide réfléchi - 29B0)"},
-/* 234A */ { "SYMBOLE DE FONCTION APL TAQUET VERS LE BAS BARRE SOUSCRITE","	* l'appellation recommandée pour les taquets APL suit maintenant la convention de Londres dans la norme ISO/CEI 13751:2000 (APL étendu)\n"
+/* 234A */ { "SYMBOLE DE FONCTION APL TAQUET VERS LE BAS BARRE SOUSCRITE","	* l'appellation recommandée pour les taquets APL suit maintenant la convention de Londres dans la norme ISO/CEI 13751:2001 (APL étendu)\n"
 	"	x (taquet vers le haut - 22A5)"},
 /* 234B */ { "SYMBOLE DE FONCTION APL SAPIN","	= parapluie"},
 /* 234C */ { "SYMBOLE DE FONCTION APL QUADRAT CIRCONFLEXE RENVERSÉ",NULL},
@@ -12384,9 +12423,9 @@ static const struct unicode_nameannot unaFR_00_23[] = {
 /* 237A */ { "SYMBOLE DE FONCTION APL ALPHA",NULL},
 /* 237B */ { "SIGNE DE NON-VÉRIFICATION","	* tiré de la norme ISO 2047\n"
 	"	* symbole pour « accusé de réception négatif »"},
-/* 237C */ { "ANGLE DROIT AVEC FLÈCHE EN ZIGZAG VERS LE BAS",NULL},
-/* 237D */ { "BOÎTE OUVERTE À ÉPAULEMENT","	* tiré de la norme ISO 9995-7\n"
-	"	* symbole de touche pour « espace insécable »\n"
+/* 237C */ { "ANGLE DROIT AVEC FLÈCHE EN ZIGZAG VERS LE BAS","	= azimut"},
+/* 237D */ { "BOÎTE OUVERTE À ÉPAULEMENT","	* tiré de la norme ISO/CEI 9995-7\n"
+	"	* symbole de clavier pour l'espace insécable\n"
 	"	x (boîte ouverte - 2423)"},
 /* 237E */ { "SYMBOLE SONNERIE","	* tiré de la norme ISO 2047\n"
 	"	x (symbole de cloche d'alarme - 1FBFA)"},
@@ -12395,32 +12434,34 @@ static const struct unicode_nameannot unaFR_00_23[] = {
 /* 2380 */ { "SYMBOLE INSERTION",NULL},
 /* 2381 */ { "SYMBOLE SOULIGNEMENT CONTINU",NULL},
 /* 2382 */ { "SYMBOLE SOULIGNEMENT DISCONTINU",NULL},
-/* 2383 */ { "SYMBOLE INSISTANCE","	= mise en valeur"},
+/* 2383 */ { "SYMBOLE INSISTANCE","	= symbole de mise en valeur"},
 /* 2384 */ { "SYMBOLE COMPOSITION",NULL},
 /* 2385 */ { "CARRÉ BLANC AVEC LIGNE MÉDIANE VERTICALE","	= centrage"},
 /* 2386 */ { "SYMBOLE ENTRÉE",NULL},
 /* 2387 */ { "SYMBOLE DE TOUCHE ALTERNATIVE","	= touche alt"},
-/* 2388 */ { "SYMBOLE BARRE À ROUE","	= contrôle\n"
+/* 2388 */ { "SYMBOLE DE BARRE","	= contrôle\n"
 	"	x (roue de dharma - 2638)"},
 /* 2389 */ { "BARRE HORIZONTALE ENCOCHÉE CERCLÉE","	= pause"},
 /* 238A */ { "TRIANGLE POINTE VERS LE BAS CERCLÉ","	= arrêt"},
 /* 238B */ { "CERCLE BRISÉ À FLÈCHE NORD-OUEST","	= échappement"},
-/* 238C */ { "SYMBOLE DÉFAIRE","	= renoncement"},
+/* 238C */ { "SYMBOLE DÉFAIRE","	= symbole d'annulation\n"
+	"	= renoncement"},
 /* 238D */ { "SYMBOLE MONOSTABLE",NULL},
 /* 238E */ { "SYMBOLE HYSTÉRÉSIS",NULL},
-/* 238F */ { "SYMBOLE SORTIE EN CIRCUIT OUVERT DE TYPE H",NULL},
-/* 2390 */ { "SYMBOLE SORTIE EN CIRCUIT OUVERT DE TYPE L",NULL},
-/* 2391 */ { "SYMBOLE SORTIE PASSIVE ABAISSEUSE",NULL},
-/* 2392 */ { "SYMBOLE SORTIE PASSIVE ÉLEVEUSE",NULL},
-/* 2393 */ { "SYMBOLE COURANT CONTINU FORME DEUX",NULL},
-/* 2394 */ { "SYMBOLE FONCTION LOGICIELLE","	x (hexagone blanc - 2B21)"},
+/* 238F */ { "SYMBOLE DE SORTIE À CIRCUIT OUVERT DE TYPE H",NULL},
+/* 2390 */ { "SYMBOLE DE SORTIE À CIRCUIT OUVERT DE TYPE L",NULL},
+/* 2391 */ { "SYMBOLE DE SORTIE À RAPPEL BAS PASSIF",NULL},
+/* 2392 */ { "SYMBOLE DE SORTIE À RAPPEL HAUT PASSIF",NULL},
+/* 2393 */ { "SYMBOLE DE COURANT CONTINU FORME DEUX","	x (rectitude - 23E4)"},
+/* 2394 */ { "SYMBOLE DE FONCTION LOGICIELLE","	x (hexagone blanc - 2B21)"},
 /* 2395 */ { "SYMBOLE DE FONCTION APL QUADRAT","	x (symbole de fonction apl quadrat mince - 2337)\n"
 	"	x (rectangle vertical blanc - 25AF)"},
 /* 2396 */ { "SYMBOLE DE TOUCHE SÉPARATEUR DÉCIMAL",NULL},
 /* 2397 */ { "PAGE PRÉCÉDENTE","	x (back avec flèche vers la gauche suscrite - 1F519)"},
 /* 2398 */ { "PAGE SUIVANTE",NULL},
-/* 2399 */ { "SYMBOLE IMPRIMER ÉCRAN",NULL},
-/* 239A */ { "SYMBOLE EFFACER ÉCRAN","	x (diacritique écran englobant - 20E2)"},
+/* 2399 */ { "SYMBOLE IMPRIMER ÉCRAN","	= symbole d'impression écran"},
+/* 239A */ { "SYMBOLE EFFACER ÉCRAN","	= symbole d'effacement écran\n"
+	"	x (diacritique écran englobant - 20E2)"},
 /* 239B */ { "ARC SUPÉRIEUR DE PARENTHÈSE GAUCHE",NULL},
 /* 239C */ { "RALLONGE DE PARENTHÈSE GAUCHE",NULL},
 /* 239D */ { "ARC INFÉRIEUR DE PARENTHÈSE GAUCHE",NULL},
@@ -12504,9 +12545,10 @@ static const struct unicode_nameannot unaFR_00_23[] = {
 /* 23E1 */ { "CROCHET EN ÉCAILLE INFÉRIEUR","	x (forme de présentation de crochet en écaille droit vertical - FE3A)"},
 /* 23E2 */ { "TRAPÈZE BLANC",NULL},
 /* 23E3 */ { "ANNEAU DE BENZÈNE AVEC CERCLE",NULL},
-/* 23E4 */ { "RECTITUDE",NULL},
+/* 23E4 */ { "RECTITUDE","	= symbole de courant continu forme un\n"
+	"	x (symbole de courant continu forme deux - 2393)"},
 /* 23E5 */ { "PLANÉITÉ",NULL},
-/* 23E6 */ { "COURANT ALTERNATIF",NULL},
+/* 23E6 */ { "COURANT ALTERNATIF","	x (sinusoïde - 223F)"},
 /* 23E7 */ { "INTERSECTION ÉLECTRIQUE",NULL},
 /* 23E8 */ { "SYMBOLE EXPOSANT DÉCIMAL","	* jeton Algol-60 pour les littéraux en notation scientifique"},
 /* 23E9 */ { "DOUBLE TRIANGLE NOIR POINTANT VERS LA DROITE","	= avance rapide"},
@@ -12597,7 +12639,7 @@ static const struct unicode_nameannot unaFR_00_24[] = {
 /* 2423 */ { "BOÎTE OUVERTE","	* symbole visuel pour l'espace\n"
 	"	x (alésage - 2334)"},
 /* 2424 */ { "SYMBOLE POUR NOUVELLE LIGNE",NULL},
-/* 2425 */ { "SYMBOLE POUR SUPPRESSION FORME DEUX","	* tiré de la norme ISO 9995-7\n"
+/* 2425 */ { "SYMBOLE POUR SUPPRESSION FORME DEUX","	* tiré de la norme ISO/CEI 9995-7\n"
 	"	* symbole sur le clavier pour la suppression irréversible"},
 /* 2426 */ { "SYMBOLE POUR SUBSTITUTION FORME DEUX","	* tiré de la norme ISO 2047\n"
 	"	x (point d'interrogation arabe - 061F)"},
@@ -13085,10 +13127,12 @@ static const struct unicode_nameannot unaFR_00_25[] = {
 /* 25C9 */ { "CERCLE BLANC ÉVIDÉ","	= petit cercle noir inscrit dans un cercle blanc, annelet blanc, œil de poisson\n"
 	"	= tainome (« œil de daurade », nom japonais pour cette puce typographique)"},
 /* 25CA */ { "RHOMBE","	x (enseigne de carreau blanche - 2662)"},
-/* 25CB */ { "CERCLE BLANC","	x (diacritique cercle englobant - 20DD)\n"
+/* 25CB */ { "CERCLE BLANC","	* cinquième jour (taian) dans un système d'annotation de six jours (« Rokuyō ») utilisé dans les calendriers traditionnels japonais\n"
+	"	x (diacritique cercle englobant - 20DD)\n"
 	"	x (grand cercle - 25EF)\n"
 	"	x (cercle épais - 2B58)\n"
 	"	x (zéro idéographique - 3007)\n"
+	"	x (symbole tomobiki - 1F1AE)\n"
 	"	x (symbole de la pleine lune - 1F315)"},
 /* 25CC */ { "CERCLE POINTILLÉ","	* remarquez que le glyphe-témoin utilisé pour ce caractère est à dessein plus grand que le glyphe circulaire pointillé qui est utilisé dans cette norme pour désigner un diacritique ; voir, par exemple, 0300"},
 /* 25CD */ { "CERCLE HACHURÉ VERTICALEMENT",NULL},
@@ -13096,11 +13140,14 @@ static const struct unicode_nameannot unaFR_00_25[] = {
 	"	x (cercle épais avec cercle inscrit - 2B57)\n"
 	"	x (coup direct - 1F3AF)\n"
 	"	x (cible ronde - 1F78B)"},
-/* 25CF */ { "CERCLE NOIR","	x (grand cercle noir - 2B24)\n"
+/* 25CF */ { "CERCLE NOIR","	* quatrième jour (butsumetsu) dans un système d'annotation de six jours (« Rokuyō ») utilisé dans les calendriers traditionnels japonais\n"
+	"	x (grand cercle noir - 2B24)\n"
 	"	x (symbole de la nouvelle lune - 1F311)\n"
 	"	x (grand cercle rouge - 1F534)"},
-/* 25D0 */ { "CERCLE À MOITIÉ GAUCHE NOIRE","	x (symbole du premier quartier de lune - 1F313)"},
-/* 25D1 */ { "CERCLE À MOITIÉ DROITE NOIRE","	x (symbole du dernier quartier de lune - 1F317)"},
+/* 25D0 */ { "CERCLE À MOITIÉ GAUCHE NOIRE","	* premier jour (senshō) dans un système d'annotation de six jours (« Rokuyō ») utilisé dans les calendriers traditionnels japonais\n"
+	"	x (symbole du premier quartier de lune - 1F313)"},
+/* 25D1 */ { "CERCLE À MOITIÉ DROITE NOIRE","	* troisième jour (sembu) dans un système d'annotation de six jours (« Rokuyō ») utilisé dans les calendriers traditionnels japonais\n"
+	"	x (symbole du dernier quartier de lune - 1F317)"},
 /* 25D2 */ { "CERCLE À MOITIÉ INFÉRIEURE NOIRE",NULL},
 /* 25D3 */ { "CERCLE À MOITIÉ SUPÉRIEURE NOIRE",NULL},
 /* 25D4 */ { "CERCLE À QUADRANT SUPÉRIEUR DROIT NOIR",NULL},
@@ -13263,7 +13310,7 @@ static const struct unicode_nameannot unaFR_00_26[] = {
 /* 2635 */ { "TRIGRAMME DE L'EAU","	= k'an, kan3"},
 /* 2636 */ { "TRIGRAMME DE LA MONTAGNE","	= ken, gen4"},
 /* 2637 */ { "TRIGRAMME DE LA TERRE","	= k'ouen, kun1"},
-/* 2638 */ { "ROUE DE DHARMA","	x (symbole barre à roue - 2388)"},
+/* 2638 */ { "ROUE DE DHARMA","	x (symbole de barre - 2388)"},
 /* 2639 */ { "VISAGE BLANC GRIMAÇANT","	x (visage légèrement grimaçant - 1F641)"},
 /* 263A */ { "VISAGE BLANC SOURIANT","	= « Bonne journée ! »\n"
 	"	x (visage légèrement souriant - 1F642)"},
@@ -13292,7 +13339,8 @@ static const struct unicode_nameannot unaFR_00_26[] = {
 	"	x (symbole passé - 2BFD)\n"
 	"	x (homme - 1F468)\n"
 	"	x (symbole hommes - 1F6B9)"},
-/* 2643 */ { "JUPITER","	= symbole alchimique de l'étain"},
+/* 2643 */ { "JUPITER","	= symbole alchimique de l'étain\n"
+	"	x (symbole alchimique lune-jupiter - 1CED3)"},
 /* 2644 */ { "SATURNE","	= symbole alchimique du plomb"},
 /* 2645 */ { "URANUS","	= symbole alchimique du platine\n"
 	"	x (symbole astronomique d'uranus - 26E2)"},
@@ -14351,8 +14399,8 @@ static const struct unicode_nameannot unaFR_00_29[] = {
 /* 29A1 */ { "ANGLE SPHÉRIQUE S'OUVRANT VERS LE HAUT",NULL},
 /* 29A2 */ { "ANGLE CULBUTÉ","	x (angle - 2220)"},
 /* 29A3 */ { "ANGLE RÉFLÉCHI",NULL},
-/* 29A4 */ { "ANGLE AVEC BARRE SOUSCRITE",NULL},
-/* 29A5 */ { "ANGLE RÉFLÉCHI AVEC BARRE SOUSCRITE",NULL},
+/* 29A4 */ { "ANGLE AVEC BARRE SOUSCRITE","	x (inférieur ou égal à - 2264)"},
+/* 29A5 */ { "ANGLE RÉFLÉCHI AVEC BARRE SOUSCRITE","	x (supérieur ou égal à - 2265)"},
 /* 29A6 */ { "ANGLE OBLIQUE S'OUVRANT VERS LE HAUT",NULL},
 /* 29A7 */ { "ANGLE OBLIQUE S'OUVRANT VERS LE BAS",NULL},
 /* 29A8 */ { "ANGLE CALCULÉ À BRAS VERS L'EST ET BRAS FLÉCHÉ VERS LE NORD-EST",NULL},
@@ -14412,6 +14460,7 @@ static const struct unicode_nameannot unaFR_00_29[] = {
 /* 29D4 */ { "SIGNE DE MULTIPLICATION À MOITIÉ GAUCHE NOIRE","	x (produit semi-direct à gauche de facteur normal - 22C9)"},
 /* 29D5 */ { "SIGNE DE MULTIPLICATION À MOITIÉ DROITE NOIRE","	x (produit semi-direct à droite de facteur normal - 22CA)"},
 /* 29D6 */ { "SABLIER BLANC","	= nœud papillon vertical\n"
+	"	* forme simple du symbole alchimique de l'heure\n"
 	"	x (sablier - 231B)\n"
 	"	x (symbole alchimique de l'heure - 1F76E)"},
 /* 29D7 */ { "SABLIER NOIR","	x (moitiés de pavé triangulaires supérieure et inférieure - 1FB9A)"},
@@ -14597,7 +14646,7 @@ static const struct unicode_nameannot unaFR_00_2A[] = {
 /* 2A69 */ { "TROIS BARRES VERTICALES À TROIS TRAVERSES",NULL},
 /* 2A6A */ { "OPÉRATEUR TILDE AVEC POINT EN CHEF",NULL},
 /* 2A6B */ { "OPÉRATEUR TILDE AVEC POINTS ASCENDANTS","	x (homothétique - 223B)"},
-/* 2A6C */ { "SIMILAIRE MOINS SIMILAIRE",NULL},
+/* 2A6C */ { "SIMILAIRE MOINS SIMILAIRE","	~ 2A6C FE00 utilisant le S couché"},
 /* 2A6D */ { "CONGRUENT AVEC POINT EN CHEF","	x (approximativement égal à - 2245)"},
 /* 2A6E */ { "ÉGAL AVEC ASTÉRISQUE","	x (égal avec étoile en chef - 225B)"},
 /* 2A6F */ { "PRESQUE ÉGAL À AVEC ACCENT CIRCONFLEXE",NULL},
@@ -14673,8 +14722,8 @@ static const struct unicode_nameannot unaFR_00_2A[] = {
 /* 2AB4 */ { "SUIT SUR SIGNE ÉGAL",NULL},
 /* 2AB5 */ { "PRÉCÈDE SUR PAS ÉGAL À",NULL},
 /* 2AB6 */ { "SUIT SUR PAS ÉGAL À",NULL},
-/* 2AB7 */ { "PRÉCÈDE SUR PRESQUE ÉGAL À",NULL},
-/* 2AB8 */ { "SUIT SUR PRESQUE ÉGAL À",NULL},
+/* 2AB7 */ { "PRÉCÈDE SUR PRESQUE ÉGAL À","	x (précède ou est équivalent à - 227E)"},
+/* 2AB8 */ { "SUIT SUR PRESQUE ÉGAL À","	x (suit ou est équivalent à - 227F)"},
 /* 2AB9 */ { "PRÉCÈDE SUR NON PRESQUE ÉGAL À",NULL},
 /* 2ABA */ { "SUIT SUR NON PRESQUE ÉGAL À",NULL},
 /* 2ABB */ { "DOUBLE PRÉCÈDE",NULL},
@@ -14802,7 +14851,7 @@ static const struct unicode_nameannot unaFR_00_2B[] = {
 /* 2B1E */ { "TRÈS PETIT CARRÉ BLANC","	x (petit carré blanc - 25AB)"},
 /* 2B1F */ { "PENTAGONE NOIR",NULL},
 /* 2B20 */ { "PENTAGONE BLANC",NULL},
-/* 2B21 */ { "HEXAGONE BLANC","	x (symbole fonction logicielle - 2394)"},
+/* 2B21 */ { "HEXAGONE BLANC","	x (symbole de fonction logicielle - 2394)"},
 /* 2B22 */ { "HEXAGONE NOIR",NULL},
 /* 2B23 */ { "HEXAGONE NOIR POSÉ SUR UN CÔTÉ",NULL},
 /* 2B24 */ { "GRAND CERCLE NOIR","	x (cercle noir - 25CF)\n"
@@ -15208,12 +15257,12 @@ static const struct unicode_nameannot unaFR_00_2C[] = {
 	"	x (lettre minuscule latine moitié de h réfléchie - A7F6)"},
 /* 2C77 */ { "LETTRE MINUSCULE LATINE PHI SANS QUEUE","	* o moyen arrondi\n"
 	"	x (lettre minuscule grecque phi - 03C6)"},
-/* 2C78 */ { "LETTRE MINUSCULE LATINE E À CRAN",NULL},
+/* 2C78 */ { "LETTRE MINUSCULE LATINE E À ENCOCHE",NULL},
 /* 2C79 */ { "LETTRE MINUSCULE LATINE R HAMEÇON CULBUTÉ",NULL},
 /* 2C7A */ { "LETTRE MINUSCULE LATINE O À PETIT ROND INSCRIT",NULL},
 /* 2C7B */ { "LETTRE LATINE PETITE CAPITALE E CULBUTÉ","	x (lettre majuscule latine e culbuté - 018E)"},
-/* 2C7C */ { "INDICE LETTRE MINUSCULE LATINE J","	# <souscrite> 006A"},
-/* 2C7D */ { "LETTRE MODIFICATIVE MAJUSCULE V","	# <exp> 0056"},
+/* 2C7C */ { "INDICE LETTRE MINUSCULE LATINE J","	# <indice> 006A"},
+/* 2C7D */ { "LETTRE MODIFICATIVE V MAJUSCULE","	# <exp> 0056"},
 /* 2C7E */ { "LETTRE MAJUSCULE LATINE S À PARAPHE","	* la minuscule est 023F\n"
 	"	x (lettre majuscule latine s hameçon rétroflexe - A7C5)"},
 /* 2C7F */ { "LETTRE MAJUSCULE LATINE Z À PARAPHE","	* la minuscule est 0240"},
@@ -15635,7 +15684,7 @@ static const struct unicode_nameannot unaFR_00_2E[] = {
 /* 2E10 */ { "PARAGRAPHOS FOURCHU",NULL},
 /* 2E11 */ { "PARAGRAPHOS FOURCHU RÉFLÉCHI",NULL},
 /* 2E12 */ { "HYPODIASTOLE",NULL},
-/* 2E13 */ { "OBÈLE POINTÉ","	* les variantes de glyphes peuvent ressembler à 00F7 ou à 2238\n"
+/* 2E13 */ { "OBÈLE POINTÉ","	* les variantes de glyphe peuvent ressembler à 00F7 ou à 2238\n"
 	"	x (signe moins commercial - 2052)"},
 /* 2E14 */ { "ANCORA VERS LE HAUT","	* le nom formel de ce caractère en anglais est erroné"},
 /* 2E15 */ { "ANCORA VERS LE BAS","	* le nom formel de ce caractère en anglais est erroné"},
@@ -15678,6 +15727,7 @@ static const struct unicode_nameannot unaFR_00_2E[] = {
 	"	x (point d'interrogation arabe - 061F)"},
 /* 2E2F */ { "TILDE VERTICAL","	* utilisé pour le yérik cyrillique\n"
 	"	x (diacritique tilde vertical - 033E)\n"
+	"	x (produit en couronne - 2240)\n"
 	"	x (payérok cyrillique - A67F)"},
 /* 2E30 */ { "POINT ÉVIDÉ","	* utilisé en avestique\n"
 	"	x (opérateur rond - 2218)\n"
@@ -15761,10 +15811,12 @@ static const struct unicode_nameannot unaFR_00_2E[] = {
 	"	x (trait d'union double oblique - 2E17)"},
 /* 2E5E */ { NULL,NULL},
 /* 2E5F */ { NULL,NULL},
-/* 2E60 */ { NULL,NULL},
-/* 2E61 */ { NULL,NULL},
-/* 2E62 */ { NULL,NULL},
-/* 2E63 */ { NULL,NULL},
+/* 2E60 */ { "POINT D'EXCLAMATION ONDULÉ","	= point de sourire, point d'hilarité, point de rire\n"
+	"	* les ondulations sont plus larges en haut qu'en bas"},
+/* 2E61 */ { "POINT D'EXCLAMATION ONDULÉ RENVERSÉ","	* peut indiquer le sarcasme lorsqu'il est utilisé en séquence avec 2E60\n"
+	"	* utilisé en fin de phrase, contrairement à 00A1"},
+/* 2E62 */ { "PARENTHÈSE GAUCHE À ANNEAU CENTRAL","	x (parenthèse gauche ornée - FD3E)"},
+/* 2E63 */ { "PARENTHÈSE DROITE À ANNEAU CENTRAL",NULL},
 /* 2E64 */ { NULL,NULL},
 /* 2E65 */ { NULL,NULL},
 /* 2E66 */ { NULL,NULL},
@@ -16934,7 +16986,7 @@ static const struct unicode_nameannot unaFR_00_30[] = {
 /* 30FC */ { "MARQUE KATAKANA-HIRAGANA DE SON PROLONGÉ","	x (tiret cadratin - 2014)"},
 /* 30FD */ { "MARQUE D'ITÉRATION KATAKANA",NULL},
 /* 30FE */ { "MARQUE D'ITÉRATION VOISÉE KATAKANA","	: 30FD 3099"},
-/* 30FF */ { "DIGRAMME KATAKANA KOTO","	* représente une particule nominalisante qui transforme une phrase verbale en un nom abstrait, un peu comme ajouter « le fait de » ou transformer un verbe en infinitif en français\n"
+/* 30FF */ { "DIGRAMME KATAKANA KOTO","	* représente le mot japonais « koto » (« chose »)\n"
 	"	* utilisé autrefois dans des compositions verticales, mais également employé aujourd'hui en disposition horizontale\n"
 	"	# <verticale> 30B3 30C8"}
 };
@@ -17140,7 +17192,9 @@ static const struct unicode_nameannot unaFR_00_31[] = {
 /* 31BD */ { "LETTRE BOPOMOFO KW",NULL},
 /* 31BE */ { "LETTRE BOPOMOFO OE",NULL},
 /* 31BF */ { "LETTRE BOPOMOFO AH",NULL},
-/* 31C0 */ { "TRAIT CJC T","	* 2e trait de 51B0"},
+/* 31C0 */ { "TRAIT CJC T","	* 2e trait de 5201\n"
+	"	* 2e trait de 51B0\n"
+	"	~ 31C0 FE00 forme T pointillée"},
 /* 31C1 */ { "TRAIT CJC WG","	* 2e trait de 72D0"},
 /* 31C2 */ { "TRAIT CJC XG","	* 5e trait de 6211"},
 /* 31C3 */ { "TRAIT CJC BXG","	* n'apparaît que dans les polices de caractères de style kaiti\n"
@@ -17150,12 +17204,16 @@ static const struct unicode_nameannot unaFR_00_31[] = {
 	"	* 4e trait de 56DB"},
 /* 31C5 */ { "TRAIT CJC HZZ","	* 1er trait de 534D"},
 /* 31C6 */ { "TRAIT CJC HZG","	* 1er trait de 7FBD\n"
-	"	* 1er trait de 4E5F"},
+	"	* 1er trait de 5201\n"
+	"	* 1er trait de 4E5F\n"
+	"	~ 31C6 FE00 forme Z courbé\n"
+	"	~ 31C6 FE01 forme H montant"},
 /* 31C7 */ { "TRAIT CJC HP","	* 1er trait de 53C8\n"
 	"	* 4e trait de 4ECA"},
 /* 31C8 */ { "TRAIT CJC HZWG","	* 2e trait de 4E5D"},
 /* 31C9 */ { "TRAIT CJC SZWG","	* 3e trait de 5F13\n"
-	"	* 2e trait de 9A6C"},
+	"	* 2e trait de 9A6C\n"
+	"	~ 31C9 FE00 forme S incliné"},
 /* 31CA */ { "TRAIT CJC HZT","	* 2e trait de 8BA1\n"
 	"	* 2e trait de 9CE9"},
 /* 31CB */ { "TRAIT CJC HZZP","	* 1er trait de 53CA"},
@@ -17163,26 +17221,47 @@ static const struct unicode_nameannot unaFR_00_31[] = {
 	"	* 6e trait de 90AE"},
 /* 31CD */ { "TRAIT CJC HZW","	* 5e trait de 6295"},
 /* 31CE */ { "TRAIT CJC HZZZ","	* 1er trait de 51F8"},
-/* 31CF */ { "TRAIT CJC N","	* 3e trait de 5927"},
+/* 31CF */ { "TRAIT CJC N","	* 3e trait de 5927\n"
+	"	* 1er trait de 5165 source G\n"
+	"	* 2e trait de 5EF4\n"
+	"	~ 31CF FE00 forme N à début courbé\n"
+	"	~ 31CF FE01 forme N plat"},
 /* 31D0 */ { "TRAIT CJC H","	* 1er trait de 5927\n"
-	"	* 1er trait de 4E03"},
-/* 31D1 */ { "TRAIT CJC S","	* 4e trait de 4E2D"},
-/* 31D2 */ { "TRAIT CJC P","	* 1er trait de 4E4F"},
+	"	* 1er trait de 4E03\n"
+	"	~ 31D0 FE00 forme H montant"},
+/* 31D1 */ { "TRAIT CJC S","	* 4e trait de 4E2D\n"
+	"	* 2e trait de 4E11\n"
+	"	~ 31D1 FE00 forme S incliné"},
+/* 31D2 */ { "TRAIT CJC P","	* 1er trait de 4E42\n"
+	"	* 1er trait de 4E4F\n"
+	"	~ 31D2 FE00 forme P plat"},
 /* 31D3 */ { "TRAIT CJC SP","	* 1er trait de 6708"},
-/* 31D4 */ { "TRAIT CJC D","	* 3e trait de 4E38"},
-/* 31D5 */ { "TRAIT CJC HZ","	* 2e trait de 56DB"},
+/* 31D4 */ { "TRAIT CJC D","	* 3e trait de 4E38\n"
+	"	* 2e trait de 5FC4\n"
+	"	~ 31D4 FE00 forme vers le bas à gauche"},
+/* 31D5 */ { "TRAIT CJC HZ","	* 2e trait de 56DB\n"
+	"	* 4e trait de 4ECA\n"
+	"	~ 31D5 FE00 forme Z incliné"},
 /* 31D6 */ { "TRAIT CJC HG","	* 1er trait de 758B\n"
 	"	* 1er trait de 5B50"},
 /* 31D7 */ { "TRAIT CJC SZ","	* 2e trait de 5C71\n"
-	"	* 2e trait de 4E1C"},
+	"	* 2e trait de 4E1C\n"
+	"	~ 31D7 FE00 forme S incliné"},
 /* 31D8 */ { "TRAIT CJC SWZ","	* 6e trait de 8085"},
 /* 31D9 */ { "TRAIT CJC ST","	* 3e trait de 6C11"},
 /* 31DA */ { "TRAIT CJC SG","	* 1er trait de 6C34"},
 /* 31DB */ { "TRAIT CJC PD","	* 1er trait de 5DE1\n"
-	"	* 1er trait de 5973"},
-/* 31DC */ { "TRAIT CJC PZ","	* 3e trait de 516C\n"
-	"	* 4e trait de 5F18"},
-/* 31DD */ { "TRAIT CJC TN","	* 8e trait de 5EFB"},
+	"	* 1er trait de 5973\n"
+	"	~ 31DB FE00 forme SD incliné"},
+/* 31DC */ { "TRAIT CJC PZ","	* 4e trait de 248E5\n"
+	"	* 3e trait de 516C\n"
+	"	* 4e trait de 5F18\n"
+	"	~ 31DC FE00 forme T vers le haut"},
+/* 31DD */ { "TRAIT CJC TN","	* alternative stylistique du trait N dans certaines polices\n"
+	"	* 1er trait de 5165 source non-G\n"
+	"	* dernier trait de 8FB6\n"
+	"	~ 31DD FE00 forme N courbé avec H horizontal\n"
+	"	~ 31DD FE01 forme N plat avec T vers le haut"},
 /* 31DE */ { "TRAIT CJC SZZ","	* 1er trait de 5350\n"
 	"	* 4e trait de 4E9E"},
 /* 31DF */ { "TRAIT CJC SWG","	* 7e trait de 4E71\n"
@@ -17192,7 +17271,9 @@ static const struct unicode_nameannot unaFR_00_31[] = {
 /* 31E2 */ { "TRAIT CJC PG","	* 1er trait de 4E44"},
 /* 31E3 */ { "TRAIT CJC Q","	* 6e trait de 3514"},
 /* 31E4 */ { "TRAIT CJC HXG","	* 1er trait de 98DE"},
-/* 31E5 */ { "TRAIT CJC SZP","	* 8e trait de 594A"},
+/* 31E5 */ { "TRAIT CJC SZP","	* 8e trait de 594A\n"
+	"	* 3e trait de 4E13\n"
+	"	~ 31E5 FE00 forme S incliné"},
 /* 31E6 */ { NULL,NULL},
 /* 31E7 */ { NULL,NULL},
 /* 31E8 */ { NULL,NULL},
@@ -19856,8 +19937,8 @@ static const struct unicode_nameannot unaFR_00_A6[] = {
 /* A699 */ { "LETTRE MINUSCULE CYRILLIQUE DOUBLE O",NULL},
 /* A69A */ { "LETTRE MAJUSCULE CYRILLIQUE O À CROIX",NULL},
 /* A69B */ { "LETTRE MINUSCULE CYRILLIQUE O À CROIX",NULL},
-/* A69C */ { "LETTRE MODIFICATIVE CYRILLIQUE SIGNE DUR","	# <exp> 044A"},
-/* A69D */ { "LETTRE MODIFICATIVE CYRILLIQUE SIGNE MOU","	# <exp> 044C"},
+/* A69C */ { "LETTRE MODIFICATIVE SIGNE DUR CYRILLIQUE","	# <exp> 044A"},
+/* A69D */ { "LETTRE MODIFICATIVE SIGNE MOU CYRILLIQUE","	# <exp> 044C"},
 /* A69E */ { "DIACRITIQUE LETTRE CYRILLIQUE EFFE",NULL},
 /* A69F */ { "DIACRITIQUE LETTRE CYRILLIQUE É YODISÉ",NULL},
 /* A6A0 */ { "LETTRE BAMOUM A",NULL},
@@ -19961,14 +20042,14 @@ static const struct unicode_nameannot unaFR_00_A6[] = {
 
 UN_DLL_LOCAL
 static const struct unicode_nameannot unaFR_00_A7[] = {
-/* A700 */ { "LETTRE MODIFICATIVE CHINOISE TON YIN PING","	* yin p'ing"},
-/* A701 */ { "LETTRE MODIFICATIVE CHINOISE TON YANG PING","	* yang p'ing"},
-/* A702 */ { "LETTRE MODIFICATIVE CHINOISE TON YIN SHANG","	* yin chang"},
-/* A703 */ { "LETTRE MODIFICATIVE CHINOISE TON YANG SHANG","	* yang chang"},
-/* A704 */ { "LETTRE MODIFICATIVE CHINOISE TON YIN QU","	* yin ts'iu"},
-/* A705 */ { "LETTRE MODIFICATIVE CHINOISE TON YANG QU","	* yang ts'iu"},
-/* A706 */ { "LETTRE MODIFICATIVE CHINOISE TON YIN RU","	* yin jou"},
-/* A707 */ { "LETTRE MODIFICATIVE CHINOISE TON YANG RU","	* yang jou"},
+/* A700 */ { "LETTRE MODIFICATIVE TON YIN PING CHINOIS","	* yin p'ing"},
+/* A701 */ { "LETTRE MODIFICATIVE TON YANG PING CHINOIS","	* yang p'ing"},
+/* A702 */ { "LETTRE MODIFICATIVE TON YIN SHANG CHINOIS","	* yin chang"},
+/* A703 */ { "LETTRE MODIFICATIVE TON YANG SHANG CHINOIS","	* yang chang"},
+/* A704 */ { "LETTRE MODIFICATIVE TON YIN QU CHINOIS","	* yin ts'iu"},
+/* A705 */ { "LETTRE MODIFICATIVE TON YANG QU CHINOIS","	* yang ts'iu"},
+/* A706 */ { "LETTRE MODIFICATIVE TON YIN RU CHINOIS","	* yin jou"},
+/* A707 */ { "LETTRE MODIFICATIVE TON YANG RU CHINOIS","	* yang jou"},
 /* A708 */ { "LETTRE MODIFICATIVE BARRE DE TON POINTÉE EXTRA-HAUT",NULL},
 /* A709 */ { "LETTRE MODIFICATIVE BARRE DE TON POINTÉE HAUT",NULL},
 /* A70A */ { "LETTRE MODIFICATIVE BARRE DE TON POINTÉE MÉDIAN",NULL},
@@ -19991,7 +20072,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A71B */ { "LETTRE MODIFICATIVE FLÈCHE MONTANTE HAUTE",NULL},
 /* A71C */ { "LETTRE MODIFICATIVE FLÈCHE DESCENDANTE HAUTE",NULL},
 /* A71D */ { "LETTRE MODIFICATIVE POINT D'EXCLAMATION HAUT","	x (lettre latine clic rétroflexe - 01C3)\n"
-	"	x (lettre modificative clic rétroflexe avec hameçon rétroflexe - 107B9)"},
+	"	x (lettre modificative clic rétroflexe à hameçon rétroflexe - 107B9)"},
 /* A71E */ { "LETTRE MODIFICATIVE POINT D'EXCLAMATION RENVERSÉ HAUT",NULL},
 /* A71F */ { "LETTRE MODIFICATIVE POINT D'EXCLAMATION RENVERSÉ BAS",NULL},
 /* A720 */ { "LETTRE MODIFICATIVE ACCENT D'INTENSITÉ ET TON HAUT",NULL},
@@ -20004,7 +20085,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 	"	x (lettre hébraïque 'aïn - 05E2)\n"
 	"	x (lettre arabe 'aïn - 0639)\n"
 	"	x (lettre latine 'aïn - 1D25)\n"
-	"	x (lettre modificative minuscule 'aïn - 1D5C)\n"
+	"	x (lettre modificative 'aïn minuscule - 1D5C)\n"
 	"	x (lettre minuscule latine i glottal - A7BD)"},
 /* A726 */ { "LETTRE MAJUSCULE LATINE HENG","	x (lettre majuscule cyrillique enne hameçon - 04C7)\n"
 	"	x (lettre majuscule latine h crampon - 2C67)"},
@@ -20012,7 +20093,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 	"	* également utilisée en linguistique bantoue pour la fricative latérale alvéolaire sonore, voir 026E\n"
 	"	x (lettre minuscule latine heng crosse - 0267)\n"
 	"	x (lettre minuscule latine h hameçon palatal - A795)\n"
-	"	x (lettre modificative minuscule heng - AB5C)"},
+	"	x (lettre modificative heng minuscule - AB5C)"},
 /* A728 */ { "LETTRE MAJUSCULE LATINE TZ",NULL},
 /* A729 */ { "LETTRE MINUSCULE LATINE TZ","	= digramme tezh\n"
 	"	* affriquée palato-alvéolaire [ts]\n"
@@ -20028,7 +20109,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A72F */ { "LETTRE MINUSCULE LATINE CUATRILLO À VIRGULE","	* affriquée éjective alvéolaire [tsʼ]"},
 /* A730 */ { "LETTRE LATINE PETITE CAPITALE F",NULL},
 /* A731 */ { "LETTRE LATINE PETITE CAPITALE S",NULL},
-/* A732 */ { "LETTRE MAJUSCULE LATINE AA","	x (lettre modificative petite capitale aa - 10780)"},
+/* A732 */ { "LETTRE MAJUSCULE LATINE AA","	x (lettre modificative aa petite capitale - 10780)"},
 /* A733 */ { "LETTRE MINUSCULE LATINE AA",NULL},
 /* A734 */ { "LETTRE MAJUSCULE LATINE AO",NULL},
 /* A735 */ { "LETTRE MINUSCULE LATINE AO",NULL},
@@ -20055,8 +20136,8 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A74A */ { "LETTRE MAJUSCULE LATINE O À TRAIT LONG COUVRANT","	x (lettre majuscule latine o tilde médian - 019F)"},
 /* A74B */ { "LETTRE MINUSCULE LATINE O À TRAIT LONG COUVRANT","	x (lettre minuscule latine o barré obliquement - 00F8)\n"
 	"	x (lettre minuscule latine o barré - 0275)"},
-/* A74C */ { "LETTRE MAJUSCULE LATINE O BOUCLÉ",NULL},
-/* A74D */ { "LETTRE MINUSCULE LATINE O BOUCLÉ",NULL},
+/* A74C */ { "LETTRE MAJUSCULE LATINE O À ŒILLET",NULL},
+/* A74D */ { "LETTRE MINUSCULE LATINE O À ŒILLET",NULL},
 /* A74E */ { "LETTRE MAJUSCULE LATINE OO",NULL},
 /* A74F */ { "LETTRE MINUSCULE LATINE OO","	x (lettre minuscule cyrillique double o - A699)"},
 /* A750 */ { "LETTRE MAJUSCULE LATINE P À JAMBAGE BARRÉ","	x (symbole rouble - 20BD)"},
@@ -20091,7 +20172,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A76A */ { "LETTRE MAJUSCULE LATINE ET","	x (lettre majuscule latine e ouvert réfléchi - A7AB)"},
 /* A76B */ { "LETTRE MINUSCULE LATINE ET","	x (lettre minuscule latine yogh - 021D)"},
 /* A76C */ { "LETTRE MAJUSCULE LATINE IS",NULL},
-/* A76D */ { "LETTRE MINUSCULE LATINE IS",NULL},
+/* A76D */ { "LETTRE MINUSCULE LATINE IS","	x (lettre minuscule latine c à œillet droit - 1DF92)"},
 /* A76E */ { "LETTRE MAJUSCULE LATINE CON","	x (chiffre neuf - 0039)"},
 /* A76F */ { "LETTRE MINUSCULE LATINE CON",NULL},
 /* A770 */ { "LETTRE MODIFICATIVE US","	x (exposant neuf - 2079)\n"
@@ -20105,9 +20186,11 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A777 */ { "LETTRE MINUSCULE LATINE TUM",NULL},
 /* A778 */ { "LETTRE MINUSCULE LATINE UM",NULL},
 /* A779 */ { "LETTRE MAJUSCULE LATINE D INSULAIRE",NULL},
-/* A77A */ { "LETTRE MINUSCULE LATINE D INSULAIRE","	* fricative dentale [ð]\n"
+/* A77A */ { "LETTRE MINUSCULE LATINE D INSULAIRE","	= d rotunda\n"
+	"	* fricative dentale [ð]\n"
 	"	x (lettre minuscule latine ed - 00F0)\n"
-	"	x (lettre minuscule latine delta - 1E9F)"},
+	"	x (lettre minuscule latine delta - 1E9F)\n"
+	"	x (lettre minuscule latine d rotunda à œillet croisé descendant - 1DF93)"},
 /* A77B */ { "LETTRE MAJUSCULE LATINE F INSULAIRE",NULL},
 /* A77C */ { "LETTRE MINUSCULE LATINE F INSULAIRE",NULL},
 /* A77D */ { "LETTRE MAJUSCULE LATINE G INSULAIRE","	* la minuscule est 1D79\n"
@@ -20119,8 +20202,9 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A781 */ { "LETTRE MINUSCULE LATINE L CULBUTÉ","	* fricative latérale alvéolaire sourde [ɬ]"},
 /* A782 */ { "LETTRE MAJUSCULE LATINE R INSULAIRE",NULL},
 /* A783 */ { "LETTRE MINUSCULE LATINE R INSULAIRE","	x (lettre minuscule latine r à long fût - 027C)"},
-/* A784 */ { "LETTRE MAJUSCULE LATINE S INSULAIRE",NULL},
-/* A785 */ { "LETTRE MINUSCULE LATINE S INSULAIRE","	x (lettre minuscule latine s long - 017F)"},
+/* A784 */ { "LETTRE MAJUSCULE LATINE S INSULAIRE","	x (lettre majuscule latine r à long fût - A7E2)"},
+/* A785 */ { "LETTRE MINUSCULE LATINE S INSULAIRE","	x (lettre minuscule latine s long - 017F)\n"
+	"	x (lettre minuscule latine r à long fût - 027C)"},
 /* A786 */ { "LETTRE MAJUSCULE LATINE T INSULAIRE",NULL},
 /* A787 */ { "LETTRE MINUSCULE LATINE T INSULAIRE","	* fricative dentale sourde [θ]"},
 /* A788 */ { "LETTRE MODIFICATIVE ACCENT CIRCONFLEXE BAS","	* utilisée comme une lettre de ton pour le lahu et l'akha\n"
@@ -20175,12 +20259,13 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 	"	x (symbole franc français - 20A3)"},
 /* A799 */ { "LETTRE MINUSCULE LATINE F BARRÉ","	* ancienne orthographe éwé\n"
 	"	* également utilisée dans l'alphabet phonétique Anthropos"},
-/* A79A */ { "LETTRE MAJUSCULE LATINE VOLAPÜK AE",NULL},
-/* A79B */ { "LETTRE MINUSCULE LATINE VOLAPÜK AE",NULL},
-/* A79C */ { "LETTRE MAJUSCULE LATINE VOLAPÜK OE",NULL},
-/* A79D */ { "LETTRE MINUSCULE LATINE VOLAPÜK OE",NULL},
-/* A79E */ { "LETTRE MAJUSCULE LATINE VOLAPÜK UE",NULL},
-/* A79F */ { "LETTRE MINUSCULE LATINE VOLAPÜK UE",NULL},
+/* A79A */ { "LETTRE MAJUSCULE LATINE AE VOLAPÜK","	= Ä\n"
+	"	* également utilisée pour l'alphabet phonotypique anglais"},
+/* A79B */ { "LETTRE MINUSCULE LATINE AE VOLAPÜK","	= ä"},
+/* A79C */ { "LETTRE MAJUSCULE LATINE OE VOLAPÜK","	= Ö"},
+/* A79D */ { "LETTRE MINUSCULE LATINE OE VOLAPÜK","	= ö"},
+/* A79E */ { "LETTRE MAJUSCULE LATINE UE VOLAPÜK","	= Ü"},
+/* A79F */ { "LETTRE MINUSCULE LATINE UE VOLAPÜK","	= ü"},
 /* A7A0 */ { "LETTRE MAJUSCULE LATINE G BARRE OBLIQUE",NULL},
 /* A7A1 */ { "LETTRE MINUSCULE LATINE G BARRE OBLIQUE",NULL},
 /* A7A2 */ { "LETTRE MAJUSCULE LATINE K BARRE OBLIQUE",NULL},
@@ -20208,7 +20293,7 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 	"	x (lettre majuscule latine i - 0049)\n"
 	"	x (lettre latine petite capitale i - 026A)"},
 /* A7AF */ { "LETTRE LATINE PETITE CAPITALE Q","	* s'utilise pour représenter la gémination\n"
-	"	x (lettre modificative majuscule q - A7F4)"},
+	"	x (lettre modificative q majuscule - A7F4)"},
 /* A7B0 */ { "LETTRE MAJUSCULE LATINE K CULBUTÉ","	* la minuscule est 029E"},
 /* A7B1 */ { "LETTRE MAJUSCULE LATINE T CULBUTÉ","	* la minuscule est 0287\n"
 	"	* utilisée aussi dans Unifon"},
@@ -20261,18 +20346,22 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A7D5 */ { "LETTRE MINUSCULE LATINE DOUBLE WYNN","	x (lettre latine wynn - 01BF)"},
 /* A7D6 */ { "LETTRE MAJUSCULE LATINE S MOYEN SCOTS",NULL},
 /* A7D7 */ { "LETTRE MINUSCULE LATINE S MOYEN SCOTS","	* utilisées en moyen scots pour s, ss, ser, sir, is, sis, etc.\n"
-	"	x (lettre minuscule latine s dur - 00DF)"},
+	"	x (lettre minuscule latine s dur - 00DF)\n"
+	"	x (ligature minuscule latine s long à s descendant - 1DF95)"},
 /* A7D8 */ { "LETTRE MAJUSCULE LATINE S SIGMOÏDE",NULL},
 /* A7D9 */ { "LETTRE MINUSCULE LATINE S SIGMOÏDE","	* utilisées en moyen cornique, moyen anglais et moyen scots"},
 /* A7DA */ { "LETTRE MAJUSCULE LATINE LAMBDA",NULL},
 /* A7DB */ { "LETTRE MINUSCULE LATINE LAMBDA","	x (lettre minuscule grecque lambda - 03BB)"},
 /* A7DC */ { "LETTRE LATINE PETITE CAPITALE LAMBDA BARRÉ","	* la minuscule est 019B"},
-/* A7DD */ { NULL,NULL},
+/* A7DD */ { "LETTRE MAJUSCULE LATINE OMÉGA FERMÉ","	* la minuscule est 0277"},
 /* A7DE */ { NULL,NULL},
 /* A7DF */ { NULL,NULL},
 /* A7E0 */ { NULL,NULL},
 /* A7E1 */ { NULL,NULL},
-/* A7E2 */ { NULL,NULL},
+/* A7E2 */ { "LETTRE MAJUSCULE LATINE R À LONG FÛT","	* la minuscule est 027C\n"
+	"	x (lettre majuscule latine gamma - 0194)\n"
+	"	x (lettre majuscule grecque gamma - 0393)\n"
+	"	x (lettre majuscule latine s insulaire - A784)"},
 /* A7E3 */ { NULL,NULL},
 /* A7E4 */ { NULL,NULL},
 /* A7E5 */ { NULL,NULL},
@@ -20287,21 +20376,21 @@ static const struct unicode_nameannot unaFR_00_A7[] = {
 /* A7EE */ { NULL,NULL},
 /* A7EF */ { NULL,NULL},
 /* A7F0 */ { NULL,NULL},
-/* A7F1 */ { "LETTRE MODIFICATIVE MAJUSCULE S","	# <exp> 0053"},
-/* A7F2 */ { "LETTRE MODIFICATIVE MAJUSCULE C","	# <exp> 0043"},
-/* A7F3 */ { "LETTRE MODIFICATIVE MAJUSCULE F","	# <exp> 0046"},
-/* A7F4 */ { "LETTRE MODIFICATIVE MAJUSCULE Q","	x (lettre latine petite capitale q - A7AF)\n"
+/* A7F1 */ { "LETTRE MODIFICATIVE S MAJUSCULE","	# <exp> 0053"},
+/* A7F2 */ { "LETTRE MODIFICATIVE C MAJUSCULE","	# <exp> 0043"},
+/* A7F3 */ { "LETTRE MODIFICATIVE F MAJUSCULE","	# <exp> 0046"},
+/* A7F4 */ { "LETTRE MODIFICATIVE Q MAJUSCULE","	x (lettre latine petite capitale q - A7AF)\n"
 	"	# <exp> 0051"},
 /* A7F5 */ { "LETTRE MAJUSCULE LATINE MOITIÉ DE H RÉFLÉCHIE","	= H dimidié\n"
 	"	* apparaît dans des inscriptions des provinces romaines de la Gaule\n"
 	"	x (lettre majuscule latine moitié de h - 2C75)"},
 /* A7F6 */ { "LETTRE MINUSCULE LATINE MOITIÉ DE H RÉFLÉCHIE","	* la minuscule n'est pas attestée dans les inscriptions mais est utilisée par les chercheurs lors de la transcription"},
 /* A7F7 */ { "LETTRE LATINE ÉPIGRAPHIQUE I COUCHÉ","	* inscriptions celtiques"},
-/* A7F8 */ { "LETTRE MODIFICATIVE MAJUSCULE H BARRÉ","	# <exp> 0126\n"
+/* A7F8 */ { "LETTRE MODIFICATIVE H BARRÉ MAJUSCULE","	# <exp> 0126\n"
 	"		Une différence typographique entre une majuscule et une petite capitale ne constitue pas un signe distinctif pour ce caractère dans le contexte de l'alphabet phonétique international.\n"
 	"	* faucalisé\n"
 	"	x (lettre latine petite capitale h - 029C)"},
-/* A7F9 */ { "LETTRE MODIFICATIVE MINUSCULE LIGATURE OE","	* labialisé : ouvert arrondi\n"
+/* A7F9 */ { "LETTRE MODIFICATIVE LIGATURE OE MINUSCULE","	* labialisé : ouvert arrondi\n"
 	"	# <exp> 0153"},
 /* A7FA */ { "LETTRE LATINE PETITE CAPITALE M CULBUTÉ","	* voyelle fermée centrale sourde\n"
 	"	x (lettre minuscule latine m culbuté - 026F)\n"
@@ -20882,7 +20971,7 @@ static const struct unicode_nameannot unaFR_00_A9[] = {
 /* A9E3 */ { "LETTRE BIRMANE CHAN NNA",NULL},
 /* A9E4 */ { "LETTRE BIRMANE CHAN BHA",NULL},
 /* A9E5 */ { "DIACRITIQUE BIRMAN CHAN SAW",NULL},
-/* A9E6 */ { "LETTRE MODIFICATIVE BIRMANE CHAN RÉDUPLICATION","	x (lettre modificative birmane khamti réduplication - AA70)"},
+/* A9E6 */ { "LETTRE MODIFICATIVE BIRMANE RÉDUPLICATION CHAN","	x (lettre modificative birmane réduplication khamti - AA70)"},
 /* A9E7 */ { "LETTRE BIRMANE TAÏ-LAING ÑA",NULL},
 /* A9E8 */ { "LETTRE BIRMANE TAÏ-LAING FA",NULL},
 /* A9E9 */ { "LETTRE BIRMANE TAÏ-LAING GA",NULL},
@@ -21024,7 +21113,7 @@ static const struct unicode_nameannot unaFR_00_AA[] = {
 /* AA6D */ { "LETTRE BIRMANE KHAMTI HA",NULL},
 /* AA6E */ { "LETTRE BIRMANE KHAMTI LLA","	* le nom formel de ce caractère en anglais est erroné"},
 /* AA6F */ { "LETTRE BIRMANE KHAMTI FA","	~ AA6F FE00 forme pointée"},
-/* AA70 */ { "LETTRE MODIFICATIVE BIRMANE KHAMTI RÉDUPLICATION","	x (lettre modificative birmane chan réduplication - A9E6)"},
+/* AA70 */ { "LETTRE MODIFICATIVE BIRMANE RÉDUPLICATION KHAMTI","	x (lettre modificative birmane réduplication chan - A9E6)"},
 /* AA71 */ { "LETTRE BIRMANE KHAMTI XA",NULL},
 /* AA72 */ { "LETTRE BIRMANE KHAMTI ZA",NULL},
 /* AA73 */ { "LETTRE BIRMANE KHAMTI RA",NULL},
@@ -21253,7 +21342,7 @@ static const struct unicode_nameannot unaFR_00_AB[] = {
 /* AB4A */ { "LETTRE MINUSCULE LATINE DOUBLE R À QUEUE CROISÉE",NULL},
 /* AB4B */ { "LETTRE MINUSCULE LATINE R CURSIF","	x (minuscule mathématique r de ronde - 1D4C7)"},
 /* AB4C */ { "LETTRE MINUSCULE LATINE R CURSIF ROND",NULL},
-/* AB4D */ { "LETTRE MINUSCULE LATINE ECH SUR LA LIGNE","	x (lettre minuscule latine ech - 0283)"},
+/* AB4D */ { "LETTRE MINUSCULE LATINE ECH SUR LA LIGNE DE BASE","	x (lettre minuscule latine ech - 0283)"},
 /* AB4E */ { "LETTRE MINUSCULE LATINE U À FÛT COURT À DROITE",NULL},
 /* AB4F */ { "LETTRE MINUSCULE LATINE U BARRÉ À FÛT COURT À DROITE",NULL},
 /* AB50 */ { "LETTRE MINUSCULE LATINE UI",NULL},
@@ -21273,10 +21362,10 @@ static const struct unicode_nameannot unaFR_00_AB[] = {
 	"	x (équivalent à - 224D)\n"
 	"	x (brève métrique - 23D1)\n"
 	"	x (kavyka bas renversé kavyka par-dessus - 2E46)"},
-/* AB5C */ { "LETTRE MODIFICATIVE MINUSCULE HENG","	# <exp> A727"},
-/* AB5D */ { "LETTRE MODIFICATIVE MINUSCULE L TRAVERSÉ D'UN S RENVERSÉ COUCHÉ","	# <exp> AB37"},
-/* AB5E */ { "LETTRE MODIFICATIVE MINUSCULE L TILDE MÉDIAN","	# <exp> 026B"},
-/* AB5F */ { "LETTRE MODIFICATIVE MINUSCULE U CROSSE À GAUCHE","	# <exp> AB52"},
+/* AB5C */ { "LETTRE MODIFICATIVE HENG MINUSCULE","	# <exp> A727"},
+/* AB5D */ { "LETTRE MODIFICATIVE L TRAVERSÉ D'UN S RENVERSÉ COUCHÉ MINUSCULE","	# <exp> AB37"},
+/* AB5E */ { "LETTRE MODIFICATIVE L TILDE MÉDIAN MINUSCULE","	# <exp> 026B"},
+/* AB5F */ { "LETTRE MODIFICATIVE U CROSSE À GAUCHE MINUSCULE","	# <exp> AB52"},
 /* AB60 */ { "LETTRE LATINE MINUSCULE IAT SAKHA","	= iat iakoute\n"
 	"	x (lettre minuscule cyrillique iat - 0463)"},
 /* AB61 */ { "LETTRE LATINE MINUSCULE É YODISÉ","	x (lettre minuscule cyrillique é yodisé - 0465)"},
@@ -21296,7 +21385,7 @@ static const struct unicode_nameannot unaFR_00_AB[] = {
 	"	x (lettre minuscule latine digramme ts - 02A6)"},
 /* AB68 */ { "LETTRE MINUSCULE LATINE R CULBUTÉ TILDE MÉDIAN","	* spirante alvéolaire vélarisée\n"
 	"	x (lettre minuscule latine r tilde médian - 1D72)"},
-/* AB69 */ { "LETTRE MODIFICATIVE MINUSCULE W RÉFLÉCHI","	* réalisation bilabiale sourde\n"
+/* AB69 */ { "LETTRE MODIFICATIVE W RÉFLÉCHI MINUSCULE","	* réalisation bilabiale sourde\n"
 	"	x (diacritique lettre minuscule latine w culbuté souscrit - 1AC0)\n"
 	"	# <exp> 028D"},
 /* AB6A */ { "LETTRE MODIFICATIVE TAQUET À GAUCHE","	* réalisation vocalique antérieure\n"
@@ -21304,8 +21393,9 @@ static const struct unicode_nameannot unaFR_00_AB[] = {
 	"	x (diacritique taquet à gauche souscrit - 0318)"},
 /* AB6B */ { "LETTRE MODIFICATIVE TAQUET À DROITE","	* réalisation vocalique postérieure\n"
 	"	x (diacritique taquet à droite souscrit - 0319)"},
-/* AB6C */ { NULL,NULL},
-/* AB6D */ { NULL,NULL},
+/* AB6C */ { "LETTRE MAJUSCULE LATINE R CURSIF","	* la minuscule est AB4B\n"
+	"	x (chiffre deux culbuté - 218A)"},
+/* AB6D */ { "LETTRE MAJUSCULE LATINE R CURSIF ROND","	* la minuscule est AB4C"},
 /* AB6E */ { NULL,NULL},
 /* AB6F */ { NULL,NULL},
 /* AB70 */ { "SYLLABE CHÉROKIE MINUSCULE A",NULL},
@@ -25587,72 +25677,77 @@ static const struct unicode_nameannot unaFR_01_07[] = {
 /* 1077D */ { NULL,NULL},
 /* 1077E */ { NULL,NULL},
 /* 1077F */ { NULL,NULL},
-/* 10780 */ { "LETTRE MODIFICATIVE PETITE CAPITALE AA","	* en fait une petite capitale dans son emploi comme symbole de qualité vocale, sans distinction sémantique par rapport à une grande capitale\n"
+/* 10780 */ { "LETTRE MODIFICATIVE AA PETITE CAPITALE","	* en fait une petite capitale dans son emploi comme symbole de qualité vocale, sans distinction sémantique par rapport à une grande capitale\n"
 	"	x (lettre majuscule latine aa - A732)"},
 /* 10781 */ { "LETTRE MODIFICATIVE DEUX POINTS TRIANGULAIRES EN CHEF","	# <exp> 02D0"},
 /* 10782 */ { "LETTRE MODIFICATIVE POINT TRIANGULAIRE EN CHEF","	# <exp> 02D1"},
-/* 10783 */ { "LETTRE MODIFICATIVE MINUSCULE AE","	# <exp> 00E6"},
-/* 10784 */ { "LETTRE MODIFICATIVE PETITE CAPITALE B","	# <exp> 0299"},
-/* 10785 */ { "LETTRE MODIFICATIVE MINUSCULE B CROSSE","	# <exp> 0253"},
+/* 10783 */ { "LETTRE MODIFICATIVE AE MINUSCULE","	# <exp> 00E6"},
+/* 10784 */ { "LETTRE MODIFICATIVE B PETITE CAPITALE","	# <exp> 0299"},
+/* 10785 */ { "LETTRE MODIFICATIVE B CROSSE MINUSCULE","	# <exp> 0253"},
 /* 10786 */ { NULL,NULL},
-/* 10787 */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME DZ","	# <exp> 02A3"},
-/* 10788 */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME DZ HAMEÇON RÉTROFLEXE","	# <exp> AB66"},
-/* 10789 */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME DZ BOUCLÉ","	# <exp> 02A5"},
-/* 1078A */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME DEJ","	# <exp> 02A4"},
-/* 1078B */ { "LETTRE MODIFICATIVE MINUSCULE D HAMEÇON RÉTROFLEXE","	# <exp> 0256"},
-/* 1078C */ { "LETTRE MODIFICATIVE MINUSCULE D CROSSE","	# <exp> 0257"},
-/* 1078D */ { "LETTRE MODIFICATIVE MINUSCULE D CROSSE ET HAMEÇON RÉTROFLEXE","	# <exp> 1D91"},
-/* 1078E */ { "LETTRE MODIFICATIVE MINUSCULE E RÉFLÉCHI","	# <exp> 0258"},
-/* 1078F */ { "LETTRE MODIFICATIVE MINUSCULE E OUVERT RÉFLÉCHI FERMÉ","	# <exp> 025E"},
-/* 10790 */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME FENG","	# <exp> 02A9"},
-/* 10791 */ { "LETTRE MODIFICATIVE MINUSCULE CORNES DE BÉLIER","	# <exp> 0264"},
-/* 10792 */ { "LETTRE MODIFICATIVE PETITE CAPITALE G","	# <exp> 0262"},
-/* 10793 */ { "LETTRE MODIFICATIVE MINUSCULE G CROSSE","	# <exp> 0260"},
-/* 10794 */ { "LETTRE MODIFICATIVE PETITE CAPITALE G CROSSE","	# <exp> 029B"},
-/* 10795 */ { "LETTRE MODIFICATIVE MINUSCULE H BARRÉ","	# <exp> 0127"},
-/* 10796 */ { "LETTRE MODIFICATIVE PETITE CAPITALE H","	# <exp> 029C"},
-/* 10797 */ { "LETTRE MODIFICATIVE MINUSCULE HENG CROSSE","	# <exp> 0267"},
-/* 10798 */ { "LETTRE MODIFICATIVE MINUSCULE J SANS POINT BARRÉ CROSSE","	# <exp> 0284"},
-/* 10799 */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME LS","	# <exp> 02AA"},
-/* 1079A */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME LZ","	# <exp> 02AB"},
-/* 1079B */ { "LETTRE MODIFICATIVE MINUSCULE L SANGLÉ","	# <exp> 026C"},
-/* 1079C */ { "LETTRE MODIFICATIVE PETITE CAPITALE L SANGLÉ","	# <exp> 1DF04"},
-/* 1079D */ { "LETTRE MODIFICATIVE MINUSCULE L SANGLÉ HAMEÇON RÉTROFLEXE","	# <exp> A78E"},
-/* 1079E */ { "LETTRE MODIFICATIVE MINUSCULE LEJ","	# <exp> 026E"},
-/* 1079F */ { "LETTRE MODIFICATIVE MINUSCULE LEJ HAMEÇON RÉTROFLEXE","	# <exp> 1DF05"},
-/* 107A0 */ { "LETTRE MODIFICATIVE MINUSCULE Y CULBUTÉ","	# <exp> 028E"},
-/* 107A1 */ { "LETTRE MODIFICATIVE MINUSCULE Y SANGLÉ CULBUTÉ","	# <exp> 1DF06"},
-/* 107A2 */ { "LETTRE MODIFICATIVE MINUSCULE O BARRÉ OBLIQUEMENT","	# <exp> 00F8"},
-/* 107A3 */ { "LETTRE MODIFICATIVE PETITE CAPITALE OE","	# <exp> 0276"},
-/* 107A4 */ { "LETTRE MODIFICATIVE MINUSCULE OMÉGA FERMÉ","	# <exp> 0277"},
-/* 107A5 */ { "LETTRE MODIFICATIVE MINUSCULE Q","	# <exp> 0071"},
-/* 107A6 */ { "LETTRE MODIFICATIVE MINUSCULE R CULBUTÉ À LONG FÛT","	# <exp> 027A"},
-/* 107A7 */ { "LETTRE MODIFICATIVE MINUSCULE R CULBUTÉ À LONG FÛT HAMEÇON RÉTROFLEXE","	# <exp> 1DF08"},
-/* 107A8 */ { "LETTRE MODIFICATIVE MINUSCULE R HAMEÇON RÉTROFLEXE","	# <exp> 027D"},
-/* 107A9 */ { "LETTRE MODIFICATIVE MINUSCULE R SANS OBIT","	# <exp> 027E"},
-/* 107AA */ { "LETTRE MODIFICATIVE PETITE CAPITALE R","	# <exp> 0280"},
-/* 107AB */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME TC BOUCLÉ","	# <exp> 02A8"},
-/* 107AC */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME TS","	# <exp> 02A6"},
-/* 107AD */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME TS HAMEÇON RÉTROFLEXE","	# <exp> AB67"},
-/* 107AE */ { "LETTRE MODIFICATIVE MINUSCULE DIGRAMME TECH","	# <exp> 02A7"},
-/* 107AF */ { "LETTRE MODIFICATIVE MINUSCULE T HAMEÇON RÉTROFLEXE","	# <exp> 0288"},
-/* 107B0 */ { "LETTRE MODIFICATIVE MINUSCULE V CROSSE À DROITE","	# <exp> 2C71"},
+/* 10787 */ { "LETTRE MODIFICATIVE DIGRAMME DZ MINUSCULE","	# <exp> 02A3"},
+/* 10788 */ { "LETTRE MODIFICATIVE DIGRAMME DZ HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> AB66"},
+/* 10789 */ { "LETTRE MODIFICATIVE DIGRAMME DZ BOUCLÉ MINUSCULE","	# <exp> 02A5"},
+/* 1078A */ { "LETTRE MODIFICATIVE DIGRAMME DEJ MINUSCULE","	# <exp> 02A4"},
+/* 1078B */ { "LETTRE MODIFICATIVE D HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0256"},
+/* 1078C */ { "LETTRE MODIFICATIVE D CROSSE MINUSCULE","	# <exp> 0257"},
+/* 1078D */ { "LETTRE MODIFICATIVE D CROSSE ET HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1D91"},
+/* 1078E */ { "LETTRE MODIFICATIVE E RÉFLÉCHI MINUSCULE","	# <exp> 0258"},
+/* 1078F */ { "LETTRE MODIFICATIVE E OUVERT RÉFLÉCHI FERMÉ MINUSCULE","	# <exp> 025E"},
+/* 10790 */ { "LETTRE MODIFICATIVE DIGRAMME FENG MINUSCULE","	# <exp> 02A9"},
+/* 10791 */ { "LETTRE MODIFICATIVE CORNES DE BÉLIER MINUSCULE","	# <exp> 0264"},
+/* 10792 */ { "LETTRE MODIFICATIVE G PETITE CAPITALE","	# <exp> 0262"},
+/* 10793 */ { "LETTRE MODIFICATIVE G CROSSE MINUSCULE","	# <exp> 0260"},
+/* 10794 */ { "LETTRE MODIFICATIVE G CROSSE PETITE CAPITALE","	# <exp> 029B"},
+/* 10795 */ { "LETTRE MODIFICATIVE H BARRÉ MINUSCULE","	# <exp> 0127"},
+/* 10796 */ { "LETTRE MODIFICATIVE H PETITE CAPITALE","	# <exp> 029C"},
+/* 10797 */ { "LETTRE MODIFICATIVE HENG CROSSE MINUSCULE","	# <exp> 0267"},
+/* 10798 */ { "LETTRE MODIFICATIVE J SANS POINT BARRÉ CROSSE MINUSCULE","	# <exp> 0284"},
+/* 10799 */ { "LETTRE MODIFICATIVE DIGRAMME LS MINUSCULE","	# <exp> 02AA"},
+/* 1079A */ { "LETTRE MODIFICATIVE DIGRAMME LZ MINUSCULE","	# <exp> 02AB"},
+/* 1079B */ { "LETTRE MODIFICATIVE L SANGLÉ MINUSCULE","	# <exp> 026C"},
+/* 1079C */ { "LETTRE MODIFICATIVE L SANGLÉ PETITE CAPITALE","	# <exp> 1DF04"},
+/* 1079D */ { "LETTRE MODIFICATIVE L SANGLÉ HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> A78E"},
+/* 1079E */ { "LETTRE MODIFICATIVE LEJ MINUSCULE","	# <exp> 026E"},
+/* 1079F */ { "LETTRE MODIFICATIVE LEJ HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1DF05"},
+/* 107A0 */ { "LETTRE MODIFICATIVE Y CULBUTÉ MINUSCULE","	# <exp> 028E"},
+/* 107A1 */ { "LETTRE MODIFICATIVE Y SANGLÉ CULBUTÉ MINUSCULE","	# <exp> 1DF06"},
+/* 107A2 */ { "LETTRE MODIFICATIVE O BARRÉ OBLIQUEMENT MINUSCULE","	# <exp> 00F8"},
+/* 107A3 */ { "LETTRE MODIFICATIVE OE PETITE CAPITALE","	# <exp> 0276"},
+/* 107A4 */ { "LETTRE MODIFICATIVE OMÉGA FERMÉ MINUSCULE","	# <exp> 0277"},
+/* 107A5 */ { "LETTRE MODIFICATIVE Q MINUSCULE","	# <exp> 0071"},
+/* 107A6 */ { "LETTRE MODIFICATIVE R CULBUTÉ À LONG FÛT MINUSCULE","	# <exp> 027A"},
+/* 107A7 */ { "LETTRE MODIFICATIVE R CULBUTÉ À LONG FÛT HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1DF08"},
+/* 107A8 */ { "LETTRE MODIFICATIVE R HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 027D"},
+/* 107A9 */ { "LETTRE MODIFICATIVE R SANS OBIT MINUSCULE","	# <exp> 027E"},
+/* 107AA */ { "LETTRE MODIFICATIVE R PETITE CAPITALE","	# <exp> 0280"},
+/* 107AB */ { "LETTRE MODIFICATIVE DIGRAMME TC BOUCLÉ MINUSCULE","	# <exp> 02A8"},
+/* 107AC */ { "LETTRE MODIFICATIVE DIGRAMME TS MINUSCULE","	# <exp> 02A6"},
+/* 107AD */ { "LETTRE MODIFICATIVE DIGRAMME TS HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> AB67"},
+/* 107AE */ { "LETTRE MODIFICATIVE DIGRAMME TECH MINUSCULE","	# <exp> 02A7"},
+/* 107AF */ { "LETTRE MODIFICATIVE T HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0288"},
+/* 107B0 */ { "LETTRE MODIFICATIVE V CROSSE À DROITE MINUSCULE","	# <exp> 2C71"},
 /* 107B1 */ { NULL,NULL},
-/* 107B2 */ { "LETTRE MODIFICATIVE PETITE CAPITALE Y","	# <exp> 028F"},
+/* 107B2 */ { "LETTRE MODIFICATIVE Y PETITE CAPITALE","	# <exp> 028F"},
 /* 107B3 */ { "LETTRE MODIFICATIVE COUP DE GLOTTE BARRÉ","	# <exp> 02A1"},
 /* 107B4 */ { "LETTRE MODIFICATIVE COUP DE GLOTTE BARRÉ RENVERSÉ","	# <exp> 02A2"},
 /* 107B5 */ { "LETTRE MODIFICATIVE CLIC BILABIAL","	# <exp> 0298"},
 /* 107B6 */ { "LETTRE MODIFICATIVE CLIC DENTAL","	# <exp> 01C0"},
 /* 107B7 */ { "LETTRE MODIFICATIVE CLIC LATÉRAL","	# <exp> 01C1"},
 /* 107B8 */ { "LETTRE MODIFICATIVE CLIC ALVÉOLAIRE","	# <exp> 01C2"},
-/* 107B9 */ { "LETTRE MODIFICATIVE CLIC RÉTROFLEXE AVEC HAMEÇON RÉTROFLEXE","	x (lettre modificative point d'exclamation haut - A71D)\n"
+/* 107B9 */ { "LETTRE MODIFICATIVE CLIC RÉTROFLEXE À HAMEÇON RÉTROFLEXE","	x (lettre modificative point d'exclamation haut - A71D)\n"
 	"	# <exp> 1DF0A"},
-/* 107BA */ { "LETTRE MODIFICATIVE MINUSCULE S BOUCLÉ","	# <exp> 1DF1E"},
-/* 107BB */ { NULL,NULL},
-/* 107BC */ { NULL,NULL},
-/* 107BD */ { NULL,NULL},
-/* 107BE */ { NULL,NULL},
-/* 107BF */ { NULL,NULL},
+/* 107BA */ { "LETTRE MODIFICATIVE S BOUCLÉ MINUSCULE","	# <exp> 1DF1E"},
+/* 107BB */ { "LETTRE MODIFICATIVE T CULBUTÉ MINUSCULE","	* forme archaïque de 107B6\n"
+	"	# <exp> 0287"},
+/* 107BC */ { "LETTRE MODIFICATIVE COUP DE GLOTTE RÉFLÉCHI","	* forme archaïque de 107B7\n"
+	"	# <exp> 0296"},
+/* 107BD */ { "LETTRE MODIFICATIVE C ÉTIRÉ","	* forme archaïque de A71D\n"
+	"	x (lettre modificative point d'exclamation haut - A71D)\n"
+	"	# <exp> 0297"},
+/* 107BE */ { "LETTRE MODIFICATIVE K CULBUTÉ MINUSCULE","	# <exp> 029E"},
+/* 107BF */ { "LETTRE MODIFICATIVE ECH À DOUBLE BARRE MINUSCULE","	* forme archaïque de 107B8\n"
+	"	# <exp> 1DF0B"},
 /* 107C0 */ { NULL,NULL},
 /* 107C1 */ { NULL,NULL},
 /* 107C2 */ { NULL,NULL},
@@ -27250,7 +27345,7 @@ static const struct unicode_nameannot unaFR_01_0D[] = {
 /* 10D69 */ { "DIACRITIQUE VOYELLE GARAY È",NULL},
 /* 10D6A */ { "DIACRITIQUE GARAY DE GÉMINATION DE CONSONNE",NULL},
 /* 10D6B */ { "DIACRITIQUE GARAY POINT EN CHEF",NULL},
-/* 10D6C */ { "DIACRITIQUE GARAY TRÉMA EXTENSEUR",NULL},
+/* 10D6C */ { "DIACRITIQUE GARAY DOUBLE POINT EN CHEF",NULL},
 /* 10D6D */ { "DIACRITIQUE GARAY DE NASALISATION DE CONSONNE",NULL},
 /* 10D6E */ { "TRAIT D'UNION GARAY",NULL},
 /* 10D6F */ { "SIGNE GARAY DE RÉDUPLICATION",NULL},
@@ -27579,7 +27674,7 @@ static const struct unicode_nameannot unaFR_01_0E[] = {
 /* 10EAE */ { NULL,NULL},
 /* 10EAF */ { NULL,NULL},
 /* 10EB0 */ { "LETTRE YÉZIDIE LAM POINT EN CHEF",NULL},
-/* 10EB1 */ { "LETTRE YÉZIDIE LAM ACCENT CIRCONFLEXE",NULL},
+/* 10EB1 */ { "LETTRE YÉZIDIE YOT ACCENT CIRCONFLEXE",NULL},
 /* 10EB2 */ { NULL,NULL},
 /* 10EB3 */ { NULL,NULL},
 /* 10EB4 */ { NULL,NULL},
@@ -27605,14 +27700,15 @@ static const struct unicode_nameannot unaFR_01_0E[] = {
 /* 10EC6 */ { "LETTRE ARABE NOÛN MINCE","	* seule la forme en position médiale est attestée"},
 /* 10EC7 */ { "LETTRE ARABE YA' QUATRE POINTS SOUSCRITS",NULL},
 /* 10EC8 */ { NULL,NULL},
-/* 10EC9 */ { NULL,NULL},
-/* 10ECA */ { NULL,NULL},
-/* 10ECB */ { NULL,NULL},
-/* 10ECC */ { NULL,NULL},
-/* 10ECD */ { NULL,NULL},
-/* 10ECE */ { NULL,NULL},
-/* 10ECF */ { NULL,NULL},
-/* 10ED0 */ { "FIN DE VERSET BIBLIQUE ARABE","	* utilisée comme indicateur de fin de verset en ourdou"},
+/* 10EC9 */ { "PETIT FATHA ARABE SUR LA LIGNE DE BASE","	* sert à marquer un fatha lorsque la récitation se poursuit des lettres initiales vers le verset suivant"},
+/* 10ECA */ { "PETITE TÊTE DE KHA' SANS POINT ARABE SUR LA LIGNE DE BASE","	* sert à marquer un sukun lorsque la récitation se poursuit des lettres initiales vers le verset suivant"},
+/* 10ECB */ { "POINTE DE FLÈCHE ARABE EN CHEF ORIENTÉE VERS LE NORD-EST","	* sert à marquer le changement de voyelle en fatha ou en damma lorsque la récitation commence au mot"},
+/* 10ECC */ { "POINTE DE FLÈCHE ARABE SOUSCRITE ORIENTÉE VERS LE NORD-EST","	* sert à marquer le changement de voyelle en kasra lorsque la récitation commence au mot"},
+/* 10ECD */ { "POINTE DE FLÈCHE ARABE SOUSCRITE ORIENTÉE VERS LE SUD-OUEST","	* sert à marquer le changement de voyelle en kasra lorsque la récitation s'interrompt au mot"},
+/* 10ECE */ { "PETIT CERCLE ARABE EN CHEF","	* sert à marquer l'imāla sughrā lorsque la récitation s'interrompt au mot"},
+/* 10ECF */ { "GRAND CERCLE ARABE EN CHEF","	* sert à marquer l'omission de la lettre sous-jacente lorsque la récitation s'interrompt\n"
+	"	x (grand cercle arabe souscrit - 08D1)"},
+/* 10ED0 */ { "FIN DE VERSET BIBLIQUE ARABE","	* signe utilisé comme indicateur de fin de verset en ourdou"},
 /* 10ED1 */ { "LIGATURE ARABE ALAYHÂ AS-SALÂTOU WAS-SALÂM",NULL},
 /* 10ED2 */ { "LIGATURE ARABE ALAYHIM AS-SALÂTOU WAS-SALÂM",NULL},
 /* 10ED3 */ { "LIGATURE ARABE ALAYHIMÂ AS-SALÂTOU WAS-SALÂM",NULL},
@@ -27621,39 +27717,40 @@ static const struct unicode_nameannot unaFR_01_0E[] = {
 /* 10ED6 */ { "LIGATURE ARABE QOUDDISA SIRROUHOUMÂ",NULL},
 /* 10ED7 */ { "LIGATURE ARABE QOUDDISAT ASRÂROUHOUM",NULL},
 /* 10ED8 */ { "LIGATURE ARABE NAWWARA ALLÂHOU MARQADAH",NULL},
-/* 10ED9 */ { NULL,NULL},
-/* 10EDA */ { NULL,NULL},
-/* 10EDB */ { NULL,NULL},
-/* 10EDC */ { NULL,NULL},
-/* 10EDD */ { NULL,NULL},
-/* 10EDE */ { NULL,NULL},
-/* 10EDF */ { NULL,NULL},
-/* 10EE0 */ { NULL,NULL},
-/* 10EE1 */ { NULL,NULL},
-/* 10EE2 */ { NULL,NULL},
-/* 10EE3 */ { NULL,NULL},
-/* 10EE4 */ { NULL,NULL},
-/* 10EE5 */ { NULL,NULL},
-/* 10EE6 */ { NULL,NULL},
-/* 10EE7 */ { NULL,NULL},
-/* 10EE8 */ { NULL,NULL},
-/* 10EE9 */ { NULL,NULL},
-/* 10EEA */ { NULL,NULL},
-/* 10EEB */ { NULL,NULL},
-/* 10EEC */ { NULL,NULL},
-/* 10EED */ { NULL,NULL},
-/* 10EEE */ { NULL,NULL},
+/* 10ED9 */ { "LETTRE ARABE BA' À COURONNE",NULL},
+/* 10EDA */ { "LETTRE ARABE PA' À COURONNE",NULL},
+/* 10EDB */ { "LETTRE ARABE TÉ' À COURONNE",NULL},
+/* 10EDC */ { "LETTRE ARABE THÉ' À COURONNE",NULL},
+/* 10EDD */ { "LETTRE ARABE DJÎM À COURONNE",NULL},
+/* 10EDE */ { "LETTRE ARABE HA' À COURONNE",NULL},
+/* 10EDF */ { "LETTRE ARABE KHA' À COURONNE",NULL},
+/* 10EE0 */ { "LETTRE ARABE SÎN À COURONNE",NULL},
+/* 10EE1 */ { "LETTRE ARABE CHÎN À COURONNE",NULL},
+/* 10EE2 */ { "LETTRE ARABE ÇAD À COURONNE",NULL},
+/* 10EE3 */ { "LETTRE ARABE DAD À COURONNE",NULL},
+/* 10EE4 */ { "LETTRE ARABE TA' À COURONNE",NULL},
+/* 10EE5 */ { "LETTRE ARABE ZZA' À COURONNE",NULL},
+/* 10EE6 */ { "LETTRE ARABE 'AÏN À COURONNE",NULL},
+/* 10EE7 */ { "LETTRE ARABE GHAÏN À COURONNE",NULL},
+/* 10EE8 */ { "LETTRE ARABE FA' À COURONNE",NULL},
+/* 10EE9 */ { "LETTRE ARABE QAF À COURONNE",NULL},
+/* 10EEA */ { "LETTRE ARABE KAF À COURONNE",NULL},
+/* 10EEB */ { "LETTRE ARABE MÎM À COURONNE",NULL},
+/* 10EEC */ { "LETTRE ARABE NOÛN À COURONNE",NULL},
+/* 10EED */ { "LETTRE ARABE HÉ' À COURONNE",NULL},
+/* 10EEE */ { "LETTRE ARABE YA' À COURONNE",NULL},
 /* 10EEF */ { NULL,NULL},
-/* 10EF0 */ { NULL,NULL},
-/* 10EF1 */ { NULL,NULL},
-/* 10EF2 */ { NULL,NULL},
-/* 10EF3 */ { NULL,NULL},
-/* 10EF4 */ { NULL,NULL},
-/* 10EF5 */ { NULL,NULL},
-/* 10EF6 */ { NULL,NULL},
-/* 10EF7 */ { NULL,NULL},
-/* 10EF8 */ { NULL,NULL},
-/* 10EF9 */ { NULL,NULL},
+/* 10EF0 */ { "PETIT ZÉRO RECTANGULAIRE VERTICAL ARABE SOUSCRIT","	x (petit zéro rectangulaire vertical arabe en chef - 06E0)\n"
+	"	* sert à marquer la voyelle longue /iː/ lorsque la récitation s'interrompt"},
+/* 10EF1 */ { "CARRÉ ARABE SOUSCRIT","	* placé sous la lettre ra' pour indiquer que la lettre doit être prononcée légèrement, sans pharyngalisation"},
+/* 10EF2 */ { "CARRÉ PLEIN ARABE SOUSCRIT","	* placé sous la lettre lam pour indiquer que la lettre doit être prononcée avec pharyngalisation"},
+/* 10EF3 */ { "PETIT NOÛN ARABE EN CHEF AVEC FATHA",NULL},
+/* 10EF4 */ { "PETIT NOÛN ARABE SOUSCRIT AVEC FATHA",NULL},
+/* 10EF5 */ { "PETIT NOÛN ARABE EN CHEF AVEC DAMMA",NULL},
+/* 10EF6 */ { "PETIT NOÛN ARABE SOUSCRIT AVEC DAMMA",NULL},
+/* 10EF7 */ { "PETIT HÉ' ARABE EN CHEF INITIAL","	* utilisé pour indiquer que la fin du mot doit être prononcée avec le son /h/ lorsque la récitation s'interrompt"},
+/* 10EF8 */ { "PETIT MOT ARABE EN CHEF KABBIR","	* utilisé pour marquer l'emplacement du takbīr à la fin de la sourate"},
+/* 10EF9 */ { "SIGNE ARABE COURONNE",NULL},
 /* 10EFA */ { "DOUBLE BARRE VERTICALE SOUSCRITE ARABE","	x (kasratan arabe - 064D)"},
 /* 10EFB */ { "PETIT NOÛN ARABE SOUSCRIT","	x (petit noûn arabe souscrit avec kasra - 08D9)"},
 /* 10EFC */ { "DIACRITIQUE ALEF COUVRANT ARABE",NULL},
@@ -28720,9 +28817,9 @@ static const struct unicode_nameannot unaFR_01_12[] = {
 
 UN_DLL_LOCAL
 static const struct unicode_nameannot unaFR_01_13[] = {
-/* 11300 */ { "DIACRITIQUE GRANTHA ANOUSVÂRA SUSCRIT","	* utilisé dans des textes jaïniques en langue prâkrit pour l'anousvâra linguistique"},
+/* 11300 */ { "DIACRITIQUE GRANTHA ANOUSVÂRA SUSCRIT","	* utilisé dans des textes en langue prâkrit pour l'anousvâra linguistique"},
 /* 11301 */ { "DIACRITIQUE GRANTHA TCHANDRABINDOU",NULL},
-/* 11302 */ { "DIACRITIQUE GRANTHA ANOUSVÂRA","	* utilisé dans des textes jaïniques en langue prâkrit pour indiquer la gémination de la consonne suivante"},
+/* 11302 */ { "DIACRITIQUE GRANTHA ANOUSVÂRA","	* utilisé dans des textes en langue prâkrit pour indiquer la gémination de la consonne suivante"},
 /* 11303 */ { "DIACRITIQUE GRANTHA VISARGA",NULL},
 /* 11304 */ { NULL,NULL},
 /* 11305 */ { "LETTRE GRANTHA A",NULL},
@@ -30830,7 +30927,8 @@ static const struct unicode_nameannot unaFR_01_1B[] = {
 /* 11B07 */ { "SIGNE DÉVANÂGARÎ BHALÉ OCCIDENTAL EN FORME DE NEUF",NULL},
 /* 11B08 */ { "SIGNE DÉVANÂGARÎ BHALÉ EN FORME DE NEUF RÉFLÉCHI",NULL},
 /* 11B09 */ { "SIGNE DÉVANÂGARÎ MINDOU","	x (chiffre dévanâgarî zéro - 0966)"},
-/* 11B0A */ { NULL,NULL},
+/* 11B0A */ { "LETTRE DÉVANÂGARÎ VARIANTE DE DDDA","	* utilisée à des fins de numérisation mais n'est plus d'usage courant\n"
+	"	x (lettre dévanâgarî da - 0926)"},
 /* 11B0B */ { NULL,NULL},
 /* 11B0C */ { NULL,NULL},
 /* 11B0D */ { NULL,NULL},
@@ -31581,8 +31679,8 @@ static const struct unicode_nameannot unaFR_01_1D[] = {
 /* 11DED */ { NULL,NULL},
 /* 11DEE */ { NULL,NULL},
 /* 11DEF */ { NULL,NULL},
-/* 11DF0 */ { NULL,NULL},
-/* 11DF1 */ { NULL,NULL},
+/* 11DF0 */ { "DIACRITIQUE BENGALI ANOUSVÂRA SUSCRIT",NULL},
+/* 11DF1 */ { "LETTRE BENGALI VARIANTE DE BARGIYA BA",NULL},
 /* 11DF2 */ { NULL,NULL},
 /* 11DF3 */ { NULL,NULL},
 /* 11DF4 */ { NULL,NULL},
@@ -32203,11 +32301,15 @@ static const struct unicode_nameannot unaFR_01_20[] = {
 /* 12036 */ { "SIGNE CUNÉIFORME ARKAB",NULL},
 /* 12037 */ { "SIGNE CUNÉIFORME ASAL2",NULL},
 /* 12038 */ { "SIGNE CUNÉIFORME ACH","	= 1 aš\n"
-	"	x (signe numéral cunéiforme deux ach - 12400)"},
+	"	x (signe numéral cunéiforme deux ach - 12400)\n"
+	"	x (signe numéral cunéiforme un n01 - 12550)\n"
+	"	x (signe numéral cunéiforme un n01 plat - 1264C)"},
 /* 12039 */ { "SIGNE CUNÉIFORME ACH ZIDA TENOU","	= 1 aš tenû\n"
 	"	= 1 diš tenû\n"
 	"	= 1/2 iku\n"
-	"	x (signe numéral cunéiforme deux ach tenou - 1244A)"},
+	"	x (signe numéral cunéiforme deux ach tenou - 1244A)\n"
+	"	x (signe numéral cunéiforme un n08 - 12559)\n"
+	"	x (signe numéral cunéiforme un demi-ikou incurvé variante - 1258B)"},
 /* 1203A */ { "SIGNE CUNÉIFORME ACH KABA TENOU",NULL},
 /* 1203B */ { "SIGNE CUNÉIFORME ACH SUR ACH TOUG2 SUR TOUG2 TOUG2 SUR TOUG2 PAP",NULL},
 /* 1203C */ { "SIGNE CUNÉIFORME ACH SUR ACH SUR ACH",NULL},
@@ -32275,7 +32377,9 @@ static const struct unicode_nameannot unaFR_01_20[] = {
 	"	= 1 bariga\n"
 	"	x (signe numéral cunéiforme trois dich - 12408)\n"
 	"	x (signe numéral cunéiforme nigidamin - 12456)\n"
-	"	x (signe numéral cunéiforme nigidaech - 12457)"},
+	"	x (signe numéral cunéiforme nigidaech - 12457)\n"
+	"	x (signe numéral cunéiforme un n01 - 12550)\n"
+	"	x (signe numéral cunéiforme un n08 - 12559)"},
 /* 1207A */ { "SIGNE CUNÉIFORME DOU",NULL},
 /* 1207B */ { "SIGNE CUNÉIFORME DOU SUR DOU",NULL},
 /* 1207C */ { "SIGNE CUNÉIFORME DOU GOUNOU",NULL},
@@ -32713,13 +32817,16 @@ static const struct unicode_nameannot unaFR_01_22[] = {
 /* 12224 */ { "SIGNE CUNÉIFORME MAH",NULL},
 /* 12225 */ { "SIGNE CUNÉIFORME MAR",NULL},
 /* 12226 */ { "SIGNE CUNÉIFORME MACH","	= 1/2 diš\n"
-	"	x (signe numéral cunéiforme un ban2 - 1244F)"},
+	"	* 12593 doit être utilisé pour 1/2 aš incurvé\n"
+	"	x (signe numéral cunéiforme un ban2 - 1244F)\n"
+	"	x (signe numéral cunéiforme un ban2 incurvé - 12593)"},
 /* 12227 */ { "SIGNE CUNÉIFORME MACH2",NULL},
 /* 12228 */ { "SIGNE CUNÉIFORME ME",NULL},
 /* 12229 */ { "SIGNE CUNÉIFORME MES",NULL},
 /* 1222A */ { "SIGNE CUNÉIFORME MI",NULL},
 /* 1222B */ { "SIGNE CUNÉIFORME MIN","	= 2 diš\n"
-	"	x (signe numéral cunéiforme trois dich - 12408)"},
+	"	x (signe numéral cunéiforme trois dich - 12408)\n"
+	"	x (signe numéral cunéiforme deux n08 - 1255A)"},
 /* 1222C */ { "SIGNE CUNÉIFORME MOU",NULL},
 /* 1222D */ { "SIGNE CUNÉIFORME MOU SUR MOU",NULL},
 /* 1222E */ { "SIGNE CUNÉIFORME MOUG",NULL},
@@ -32865,7 +32972,9 @@ static const struct unicode_nameannot unaFR_01_22[] = {
 	"	* même glyphe que 1212D HI, sauf dans les textes les plus archaïsants\n"
 	"	* le glyphe de référence archaïque est formé par une indentation circulaire réalisée avec l'extrémité du calame\n"
 	"	* utilisé pour le logogramme šar₂ et pour 1 šar₂ en cunéiforme\n"
-	"	x (signe numéral cunéiforme deux char2 - 12423)"},
+	"	* 12579 doit être utilisé pour le numéral 1 šar₂ incurvé\n"
+	"	x (signe numéral cunéiforme deux char2 - 12423)\n"
+	"	x (signe numéral cunéiforme un n45 - 12579)"},
 /* 122BA */ { "SIGNE CUNÉIFORME CHE",NULL},
 /* 122BB */ { "SIGNE CUNÉIFORME CHE HOU",NULL},
 /* 122BC */ { "SIGNE CUNÉIFORME CHE SUR CHE GAD SUR GAD GAR SUR GAR",NULL},
@@ -32953,11 +33062,15 @@ static const struct unicode_nameannot unaFR_01_23[] = {
 /* 1230A */ { "SIGNE CUNÉIFORME TOUR SUR TOUR ZA SUR ZA",NULL},
 /* 1230B */ { "SIGNE CUNÉIFORME OU","	= 1 u\n"
 	"	= 1 bur₃\n"
-	"	x (signe numéral cunéiforme quatre ou - 1240F)"},
+	"	x (signe numéral cunéiforme quatre ou - 1240F)\n"
+	"	x (signe numéral cunéiforme un n14 - 12562)\n"
+	"	x (signe numéral cunéiforme un n14 plat - 12656)"},
 /* 1230C */ { "SIGNE CUNÉIFORME OU GOUD",NULL},
 /* 1230D */ { "SIGNE CUNÉIFORME OU OU OU","	= 3 u\n"
 	"	= 3 bur₃\n"
-	"	x (signe numéral cunéiforme quatre ou - 1240F)"},
+	"	x (signe numéral cunéiforme quatre ou - 1240F)\n"
+	"	x (signe numéral cunéiforme trois n14 - 12564)\n"
+	"	x (signe numéral cunéiforme trois n14 plat - 12658)"},
 /* 1230E */ { "SIGNE CUNÉIFORME OU SUR OU PA SUR PA GAR SUR GAR",NULL},
 /* 1230F */ { "SIGNE CUNÉIFORME OU SUR OU SOUR SUR SOUR",NULL},
 /* 12310 */ { "SIGNE CUNÉIFORME OU SUR OU OU RÉFLÉCHI SUR OU RÉFLÉCHI",NULL},
@@ -33099,7 +33212,9 @@ static const struct unicode_nameannot unaFR_01_23[] = {
 /* 12398 */ { "SIGNE CUNÉIFORME OUM FOIS MÉ",NULL},
 /* 12399 */ { "SIGNE CUNÉIFORME OU OU","	= 2 u\n"
 	"	= 2 bur₃\n"
-	"	x (signe numéral cunéiforme quatre ou - 1240F)"},
+	"	x (signe numéral cunéiforme quatre ou - 1240F)\n"
+	"	x (signe numéral cunéiforme deux n14 - 12563)\n"
+	"	x (signe numéral cunéiforme deux n14 plat - 12657)"},
 /* 1239A */ { NULL,NULL},
 /* 1239B */ { NULL,NULL},
 /* 1239C */ { NULL,NULL},
@@ -33207,7 +33322,9 @@ static const struct unicode_nameannot unaFR_01_23[] = {
 UN_DLL_LOCAL
 static const struct unicode_nameannot unaFR_01_24[] = {
 /* 12400 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX ACH","	= 2 iku\n"
-	"	x (signe cunéiforme ach - 12038)"},
+	"	x (signe cunéiforme ach - 12038)\n"
+	"	x (signe numéral cunéiforme deux n01 - 12551)\n"
+	"	x (signe numéral cunéiforme deux n01 plat - 1264D)"},
 /* 12401 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS ACH",NULL},
 /* 12402 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE ACH",NULL},
 /* 12403 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ ACH",NULL},
@@ -33216,7 +33333,8 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 12406 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT ACH",NULL},
 /* 12407 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF ACH",NULL},
 /* 12408 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS DICH","	x (signe cunéiforme dich - 12079)\n"
-	"	x (signe cunéiforme min - 1222B)"},
+	"	x (signe cunéiforme min - 1222B)\n"
+	"	x (signe numéral cunéiforme trois n08 - 1255B)"},
 /* 12409 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE DICH","	= 4 bariga"},
 /* 1240A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ DICH",NULL},
 /* 1240B */ { "SIGNE NUMÉRAL CUNÉIFORME SIX DICH",NULL},
@@ -33226,13 +33344,15 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 1240F */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE OU","	= 4 bur₃\n"
 	"	x (signe cunéiforme ou - 1230B)\n"
 	"	x (signe cunéiforme ou ou - 12399)\n"
-	"	x (signe cunéiforme ou ou ou - 1230D)"},
+	"	x (signe cunéiforme ou ou ou - 1230D)\n"
+	"	x (signe numéral cunéiforme quatre n14 - 12565)\n"
+	"	x (signe numéral cunéiforme quatre n14 plat - 12659)"},
 /* 12410 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ OU",NULL},
 /* 12411 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX OU",NULL},
 /* 12412 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT OU",NULL},
 /* 12413 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT OU",NULL},
 /* 12414 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF OU",NULL},
-/* 12415 */ { "SIGNE NUMÉRAL CUNÉIFORME UN GECH2",NULL},
+/* 12415 */ { "SIGNE NUMÉRAL CUNÉIFORME UN GECH2","	x (signe numéral cunéiforme un n34 - 1256B)"},
 /* 12416 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX GECH2",NULL},
 /* 12417 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS GECH2",NULL},
 /* 12418 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE GECH2",NULL},
@@ -33241,12 +33361,13 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 1241B */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT GECH2",NULL},
 /* 1241C */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT GECH2",NULL},
 /* 1241D */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF GECH2",NULL},
-/* 1241E */ { "SIGNE NUMÉRAL CUNÉIFORME UN GECHOU",NULL},
+/* 1241E */ { "SIGNE NUMÉRAL CUNÉIFORME UN GECHOU","	x (signe numéral cunéiforme un n48 - 12574)"},
 /* 1241F */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX GECHOU",NULL},
 /* 12420 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS GECHOU",NULL},
 /* 12421 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE GECHOU",NULL},
 /* 12422 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ GECHOU",NULL},
-/* 12423 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX CHAR2","	x (signe cunéiforme char2 - 122B9)"},
+/* 12423 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX CHAR2","	x (signe cunéiforme char2 - 122B9)\n"
+	"	x (signe numéral cunéiforme deux n45 - 1257A)"},
 /* 12424 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS CHAR2",NULL},
 /* 12425 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS CHAR2 VARIANTE",NULL},
 /* 12426 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE CHAR2",NULL},
@@ -33255,7 +33376,7 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 12429 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT CHAR2",NULL},
 /* 1242A */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT CHAR2",NULL},
 /* 1242B */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF CHAR2",NULL},
-/* 1242C */ { "SIGNE NUMÉRAL CUNÉIFORME UN CHAROU",NULL},
+/* 1242C */ { "SIGNE NUMÉRAL CUNÉIFORME UN CHAROU","	x (signe numéral cunéiforme un n50 - 12582)"},
 /* 1242D */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX CHAROU",NULL},
 /* 1242E */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS CHAROU",NULL},
 /* 1242F */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS CHAROU VARIANTE",NULL},
@@ -33263,7 +33384,8 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 12431 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ CHAROU",NULL},
 /* 12432 */ { "SIGNE NUMÉRAL CUNÉIFORME CHAR2 FOIS GAL PLUS DICH",NULL},
 /* 12433 */ { "SIGNE NUMÉRAL CUNÉIFORME CHAR2 FOIS GAL PLUS MIN",NULL},
-/* 12434 */ { "SIGNE NUMÉRAL CUNÉIFORME UN BOUROU",NULL},
+/* 12434 */ { "SIGNE NUMÉRAL CUNÉIFORME UN BOUROU","	x (signe numéral cunéiforme un bourou incurvé - 1258E)\n"
+	"	x (signe numéral cunéiforme un n50 - 12582)"},
 /* 12435 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX BOUROU",NULL},
 /* 12436 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS BOUROU",NULL},
 /* 12437 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS BOUROU VARIANTE",NULL},
@@ -33292,7 +33414,8 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 1244D */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ ACH TENOU",NULL},
 /* 1244E */ { "SIGNE NUMÉRAL CUNÉIFORME SIX ACH TENOU",NULL},
 /* 1244F */ { "SIGNE NUMÉRAL CUNÉIFORME UN BAN2","	* 12226 devrait être utilisé pour 1/2 diš\n"
-	"	x (signe cunéiforme mach - 12226)"},
+	"	x (signe cunéiforme mach - 12226)\n"
+	"	x (signe numéral cunéiforme un ban2 incurvé - 12593)"},
 /* 12450 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX BAN2",NULL},
 /* 12451 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS BAN2",NULL},
 /* 12452 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE BAN2",NULL},
@@ -33300,19 +33423,26 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 12454 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ BAN2",NULL},
 /* 12455 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ BAN2 VARIANTE",NULL},
 /* 12456 */ { "SIGNE NUMÉRAL CUNÉIFORME NIGIDAMIN","	= 2 bariga\n"
-	"	x (signe cunéiforme dich - 12079)"},
+	"	x (signe cunéiforme dich - 12079)\n"
+	"	x (signe numéral cunéiforme deux n08 - 1255A)"},
 /* 12457 */ { "SIGNE NUMÉRAL CUNÉIFORME NIGIDAECH","	= 3 bariga"},
-/* 12458 */ { "SIGNE NUMÉRAL CUNÉIFORME UN ECHE3",NULL},
+/* 12458 */ { "SIGNE NUMÉRAL CUNÉIFORME UN ECHE3","	x (signe numéral cunéiforme un n22 - 1258C)"},
 /* 12459 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX ECHE3",NULL},
 /* 1245A */ { "SIGNE NUMÉRAL CUNÉIFORME UN TIERS DICH",NULL},
 /* 1245B */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX TIERS DICH",NULL},
 /* 1245C */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ SIXIÈMES DICH",NULL},
 /* 1245D */ { "SIGNE NUMÉRAL CUNÉIFORME UN TIERS VARIANTE A","	= 1/3 aš courbe\n"
-	"	= 1/3 diš courbe"},
+	"	= 1/3 diš courbe\n"
+	"	x (signe numéral cunéiforme ninda2 fois che plus un ach incurvé - 12598)"},
 /* 1245E */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX TIERS VARIANTE A","	= 2/3 aš courbe\n"
-	"	= 2/3 diš courbe"},
-/* 1245F */ { "SIGNE NUMÉRAL CUNÉIFORME UN HUITIÈME ACH","	= 1/8 iku"},
-/* 12460 */ { "SIGNE NUMÉRAL CUNÉIFORME UN QUART ACH","	= 1/4 iku"},
+	"	= 2/3 diš courbe\n"
+	"	x (signe numéral cunéiforme ninda2 fois che plus deux ach incurvé - 12599)"},
+/* 1245F */ { "SIGNE NUMÉRAL CUNÉIFORME UN HUITIÈME ACH","	= 1/8 iku\n"
+	"	x (signe numéral cunéiforme un huitième d'ikou incurvé - 12587)\n"
+	"	x (signe numéral cunéiforme un huitième d'ikou incurvé variante - 12588)"},
+/* 12460 */ { "SIGNE NUMÉRAL CUNÉIFORME UN QUART ACH","	= 1/4 iku\n"
+	"	x (signe numéral cunéiforme un n01 renversé - 12589)\n"
+	"	x (signe numéral cunéiforme un quart d'ikou incurvé variante - 1258A)"},
 /* 12461 */ { "SIGNE NUMÉRAL CUNÉIFORME VIEIL ASSYRIEN UN SIXIÈME",NULL},
 /* 12462 */ { "SIGNE NUMÉRAL CUNÉIFORME VIEIL ASSYRIEN UN QUART",NULL},
 /* 12463 */ { "SIGNE NUMÉRAL CUNÉIFORME UN QUART GOUR","	= variante de la forme 1 bariga"},
@@ -33328,24 +33458,24 @@ static const struct unicode_nameannot unaFR_01_24[] = {
 /* 1246C */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT OU VARIANTE",NULL},
 /* 1246D */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT OU VARIANTE",NULL},
 /* 1246E */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF OU VARIANTE",NULL},
-/* 1246F */ { NULL,NULL},
+/* 1246F */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT ACH TENOU",NULL},
 /* 12470 */ { "SÉPARATEUR DE MOTS CUNÉIFORME VIEIL ASSYRIEN","	x (séparateur de mots ougaritique - 1039F)\n"
 	"	x (séparateur de mots vieux perse - 103D0)"},
 /* 12471 */ { "DEUX-COINS VERTICAL CUNÉIFORME",NULL},
 /* 12472 */ { "DEUX-COINS DIAGONAL CUNÉIFORME",NULL},
 /* 12473 */ { "TROIS-COINS DIAGONAL CUNÉIFORME",NULL},
 /* 12474 */ { "QUATRE-COINS DIAGONAL CUNÉIFORME",NULL},
-/* 12475 */ { NULL,NULL},
-/* 12476 */ { NULL,NULL},
-/* 12477 */ { NULL,NULL},
-/* 12478 */ { NULL,NULL},
-/* 12479 */ { NULL,NULL},
-/* 1247A */ { NULL,NULL},
-/* 1247B */ { NULL,NULL},
-/* 1247C */ { NULL,NULL},
-/* 1247D */ { NULL,NULL},
-/* 1247E */ { NULL,NULL},
-/* 1247F */ { NULL,NULL},
+/* 12475 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT ACH TENOU",NULL},
+/* 12476 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF ACH TENOU",NULL},
+/* 12477 */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS UN DICH TENOU",NULL},
+/* 12478 */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS DEUX DICH TENOU",NULL},
+/* 12479 */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS TROIS DICH TENOU",NULL},
+/* 1247A */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS QUATRE DICH TENOU",NULL},
+/* 1247B */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS CINQ DICH TENOU",NULL},
+/* 1247C */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS SIX DICH TENOU",NULL},
+/* 1247D */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS SEPT DICH TENOU",NULL},
+/* 1247E */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS HUIT DICH TENOU",NULL},
+/* 1247F */ { "SIGNE NUMÉRAL CUNÉIFORME ACH FOIS NEUF DICH TENOU",NULL},
 /* 12480 */ { "SIGNE CUNÉIFORME AB FOIS NOUN DIXOU",NULL},
 /* 12481 */ { "SIGNE CUNÉIFORME AB FOIS CHOU2",NULL},
 /* 12482 */ { "SIGNE CUNÉIFORME AD FOIS ECH2",NULL},
@@ -33543,7 +33673,7 @@ static const struct unicode_nameannot unaFR_01_25[] = {
 /* 1253E */ { "SIGNE CUNÉIFORME OUROU FOIS DARA3",NULL},
 /* 1253F */ { "SIGNE CUNÉIFORME OUROU FOIS LAK-668",NULL},
 /* 12540 */ { "SIGNE CUNÉIFORME OUROU FOIS LOU3",NULL},
-/* 12541 */ { "SIGNE CUNÉIFORME ZA7",NULL},
+/* 12541 */ { "SIGNE CUNÉIFORME ZA7","	x (signe numéral cunéiforme deux n08 - 1255A)"},
 /* 12542 */ { "SIGNE CUNÉIFORME ZOU SUR ZOU PLUS SAR",NULL},
 /* 12543 */ { "SIGNE CUNÉIFORME ZOU5 FOIS TROIS DICH DIXOU",NULL},
 /* 12544 */ { NULL,NULL},
@@ -33558,182 +33688,478 @@ static const struct unicode_nameannot unaFR_01_25[] = {
 /* 1254D */ { NULL,NULL},
 /* 1254E */ { NULL,NULL},
 /* 1254F */ { NULL,NULL},
-/* 12550 */ { NULL,NULL},
-/* 12551 */ { NULL,NULL},
-/* 12552 */ { NULL,NULL},
-/* 12553 */ { NULL,NULL},
-/* 12554 */ { NULL,NULL},
-/* 12555 */ { NULL,NULL},
-/* 12556 */ { NULL,NULL},
-/* 12557 */ { NULL,NULL},
-/* 12558 */ { NULL,NULL},
-/* 12559 */ { NULL,NULL},
-/* 1255A */ { NULL,NULL},
-/* 1255B */ { NULL,NULL},
-/* 1255C */ { NULL,NULL},
-/* 1255D */ { NULL,NULL},
-/* 1255E */ { NULL,NULL},
-/* 1255F */ { NULL,NULL},
-/* 12560 */ { NULL,NULL},
-/* 12561 */ { NULL,NULL},
-/* 12562 */ { NULL,NULL},
-/* 12563 */ { NULL,NULL},
-/* 12564 */ { NULL,NULL},
-/* 12565 */ { NULL,NULL},
-/* 12566 */ { NULL,NULL},
-/* 12567 */ { NULL,NULL},
-/* 12568 */ { NULL,NULL},
-/* 12569 */ { NULL,NULL},
-/* 1256A */ { NULL,NULL},
-/* 1256B */ { NULL,NULL},
-/* 1256C */ { NULL,NULL},
-/* 1256D */ { NULL,NULL},
-/* 1256E */ { NULL,NULL},
-/* 1256F */ { NULL,NULL},
-/* 12570 */ { NULL,NULL},
-/* 12571 */ { NULL,NULL},
-/* 12572 */ { NULL,NULL},
-/* 12573 */ { NULL,NULL},
-/* 12574 */ { NULL,NULL},
-/* 12575 */ { NULL,NULL},
-/* 12576 */ { NULL,NULL},
-/* 12577 */ { NULL,NULL},
-/* 12578 */ { NULL,NULL},
-/* 12579 */ { NULL,NULL},
-/* 1257A */ { NULL,NULL},
-/* 1257B */ { NULL,NULL},
-/* 1257C */ { NULL,NULL},
-/* 1257D */ { NULL,NULL},
-/* 1257E */ { NULL,NULL},
-/* 1257F */ { NULL,NULL},
-/* 12580 */ { NULL,NULL},
-/* 12581 */ { NULL,NULL},
-/* 12582 */ { NULL,NULL},
-/* 12583 */ { NULL,NULL},
-/* 12584 */ { NULL,NULL},
-/* 12585 */ { NULL,NULL},
-/* 12586 */ { NULL,NULL},
-/* 12587 */ { NULL,NULL},
-/* 12588 */ { NULL,NULL},
-/* 12589 */ { NULL,NULL},
-/* 1258A */ { NULL,NULL},
-/* 1258B */ { NULL,NULL},
-/* 1258C */ { NULL,NULL},
-/* 1258D */ { NULL,NULL},
-/* 1258E */ { NULL,NULL},
-/* 1258F */ { NULL,NULL},
-/* 12590 */ { NULL,NULL},
-/* 12591 */ { NULL,NULL},
-/* 12592 */ { NULL,NULL},
-/* 12593 */ { NULL,NULL},
-/* 12594 */ { NULL,NULL},
-/* 12595 */ { NULL,NULL},
-/* 12596 */ { NULL,NULL},
-/* 12597 */ { NULL,NULL},
-/* 12598 */ { NULL,NULL},
-/* 12599 */ { NULL,NULL},
-/* 1259A */ { NULL,NULL},
-/* 1259B */ { NULL,NULL},
-/* 1259C */ { NULL,NULL},
-/* 1259D */ { NULL,NULL},
-/* 1259E */ { NULL,NULL},
-/* 1259F */ { NULL,NULL},
-/* 125A0 */ { NULL,NULL},
-/* 125A1 */ { NULL,NULL},
-/* 125A2 */ { NULL,NULL},
-/* 125A3 */ { NULL,NULL},
-/* 125A4 */ { NULL,NULL},
-/* 125A5 */ { NULL,NULL},
-/* 125A6 */ { NULL,NULL},
-/* 125A7 */ { NULL,NULL},
-/* 125A8 */ { NULL,NULL},
-/* 125A9 */ { NULL,NULL},
-/* 125AA */ { NULL,NULL},
-/* 125AB */ { NULL,NULL},
-/* 125AC */ { NULL,NULL},
-/* 125AD */ { NULL,NULL},
-/* 125AE */ { NULL,NULL},
-/* 125AF */ { NULL,NULL},
-/* 125B0 */ { NULL,NULL},
-/* 125B1 */ { NULL,NULL},
-/* 125B2 */ { NULL,NULL},
-/* 125B3 */ { NULL,NULL},
-/* 125B4 */ { NULL,NULL},
-/* 125B5 */ { NULL,NULL},
-/* 125B6 */ { NULL,NULL},
-/* 125B7 */ { NULL,NULL},
-/* 125B8 */ { NULL,NULL},
-/* 125B9 */ { NULL,NULL},
-/* 125BA */ { NULL,NULL},
-/* 125BB */ { NULL,NULL},
-/* 125BC */ { NULL,NULL},
-/* 125BD */ { NULL,NULL},
-/* 125BE */ { NULL,NULL},
-/* 125BF */ { NULL,NULL},
-/* 125C0 */ { NULL,NULL},
-/* 125C1 */ { NULL,NULL},
-/* 125C2 */ { NULL,NULL},
-/* 125C3 */ { NULL,NULL},
-/* 125C4 */ { NULL,NULL},
-/* 125C5 */ { NULL,NULL},
-/* 125C6 */ { NULL,NULL},
-/* 125C7 */ { NULL,NULL},
-/* 125C8 */ { NULL,NULL},
-/* 125C9 */ { NULL,NULL},
-/* 125CA */ { NULL,NULL},
-/* 125CB */ { NULL,NULL},
-/* 125CC */ { NULL,NULL},
-/* 125CD */ { NULL,NULL},
-/* 125CE */ { NULL,NULL},
-/* 125CF */ { NULL,NULL},
-/* 125D0 */ { NULL,NULL},
-/* 125D1 */ { NULL,NULL},
-/* 125D2 */ { NULL,NULL},
-/* 125D3 */ { NULL,NULL},
-/* 125D4 */ { NULL,NULL},
-/* 125D5 */ { NULL,NULL},
-/* 125D6 */ { NULL,NULL},
-/* 125D7 */ { NULL,NULL},
-/* 125D8 */ { NULL,NULL},
-/* 125D9 */ { NULL,NULL},
-/* 125DA */ { NULL,NULL},
-/* 125DB */ { NULL,NULL},
-/* 125DC */ { NULL,NULL},
-/* 125DD */ { NULL,NULL},
-/* 125DE */ { NULL,NULL},
-/* 125DF */ { NULL,NULL},
-/* 125E0 */ { NULL,NULL},
-/* 125E1 */ { NULL,NULL},
-/* 125E2 */ { NULL,NULL},
-/* 125E3 */ { NULL,NULL},
-/* 125E4 */ { NULL,NULL},
-/* 125E5 */ { NULL,NULL},
-/* 125E6 */ { NULL,NULL},
-/* 125E7 */ { NULL,NULL},
-/* 125E8 */ { NULL,NULL},
-/* 125E9 */ { NULL,NULL},
-/* 125EA */ { NULL,NULL},
-/* 125EB */ { NULL,NULL},
-/* 125EC */ { NULL,NULL},
-/* 125ED */ { NULL,NULL},
-/* 125EE */ { NULL,NULL},
-/* 125EF */ { NULL,NULL},
-/* 125F0 */ { NULL,NULL},
-/* 125F1 */ { NULL,NULL},
-/* 125F2 */ { NULL,NULL},
-/* 125F3 */ { NULL,NULL},
-/* 125F4 */ { NULL,NULL},
-/* 125F5 */ { NULL,NULL},
-/* 125F6 */ { NULL,NULL},
-/* 125F7 */ { NULL,NULL},
-/* 125F8 */ { NULL,NULL},
-/* 125F9 */ { NULL,NULL},
-/* 125FA */ { NULL,NULL},
-/* 125FB */ { NULL,NULL},
-/* 125FC */ { NULL,NULL},
-/* 125FD */ { NULL,NULL},
-/* 125FE */ { NULL,NULL},
-/* 125FF */ { NULL,NULL}
+/* 12550 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N01","	= 1 aš incurvé\n"
+	"	* souvent utilisé à la place de diš dans les équivalents des systèmes métrologiques cunéiformes de la période dynastique archaïque\n"
+	"	x (signe cunéiforme ach - 12038)\n"
+	"	x (signe cunéiforme dich - 12079)"},
+/* 12551 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N01","	x (signe numéral cunéiforme deux ach - 12400)"},
+/* 12552 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N01",NULL},
+/* 12553 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N01",NULL},
+/* 12554 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N01",NULL},
+/* 12555 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N01",NULL},
+/* 12556 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N01",NULL},
+/* 12557 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N01",NULL},
+/* 12558 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N01",NULL},
+/* 12559 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N08","	= 1 diš incurvé\n"
+	"	= 1/2 iku incurvé\n"
+	"	= 1 bariga incurvé\n"
+	"	* utilisé pour un demi dans plusieurs systèmes métrologiques\n"
+	"	* utilisé dans les systèmes de capacité de l'époque dynastique archaïque\n"
+	"	x (signe cunéiforme ach zida tenou - 12039)\n"
+	"	x (signe cunéiforme dich - 12079)\n"
+	"	x (signe cunéiforme mach - 12226)"},
+/* 1255A */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N08","	= 2 bariga incurvé\n"
+	"	x (signe cunéiforme min - 1222B)\n"
+	"	x (signe numéral cunéiforme nigidamin - 12456)"},
+/* 1255B */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N08","	= 3 bariga incurvé\n"
+	"	* utilisé dans les systèmes de capacité de l'époque dynastique archaïque\n"
+	"	x (signe numéral cunéiforme trois dich - 12408)\n"
+	"	x (signe numéral cunéiforme nigidaech - 12457)"},
+/* 1255C */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N08",NULL},
+/* 1255D */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N08",NULL},
+/* 1255E */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N08",NULL},
+/* 1255F */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N08",NULL},
+/* 12560 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N08",NULL},
+/* 12561 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N08",NULL},
+/* 12562 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N14","	= 1 u incurvé\n"
+	"	= 1 bur₃ incurvé\n"
+	"	x (signe cunéiforme ou - 1230B)"},
+/* 12563 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N14","	x (signe cunéiforme ou ou - 12399)"},
+/* 12564 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N14","	x (signe cunéiforme ou ou ou - 1230D)"},
+/* 12565 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N14","	x (signe numéral cunéiforme quatre ou - 1240F)"},
+/* 12566 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N14",NULL},
+/* 12567 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N14",NULL},
+/* 12568 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N14",NULL},
+/* 12569 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N14",NULL},
+/* 1256A */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N14",NULL},
+/* 1256B */ { "SIGNE NUMÉRAL CUNÉIFORME UN N34","	= 1 ŋeš₂ incurvé\n"
+	"	x (signe numéral cunéiforme un gech2 - 12415)"},
+/* 1256C */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N34",NULL},
+/* 1256D */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N34",NULL},
+/* 1256E */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N34",NULL},
+/* 1256F */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N34",NULL},
+/* 12570 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N34",NULL},
+/* 12571 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N34",NULL},
+/* 12572 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N34",NULL},
+/* 12573 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N34",NULL},
+/* 12574 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N48","	= 1 ŋešʾu incurvé\n"
+	"	x (signe numéral cunéiforme un gechou - 1241E)"},
+/* 12575 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N48",NULL},
+/* 12576 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N48",NULL},
+/* 12577 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N48",NULL},
+/* 12578 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N48",NULL},
+/* 12579 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N45","	= 1 šar₂ incurvé\n"
+	"	* 122B9 doit être utilisé pour le numéral cunéiforme 1 šar₂\n"
+	"	* 122B9 doit être utilisé pour le logogramme šar₂, même lorsqu'il est incurvé\n"
+	"	x (signe cunéiforme char2 - 122B9)"},
+/* 1257A */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N45",NULL},
+/* 1257B */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N45",NULL},
+/* 1257C */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N45",NULL},
+/* 1257D */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N45",NULL},
+/* 1257E */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N45",NULL},
+/* 1257F */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N45",NULL},
+/* 12580 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N45",NULL},
+/* 12581 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N45",NULL},
+/* 12582 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N50","	= 1 šarʾu incurvé\n"
+	"	* utilisé à la place de 1258E dans les systèmes de mesure des superficies du IVe millénaire av. J.-C.\n"
+	"	x (signe numéral cunéiforme un charou - 1242C)\n"
+	"	x (signe numéral cunéiforme un bourou - 12434)"},
+/* 12583 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N50",NULL},
+/* 12584 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N50",NULL},
+/* 12585 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N50",NULL},
+/* 12586 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N50",NULL},
+/* 12587 */ { "SIGNE NUMÉRAL CUNÉIFORME UN HUITIÈME D'IKOU INCURVÉ","	x (signe numéral cunéiforme un huitième ach - 1245F)"},
+/* 12588 */ { "SIGNE NUMÉRAL CUNÉIFORME UN HUITIÈME D'IKOU INCURVÉ VARIANTE",NULL},
+/* 12589 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N01 RENVERSÉ","	= 1/4 d'iku incurvé\n"
+	"	x (signe numéral cunéiforme un quart ach - 12460)"},
+/* 1258A */ { "SIGNE NUMÉRAL CUNÉIFORME UN QUART D'IKOU INCURVÉ VARIANTE",NULL},
+/* 1258B */ { "SIGNE NUMÉRAL CUNÉIFORME UN DEMI-IKOU INCURVÉ VARIANTE","	x (signe cunéiforme ach zida tenou - 12039)"},
+/* 1258C */ { "SIGNE NUMÉRAL CUNÉIFORME UN N22","	= 1 eše₃ incurvé\n"
+	"	x (signe numéral cunéiforme un eche3 - 12458)"},
+/* 1258D */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N22",NULL},
+/* 1258E */ { "SIGNE NUMÉRAL CUNÉIFORME UN BOUROU INCURVÉ","	x (signe numéral cunéiforme un bourou - 12434)"},
+/* 1258F */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX BOUROU INCURVÉ",NULL},
+/* 12590 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS BOUROU INCURVÉ",NULL},
+/* 12591 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE BOUROU INCURVÉ",NULL},
+/* 12592 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ BOUROU INCURVÉ",NULL},
+/* 12593 */ { "SIGNE NUMÉRAL CUNÉIFORME UN BAN2 INCURVÉ","	= 1/2 aš incurvé\n"
+	"	* utilisé pour un demi dans plusieurs systèmes métrologiques\n"
+	"	x (signe cunéiforme mach - 12226)\n"
+	"	x (signe numéral cunéiforme un ban2 - 1244F)"},
+/* 12594 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX BAN2 INCURVÉ",NULL},
+/* 12595 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS BAN2 INCURVÉ",NULL},
+/* 12596 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE BAN2 INCURVÉ",NULL},
+/* 12597 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ BAN2 INCURVÉ",NULL},
+/* 12598 */ { "SIGNE NUMÉRAL CUNÉIFORME NINDA2 FOIS CHE PLUS UN ACH INCURVÉ","	= 1/3 aš incurvé variante\n"
+	"	x (signe numéral cunéiforme un tiers dich - 1245A)\n"
+	"	x (signe numéral cunéiforme un tiers variante a - 1245D)"},
+/* 12599 */ { "SIGNE NUMÉRAL CUNÉIFORME NINDA2 FOIS CHE PLUS DEUX ACH INCURVÉ","	= 2/3 aš incurvé variante\n"
+	"	x (signe numéral cunéiforme deux tiers dich - 1245B)\n"
+	"	x (signe numéral cunéiforme deux tiers variante a - 1245E)"},
+/* 1259A */ { "SIGNE NUMÉRAL CUNÉIFORME UN N51","	= 1 ŋeš₂ incurvé doublé, 1 ŋešmin incurvé"},
+/* 1259B */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N51",NULL},
+/* 1259C */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N51",NULL},
+/* 1259D */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N51",NULL},
+/* 1259E */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N51",NULL},
+/* 1259F */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N51",NULL},
+/* 125A0 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N51",NULL},
+/* 125A1 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N51",NULL},
+/* 125A2 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N51",NULL},
+/* 125A3 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N54","	= 1 ŋešʾu incurvé doublé, 1 ŋešminʾu incurvé"},
+/* 125A4 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N54",NULL},
+/* 125A5 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N54",NULL},
+/* 125A6 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N54",NULL},
+/* 125A7 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N54",NULL},
+/* 125A8 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N56",NULL},
+/* 125A9 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N56",NULL},
+/* 125AA */ { "SIGNE NUMÉRAL CUNÉIFORME UN N24",NULL},
+/* 125AB */ { "SIGNE NUMÉRAL CUNÉIFORME UN N26",NULL},
+/* 125AC */ { "SIGNE NUMÉRAL CUNÉIFORME UN N28",NULL},
+/* 125AD */ { "SIGNE NUMÉRAL CUNÉIFORME UN N29A",NULL},
+/* 125AE */ { "SIGNE NUMÉRAL CUNÉIFORME UN N29B",NULL},
+/* 125AF */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30A",NULL},
+/* 125B0 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30C",NULL},
+/* 125B1 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30D",NULL},
+/* 125B2 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30E",NULL},
+/* 125B3 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N31",NULL},
+/* 125B4 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N32",NULL},
+/* 125B5 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N33",NULL},
+/* 125B6 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N39A",NULL},
+/* 125B7 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N39A",NULL},
+/* 125B8 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N39A",NULL},
+/* 125B9 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N39A",NULL},
+/* 125BA */ { "SIGNE NUMÉRAL CUNÉIFORME UN N39B",NULL},
+/* 125BB */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N39B",NULL},
+/* 125BC */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N39B",NULL},
+/* 125BD */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N39B",NULL},
+/* 125BE */ { "SIGNE NUMÉRAL CUNÉIFORME UN N02",NULL},
+/* 125BF */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N02",NULL},
+/* 125C0 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N02",NULL},
+/* 125C1 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N02",NULL},
+/* 125C2 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N02",NULL},
+/* 125C3 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N02",NULL},
+/* 125C4 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N02",NULL},
+/* 125C5 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N02",NULL},
+/* 125C6 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N02",NULL},
+/* 125C7 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N15",NULL},
+/* 125C8 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N15",NULL},
+/* 125C9 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N15",NULL},
+/* 125CA */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N15",NULL},
+/* 125CB */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N15",NULL},
+/* 125CC */ { "SIGNE NUMÉRAL CUNÉIFORME UN N35",NULL},
+/* 125CD */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N35",NULL},
+/* 125CE */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N35",NULL},
+/* 125CF */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N35",NULL},
+/* 125D0 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N35",NULL},
+/* 125D1 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N06",NULL},
+/* 125D2 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N06",NULL},
+/* 125D3 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N06",NULL},
+/* 125D4 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N06",NULL},
+/* 125D5 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N06",NULL},
+/* 125D6 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N06",NULL},
+/* 125D7 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N06",NULL},
+/* 125D8 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N06",NULL},
+/* 125D9 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N06",NULL},
+/* 125DA */ { "SIGNE NUMÉRAL CUNÉIFORME UN N21",NULL},
+/* 125DB */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N21",NULL},
+/* 125DC */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N21",NULL},
+/* 125DD */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N21",NULL},
+/* 125DE */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N21",NULL},
+/* 125DF */ { "SIGNE NUMÉRAL CUNÉIFORME UN N38",NULL},
+/* 125E0 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N52",NULL},
+/* 125E1 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N52",NULL},
+/* 125E2 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N52",NULL},
+/* 125E3 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N52",NULL},
+/* 125E4 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N52",NULL},
+/* 125E5 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N52",NULL},
+/* 125E6 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N52",NULL},
+/* 125E7 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N52",NULL},
+/* 125E8 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N52",NULL},
+/* 125E9 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N60",NULL},
+/* 125EA */ { "SIGNE NUMÉRAL CUNÉIFORME UN N24A",NULL},
+/* 125EB */ { "SIGNE NUMÉRAL CUNÉIFORME UN N40",NULL},
+/* 125EC */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N40",NULL},
+/* 125ED */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N40",NULL},
+/* 125EE */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N40",NULL},
+/* 125EF */ { "SIGNE NUMÉRAL CUNÉIFORME UN N03",NULL},
+/* 125F0 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N03",NULL},
+/* 125F1 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N03",NULL},
+/* 125F2 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N03",NULL},
+/* 125F3 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N03",NULL},
+/* 125F4 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N18",NULL},
+/* 125F5 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N18",NULL},
+/* 125F6 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N18",NULL},
+/* 125F7 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N18",NULL},
+/* 125F8 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N18",NULL},
+/* 125F9 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N18",NULL},
+/* 125FA */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N18",NULL},
+/* 125FB */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N18",NULL},
+/* 125FC */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N18",NULL},
+/* 125FD */ { "SIGNE NUMÉRAL CUNÉIFORME UN N45A",NULL},
+/* 125FE */ { "SIGNE NUMÉRAL CUNÉIFORME UN N24B",NULL},
+/* 125FF */ { "SIGNE NUMÉRAL CUNÉIFORME UN N26B",NULL}
+};
+
+UN_DLL_LOCAL
+static const struct unicode_nameannot unaFR_01_26[] = {
+/* 12600 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N28B",NULL},
+/* 12601 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N29AB",NULL},
+/* 12602 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N41",NULL},
+/* 12603 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N41",NULL},
+/* 12604 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N41",NULL},
+/* 12605 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N41",NULL},
+/* 12606 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N04",NULL},
+/* 12607 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N04",NULL},
+/* 12608 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N04",NULL},
+/* 12609 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N04",NULL},
+/* 1260A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N04",NULL},
+/* 1260B */ { "SIGNE NUMÉRAL CUNÉIFORME UN N19",NULL},
+/* 1260C */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N19",NULL},
+/* 1260D */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N19",NULL},
+/* 1260E */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N19",NULL},
+/* 1260F */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N19",NULL},
+/* 12610 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N19",NULL},
+/* 12611 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N19",NULL},
+/* 12612 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N19",NULL},
+/* 12613 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N19",NULL},
+/* 12614 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N46",NULL},
+/* 12615 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N46",NULL},
+/* 12616 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N36",NULL},
+/* 12617 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N36",NULL},
+/* 12618 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N36",NULL},
+/* 12619 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N36",NULL},
+/* 1261A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N36",NULL},
+/* 1261B */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N36",NULL},
+/* 1261C */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N36",NULL},
+/* 1261D */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N36",NULL},
+/* 1261E */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N36",NULL},
+/* 1261F */ { "SIGNE NUMÉRAL CUNÉIFORME UN N49",NULL},
+/* 12620 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N49",NULL},
+/* 12621 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N49",NULL},
+/* 12622 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N49",NULL},
+/* 12623 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N25",NULL},
+/* 12624 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N27",NULL},
+/* 12625 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N28C",NULL},
+/* 12626 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N29AC",NULL},
+/* 12627 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30AC",NULL},
+/* 12628 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N30CC",NULL},
+/* 12629 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N42A",NULL},
+/* 1262A */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N42A",NULL},
+/* 1262B */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N42A",NULL},
+/* 1262C */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N42A",NULL},
+/* 1262D */ { "SIGNE NUMÉRAL CUNÉIFORME UN N42B",NULL},
+/* 1262E */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N42B",NULL},
+/* 1262F */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N42B",NULL},
+/* 12630 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N42B",NULL},
+/* 12631 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N05",NULL},
+/* 12632 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N05",NULL},
+/* 12633 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N05",NULL},
+/* 12634 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N05",NULL},
+/* 12635 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N05",NULL},
+/* 12636 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N20",NULL},
+/* 12637 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N20",NULL},
+/* 12638 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N20",NULL},
+/* 12639 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N20",NULL},
+/* 1263A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N20",NULL},
+/* 1263B */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N20",NULL},
+/* 1263C */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N20",NULL},
+/* 1263D */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N20",NULL},
+/* 1263E */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N20",NULL},
+/* 1263F */ { "SIGNE NUMÉRAL CUNÉIFORME UN N47",NULL},
+/* 12640 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N47",NULL},
+/* 12641 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N37",NULL},
+/* 12642 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N37",NULL},
+/* 12643 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N09",NULL},
+/* 12644 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N11",NULL},
+/* 12645 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N12",NULL},
+/* 12646 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N07A",NULL},
+/* 12647 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N07A",NULL},
+/* 12648 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N07A",NULL},
+/* 12649 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N07B",NULL},
+/* 1264A */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N07B",NULL},
+/* 1264B */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N07B",NULL},
+/* 1264C */ { "SIGNE NUMÉRAL CUNÉIFORME UN N01 PLAT","	= 1 aš plat\n"
+	"	x (signe cunéiforme ach - 12038)"},
+/* 1264D */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N01 PLAT",NULL},
+/* 1264E */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N01 PLAT",NULL},
+/* 1264F */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N01 PLAT",NULL},
+/* 12650 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N01 PLAT",NULL},
+/* 12651 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N01 PLAT",NULL},
+/* 12652 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N01 PLAT",NULL},
+/* 12653 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N01 PLAT",NULL},
+/* 12654 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N01 PLAT",NULL},
+/* 12655 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N08 PLAT",NULL},
+/* 12656 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N14 PLAT","	= 1 u plat\n"
+	"	x (signe cunéiforme ou - 1230B)"},
+/* 12657 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N14 PLAT",NULL},
+/* 12658 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N14 PLAT",NULL},
+/* 12659 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N14 PLAT",NULL},
+/* 1265A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N14 PLAT",NULL},
+/* 1265B */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N14 PLAT",NULL},
+/* 1265C */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N14 PLAT",NULL},
+/* 1265D */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N14 PLAT",NULL},
+/* 1265E */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N14 PLAT",NULL},
+/* 1265F */ { "SIGNE NUMÉRAL CUNÉIFORME UN N34 PLAT",NULL},
+/* 12660 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N34 PLAT",NULL},
+/* 12661 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N34 PLAT",NULL},
+/* 12662 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N34 PLAT",NULL},
+/* 12663 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N34 PLAT",NULL},
+/* 12664 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N34 PLAT",NULL},
+/* 12665 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N34 PLAT",NULL},
+/* 12666 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N34 PLAT",NULL},
+/* 12667 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N34 PLAT",NULL},
+/* 12668 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N45 PLAT",NULL},
+/* 12669 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N45 PLAT",NULL},
+/* 1266A */ { "SIGNE NUMÉRAL CUNÉIFORME UN N22 PLAT",NULL},
+/* 1266B */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N22 PLAT",NULL},
+/* 1266C */ { "SIGNE NUMÉRAL CUNÉIFORME UN N51 PLAT",NULL},
+/* 1266D */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N51 PLAT",NULL},
+/* 1266E */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N51 PLAT",NULL},
+/* 1266F */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N51 PLAT",NULL},
+/* 12670 */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N51 PLAT",NULL},
+/* 12671 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N51 PLAT",NULL},
+/* 12672 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N51 PLAT",NULL},
+/* 12673 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N51 PLAT",NULL},
+/* 12674 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N51 PLAT",NULL},
+/* 12675 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N34 PLAT TENOU","	= 1 n39a plat"},
+/* 12676 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N04 PLAT",NULL},
+/* 12677 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N04 PLAT",NULL},
+/* 12678 */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N04 PLAT",NULL},
+/* 12679 */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N04 PLAT",NULL},
+/* 1267A */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N04 PLAT",NULL},
+/* 1267B */ { "SIGNE NUMÉRAL CUNÉIFORME UN N19 PLAT",NULL},
+/* 1267C */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N19 PLAT",NULL},
+/* 1267D */ { "SIGNE NUMÉRAL CUNÉIFORME TROIS N19 PLAT",NULL},
+/* 1267E */ { "SIGNE NUMÉRAL CUNÉIFORME QUATRE N19 PLAT",NULL},
+/* 1267F */ { "SIGNE NUMÉRAL CUNÉIFORME CINQ N19 PLAT",NULL},
+/* 12680 */ { "SIGNE NUMÉRAL CUNÉIFORME SIX N19 PLAT",NULL},
+/* 12681 */ { "SIGNE NUMÉRAL CUNÉIFORME SEPT N19 PLAT",NULL},
+/* 12682 */ { "SIGNE NUMÉRAL CUNÉIFORME HUIT N19 PLAT",NULL},
+/* 12683 */ { "SIGNE NUMÉRAL CUNÉIFORME NEUF N19 PLAT",NULL},
+/* 12684 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N46 PLAT",NULL},
+/* 12685 */ { "SIGNE NUMÉRAL CUNÉIFORME DEUX N46 PLAT",NULL},
+/* 12686 */ { "SIGNE NUMÉRAL CUNÉIFORME UN N36 PLAT",NULL},
+/* 12687 */ { NULL,NULL},
+/* 12688 */ { NULL,NULL},
+/* 12689 */ { NULL,NULL},
+/* 1268A */ { NULL,NULL},
+/* 1268B */ { NULL,NULL},
+/* 1268C */ { NULL,NULL},
+/* 1268D */ { NULL,NULL},
+/* 1268E */ { NULL,NULL},
+/* 1268F */ { NULL,NULL},
+/* 12690 */ { NULL,NULL},
+/* 12691 */ { NULL,NULL},
+/* 12692 */ { NULL,NULL},
+/* 12693 */ { NULL,NULL},
+/* 12694 */ { NULL,NULL},
+/* 12695 */ { NULL,NULL},
+/* 12696 */ { NULL,NULL},
+/* 12697 */ { NULL,NULL},
+/* 12698 */ { NULL,NULL},
+/* 12699 */ { NULL,NULL},
+/* 1269A */ { NULL,NULL},
+/* 1269B */ { NULL,NULL},
+/* 1269C */ { NULL,NULL},
+/* 1269D */ { NULL,NULL},
+/* 1269E */ { NULL,NULL},
+/* 1269F */ { NULL,NULL},
+/* 126A0 */ { NULL,NULL},
+/* 126A1 */ { NULL,NULL},
+/* 126A2 */ { NULL,NULL},
+/* 126A3 */ { NULL,NULL},
+/* 126A4 */ { NULL,NULL},
+/* 126A5 */ { NULL,NULL},
+/* 126A6 */ { NULL,NULL},
+/* 126A7 */ { NULL,NULL},
+/* 126A8 */ { NULL,NULL},
+/* 126A9 */ { NULL,NULL},
+/* 126AA */ { NULL,NULL},
+/* 126AB */ { NULL,NULL},
+/* 126AC */ { NULL,NULL},
+/* 126AD */ { NULL,NULL},
+/* 126AE */ { NULL,NULL},
+/* 126AF */ { NULL,NULL},
+/* 126B0 */ { NULL,NULL},
+/* 126B1 */ { NULL,NULL},
+/* 126B2 */ { NULL,NULL},
+/* 126B3 */ { NULL,NULL},
+/* 126B4 */ { NULL,NULL},
+/* 126B5 */ { NULL,NULL},
+/* 126B6 */ { NULL,NULL},
+/* 126B7 */ { NULL,NULL},
+/* 126B8 */ { NULL,NULL},
+/* 126B9 */ { NULL,NULL},
+/* 126BA */ { NULL,NULL},
+/* 126BB */ { NULL,NULL},
+/* 126BC */ { NULL,NULL},
+/* 126BD */ { NULL,NULL},
+/* 126BE */ { NULL,NULL},
+/* 126BF */ { NULL,NULL},
+/* 126C0 */ { NULL,NULL},
+/* 126C1 */ { NULL,NULL},
+/* 126C2 */ { NULL,NULL},
+/* 126C3 */ { NULL,NULL},
+/* 126C4 */ { NULL,NULL},
+/* 126C5 */ { NULL,NULL},
+/* 126C6 */ { NULL,NULL},
+/* 126C7 */ { NULL,NULL},
+/* 126C8 */ { NULL,NULL},
+/* 126C9 */ { NULL,NULL},
+/* 126CA */ { NULL,NULL},
+/* 126CB */ { NULL,NULL},
+/* 126CC */ { NULL,NULL},
+/* 126CD */ { NULL,NULL},
+/* 126CE */ { NULL,NULL},
+/* 126CF */ { NULL,NULL},
+/* 126D0 */ { NULL,NULL},
+/* 126D1 */ { NULL,NULL},
+/* 126D2 */ { NULL,NULL},
+/* 126D3 */ { NULL,NULL},
+/* 126D4 */ { NULL,NULL},
+/* 126D5 */ { NULL,NULL},
+/* 126D6 */ { NULL,NULL},
+/* 126D7 */ { NULL,NULL},
+/* 126D8 */ { NULL,NULL},
+/* 126D9 */ { NULL,NULL},
+/* 126DA */ { NULL,NULL},
+/* 126DB */ { NULL,NULL},
+/* 126DC */ { NULL,NULL},
+/* 126DD */ { NULL,NULL},
+/* 126DE */ { NULL,NULL},
+/* 126DF */ { NULL,NULL},
+/* 126E0 */ { NULL,NULL},
+/* 126E1 */ { NULL,NULL},
+/* 126E2 */ { NULL,NULL},
+/* 126E3 */ { NULL,NULL},
+/* 126E4 */ { NULL,NULL},
+/* 126E5 */ { NULL,NULL},
+/* 126E6 */ { NULL,NULL},
+/* 126E7 */ { NULL,NULL},
+/* 126E8 */ { NULL,NULL},
+/* 126E9 */ { NULL,NULL},
+/* 126EA */ { NULL,NULL},
+/* 126EB */ { NULL,NULL},
+/* 126EC */ { NULL,NULL},
+/* 126ED */ { NULL,NULL},
+/* 126EE */ { NULL,NULL},
+/* 126EF */ { NULL,NULL},
+/* 126F0 */ { NULL,NULL},
+/* 126F1 */ { NULL,NULL},
+/* 126F2 */ { NULL,NULL},
+/* 126F3 */ { NULL,NULL},
+/* 126F4 */ { NULL,NULL},
+/* 126F5 */ { NULL,NULL},
+/* 126F6 */ { NULL,NULL},
+/* 126F7 */ { NULL,NULL},
+/* 126F8 */ { NULL,NULL},
+/* 126F9 */ { NULL,NULL},
+/* 126FA */ { NULL,NULL},
+/* 126FB */ { NULL,NULL},
+/* 126FC */ { NULL,NULL},
+/* 126FD */ { NULL,NULL},
+/* 126FE */ { NULL,NULL},
+/* 126FF */ { NULL,NULL}
 };
 
 UN_DLL_LOCAL
@@ -34285,7 +34711,7 @@ static const struct unicode_nameannot unaFR_01_31[] = {
 /* 13105 */ { "HIÉROGLYPHE ÉGYPTIEN F007","	* classificateur valeur, dignité, renommée : šfšf.yt"},
 /* 13106 */ { "HIÉROGLYPHE ÉGYPTIEN F008","	* logogramme (valeur, dignité, renommée) : šf.yt"},
 /* 13107 */ { "HIÉROGLYPHE ÉGYPTIEN F009","	* logogramme (force) : pḥ.ty"},
-/* 13108 */ { "HIÉROGLYPHE ÉGYPTIEN F010","	* classificateur action associée à la gorge : sꜥm"},
+/* 13108 */ { "HIÉROGLYPHE ÉGYPTIEN F010","	* logogramme (gorge) : ḥt.yt"},
 /* 13109 */ { "HIÉROGLYPHE ÉGYPTIEN F011","	* classificateur action associée à la gorge : ꜥm"},
 /* 1310A */ { "HIÉROGLYPHE ÉGYPTIEN F012","	* phonémogramme : wsr"},
 /* 1310B */ { "HIÉROGLYPHE ÉGYPTIEN F013","	* phonémogramme : wp"},
@@ -34677,7 +35103,7 @@ static const struct unicode_nameannot unaFR_01_32[] = {
 /* 13226 */ { "HIÉROGLYPHE ÉGYPTIEN NL006","	* logogramme (nome du Taureau de la montagne, 6e nome de Basse-Égypte) : ḫꜣsw.w"},
 /* 13227 */ { "HIÉROGLYPHE ÉGYPTIEN NL007","	* logogramme (nome du Harpon à cordes côté occidental, 7e nome de Basse-Égypte) : wꜥ-m-ḥww-ꞽmn.ty"},
 /* 13228 */ { "HIÉROGLYPHE ÉGYPTIEN NL008","	* logogramme (nome du Harpon à cordes côté oriental, 8e nome de Basse-Égypte) : wꜥ-m-ḥww-ꞽꜣb.ty"},
-/* 13229 */ { "HIÉROGLYPHE ÉGYPTIEN NL009","	* logogramme (nome d'Andjety, 9e nome de Basse-Égypte) : ꜥnḏ.ty"},
+/* 13229 */ { "HIÉROGLYPHE ÉGYPTIEN NL009","	* logogramme (9e nome de Basse-Égypte) : ꜥnḏ.ty"},
 /* 1322A */ { "HIÉROGLYPHE ÉGYPTIEN NL010","	* logogramme (nome du Taureau noir, 10e nome de Basse-Égypte) : km-wr"},
 /* 1322B */ { "HIÉROGLYPHE ÉGYPTIEN NL011","	* logogramme (nome du Taureau recensé, 11e nome de Basse-Égypte) : ḥsbw"},
 /* 1322C */ { "HIÉROGLYPHE ÉGYPTIEN NL012","	* logogramme (nome du Veau divin, 12e nome de Basse-Égypte) : ṯb-nṯr"},
@@ -34687,9 +35113,9 @@ static const struct unicode_nameannot unaFR_01_32[] = {
 /* 13230 */ { "HIÉROGLYPHE ÉGYPTIEN NL016","	* logogramme (nome du Dauphin, 16e nome de Basse-Égypte) : ḥꜣ.t-mḥ.yt"},
 /* 13231 */ { "HIÉROGLYPHE ÉGYPTIEN NL017","	* logogramme (nome du Trône, 17e nome de Basse-Égypte) : bḥd.t"},
 /* 13232 */ { "HIÉROGLYPHE ÉGYPTIEN NL017A","	* logogramme (nome du Trône, 17e nome de Basse-Égypte) : smꜣ-bḥd.t"},
-/* 13233 */ { "HIÉROGLYPHE ÉGYPTIEN NL018",NULL},
-/* 13234 */ { "HIÉROGLYPHE ÉGYPTIEN NL019",NULL},
-/* 13235 */ { "HIÉROGLYPHE ÉGYPTIEN NL020",NULL},
+/* 13233 */ { "HIÉROGLYPHE ÉGYPTIEN NL018","	* logogramme (nome supérieur de l'Enfant royal, 18e nome de Basse-Égypte) : ꞽm.ty-ḫnt.y"},
+/* 13234 */ { "HIÉROGLYPHE ÉGYPTIEN NL019","	* logogramme (nome inférieur de l'Enfant royal, 19e nome de Basse-Égypte) : ꞽmty-pḥw"},
+/* 13235 */ { "HIÉROGLYPHE ÉGYPTIEN NL020","	* logogramme (nome de Soped, 20e nome de Basse-Égypte) : spdw"},
 /* 13236 */ { "HIÉROGLYPHE ÉGYPTIEN NU001","	* logogramme (nome du Pays de Nubie, 1er nome de Haute-Égypte) : tꜣ-sty"},
 /* 13237 */ { "HIÉROGLYPHE ÉGYPTIEN NU002","	* logogramme (nome du Trône d'Horus, 2e nome de Haute-Égypte) : wṯs-ḥr"},
 /* 13238 */ { "HIÉROGLYPHE ÉGYPTIEN NU003","	* logogramme (nome de la Forteresse, 3e nome de Haute-Égypte) : nḫn"},
@@ -34710,7 +35136,7 @@ static const struct unicode_nameannot unaFR_01_32[] = {
 /* 13247 */ { "HIÉROGLYPHE ÉGYPTIEN NU016","	* logogramme (nome de l'Oryx, 16e nome de Haute-Égypte) : mꜣ-ḥḏ"},
 /* 13248 */ { "HIÉROGLYPHE ÉGYPTIEN NU017","	* logogramme (nome du Chacal, 17e nome de Haute-Égypte) : ꞽnpw.t"},
 /* 13249 */ { "HIÉROGLYPHE ÉGYPTIEN NU018","	* logogramme (nome du Faucon aux ailes déployées, 18e nome de Haute-Égypte, aussi connu sous le nom de nmty) : dwn-ꜥn.wy"},
-/* 1324A */ { "HIÉROGLYPHE ÉGYPTIEN NU018A",NULL},
+/* 1324A */ { "HIÉROGLYPHE ÉGYPTIEN NU018A","	* logogramme (nome du Faucon aux ailes déployées, 18e nome de Haute-Égypte) : nmty"},
 /* 1324B */ { "HIÉROGLYPHE ÉGYPTIEN NU019","	* logogramme (nome des Deux Sceptres, 19e nome de Haute-Égypte) : bw-ꞽgꜣꞽ"},
 /* 1324C */ { "HIÉROGLYPHE ÉGYPTIEN NU020","	* logogramme (Naret, nome supérieur du Laurier-Rose, 20e nome de Haute-Égypte) : nꜥr.t-ḫnt.t"},
 /* 1324D */ { "HIÉROGLYPHE ÉGYPTIEN NU021","	* logogramme (nome inférieur du Laurier-Rose, 21e nome de Haute-Égypte) : nꜥr.t-pḥ.t"},
@@ -34759,7 +35185,7 @@ static const struct unicode_nameannot unaFR_01_32[] = {
 /* 13274 */ { "HIÉROGLYPHE ÉGYPTIEN O024","	* classificateur pyramide, tombe : mr"},
 /* 13275 */ { "HIÉROGLYPHE ÉGYPTIEN O024A","	* classificateur temple solaire : sḫ.t-rꜥ"},
 /* 13276 */ { "HIÉROGLYPHE ÉGYPTIEN O025","	* classificateur obélisque : tḫn"},
-/* 13277 */ { "HIÉROGLYPHE ÉGYPTIEN O025A","	* classificateur temple solaire : nḫn-rꜥ"},
+/* 13277 */ { "HIÉROGLYPHE ÉGYPTIEN O025A","	* classificateur temple solaire : s.t-ꞽb-rꜥ"},
 /* 13278 */ { "HIÉROGLYPHE ÉGYPTIEN O026","	* classificateur stèle : wḏ"},
 /* 13279 */ { "HIÉROGLYPHE ÉGYPTIEN O027","	* classificateur salle, bureau : ḫꜣ"},
 /* 1327A */ { "HIÉROGLYPHE ÉGYPTIEN O028","	* phonémogramme : ꞽwn"},
@@ -35046,7 +35472,7 @@ static const struct unicode_nameannot unaFR_01_33[] = {
 	"	~ 1334A FE02 pivoté de 270 degrés"},
 /* 1334B */ { "HIÉROGLYPHE ÉGYPTIEN U023","	* phonémogramme : ꜣb/mr"},
 /* 1334C */ { "HIÉROGLYPHE ÉGYPTIEN U023A","	* variante stylistique de 1334B\n"
-	"	* phonémogramme : mr"},
+	"	* phonémogramme : ꜣb/mr"},
 /* 1334D */ { "HIÉROGLYPHE ÉGYPTIEN U024","	* logogramme (artisan) : ḥmw.w"},
 /* 1334E */ { "HIÉROGLYPHE ÉGYPTIEN U025","	* variante plus ancienne de 1334D\n"
 	"	* logogramme (artisanat) : ḥmw.t"},
@@ -35541,7 +35967,7 @@ static const struct unicode_nameannot unaFR_01_34[] = {
 /* 134C4 */ { "HIÉROGLYPHE ÉGYPTIEN-134C4","	* phonémogramme : nb"},
 /* 134C5 */ { "HIÉROGLYPHE ÉGYPTIEN-134C5","	* classificateur nageant : nbꞽ"},
 /* 134C6 */ { "HIÉROGLYPHE ÉGYPTIEN-134C6","	* logogramme (officiel, noble) : sr"},
-/* 134C7 */ { "HIÉROGLYPHE ÉGYPTIEN-134C7","	* logogramme (nome d'Andjety, 9e nome de Basse-Égypte) : ꜥnḏ.ty"},
+/* 134C7 */ { "HIÉROGLYPHE ÉGYPTIEN-134C7","	* logogramme (9e nome de Basse-Égypte) : ꜥnḏ.ty"},
 /* 134C8 */ { "HIÉROGLYPHE ÉGYPTIEN-134C8","	* classificateur statue : twt"},
 /* 134C9 */ { "HIÉROGLYPHE ÉGYPTIEN-134C9","	* logogramme (aîné) : wr"},
 /* 134CA */ { "HIÉROGLYPHE ÉGYPTIEN-134CA","	* logogramme (aîné (dans ḥr-wr, Haroëris)) : wr"},
@@ -36035,7 +36461,7 @@ static const struct unicode_nameannot unaFR_01_36[] = {
 /* 136AA */ { "HIÉROGLYPHE ÉGYPTIEN-136AA","	* logogramme (souverain) : ꞽt.y"},
 /* 136AB */ { "HIÉROGLYPHE ÉGYPTIEN-136AB",NULL},
 /* 136AC */ { "HIÉROGLYPHE ÉGYPTIEN-136AC","	* logogramme/phonémogramme (dans ꜥnḏ.ty (Bousiris)) : ꜥnḏ"},
-/* 136AD */ { "HIÉROGLYPHE ÉGYPTIEN-136AD","	* logogramme (nome d'Andjety, 9e nome de Basse-Égypte) : ꜥnḏ.ty"},
+/* 136AD */ { "HIÉROGLYPHE ÉGYPTIEN-136AD","	* logogramme (9e nome de Basse-Égypte) : ꜥnḏ.ty"},
 /* 136AE */ { "HIÉROGLYPHE ÉGYPTIEN-136AE","	* classificateur majesté (se référant spécifiquement à Shou) : ḥm"},
 /* 136AF */ { "HIÉROGLYPHE ÉGYPTIEN-136AF","	* classificateur divinité (Geb) : gbb"},
 /* 136B0 */ { "HIÉROGLYPHE ÉGYPTIEN-136B0",NULL},
@@ -36140,7 +36566,7 @@ static const struct unicode_nameannot unaFR_01_37[] = {
 /* 1370F */ { "HIÉROGLYPHE ÉGYPTIEN-1370F","	* classificateur nom"},
 /* 13710 */ { "HIÉROGLYPHE ÉGYPTIEN-13710","	* classificateur accueillir : nyny"},
 /* 13711 */ { "HIÉROGLYPHE ÉGYPTIEN-13711","	* classificateur accueillir : nyny"},
-/* 13712 */ { "HIÉROGLYPHE ÉGYPTIEN-13712",NULL},
+/* 13712 */ { "HIÉROGLYPHE ÉGYPTIEN-13712","	* classificateur pleureuses : ḥ(ꜣ)y.t"},
 /* 13713 */ { "HIÉROGLYPHE ÉGYPTIEN-13713","	* classificateur pleureuses : ḥ(ꜣ)y.t"},
 /* 13714 */ { "HIÉROGLYPHE ÉGYPTIEN-13714","	* classificateur crieuses, pleureuses : sgb.wt"},
 /* 13715 */ { "HIÉROGLYPHE ÉGYPTIEN-13715","	* classificateur divinité : ꜣs.t"},
@@ -37293,7 +37719,7 @@ static const struct unicode_nameannot unaFR_01_3B[] = {
 /* 13B80 */ { "HIÉROGLYPHE ÉGYPTIEN-13B80",NULL},
 /* 13B81 */ { "HIÉROGLYPHE ÉGYPTIEN-13B81","	* phonémogramme : wsr"},
 /* 13B82 */ { "HIÉROGLYPHE ÉGYPTIEN-13B82","	* logogramme (gorge) : ḥt.yt"},
-/* 13B83 */ { "HIÉROGLYPHE ÉGYPTIEN-13B83","	* logogramme (gorge) : ḥt.yt"},
+/* 13B83 */ { "HIÉROGLYPHE ÉGYPTIEN-13B83","	* classificateur action associée à la gorge : sꜥm"},
 /* 13B84 */ { "HIÉROGLYPHE ÉGYPTIEN-13B84",NULL},
 /* 13B85 */ { "HIÉROGLYPHE ÉGYPTIEN-13B85","	* phonémogramme : wsr"},
 /* 13B86 */ { "HIÉROGLYPHE ÉGYPTIEN-13B86","	* phonémogramme : wsr"},
@@ -38214,12 +38640,12 @@ static const struct unicode_nameannot unaFR_01_3F[] = {
 /* 13F05 */ { "HIÉROGLYPHE ÉGYPTIEN-13F05","	* logogramme (nome, district) : spꜣ.t"},
 /* 13F06 */ { "HIÉROGLYPHE ÉGYPTIEN-13F06","	* logogramme (nome, district) : spꜣ.t"},
 /* 13F07 */ { "HIÉROGLYPHE ÉGYPTIEN-13F07",NULL},
-/* 13F08 */ { "HIÉROGLYPHE ÉGYPTIEN-13F08",NULL},
+/* 13F08 */ { "HIÉROGLYPHE ÉGYPTIEN-13F08","	* logogramme (9e nome de Basse-Égypte) : ꜥnḏ.ty"},
 /* 13F09 */ { "HIÉROGLYPHE ÉGYPTIEN-13F09",NULL},
 /* 13F0A */ { "HIÉROGLYPHE ÉGYPTIEN-13F0A","	* classificateur jardin : ḥsp"},
 /* 13F0B */ { "HIÉROGLYPHE ÉGYPTIEN-13F0B",NULL},
 /* 13F0C */ { "HIÉROGLYPHE ÉGYPTIEN-13F0C","	* logogramme (péhou ou canal dans le 4e nome de Basse-Égypte) : mtr"},
-/* 13F0D */ { "HIÉROGLYPHE ÉGYPTIEN-13F0D","	* logogramme (nome d'Andjety, 9e nome de Basse-Égypte) : ꜥnḏ.ty"},
+/* 13F0D */ { "HIÉROGLYPHE ÉGYPTIEN-13F0D","	* logogramme (9e nome de Basse-Égypte) : ꜥnḏ.ty"},
 /* 13F0E */ { "HIÉROGLYPHE ÉGYPTIEN-13F0E","	* logogramme (20e et 21e nomes de Haute-Égypte) : nꜥr.t"},
 /* 13F0F */ { "HIÉROGLYPHE ÉGYPTIEN-13F0F","	* logogramme (nome inférieur du Sycomore, 14e nome de Haute-Égypte) : nḏf.t-pḥ.t"},
 /* 13F10 */ { "HIÉROGLYPHE ÉGYPTIEN-13F10","	* logogramme (nome inférieur du Laurier-Rose, 21e nome de Haute-Égypte) : nꜥr.t-pḥ.t"},
@@ -38394,7 +38820,7 @@ static const struct unicode_nameannot unaFR_01_3F[] = {
 /* 13FB7 */ { "HIÉROGLYPHE ÉGYPTIEN-13FB7","	* logogramme (pavillon, salle, cabine) : sḥ"},
 /* 13FB8 */ { "HIÉROGLYPHE ÉGYPTIEN-13FB8","	* logogramme (attacher, revêtir) : ꜥrḳ"},
 /* 13FB9 */ { "HIÉROGLYPHE ÉGYPTIEN-13FB9",NULL},
-/* 13FBA */ { "HIÉROGLYPHE ÉGYPTIEN-13FBA",NULL},
+/* 13FBA */ { "HIÉROGLYPHE ÉGYPTIEN-13FBA","	* classificateur toit : wrm.t"},
 /* 13FBB */ { "HIÉROGLYPHE ÉGYPTIEN-13FBB","	* logogramme (abri divin) : sḥ-nṯr"},
 /* 13FBC */ { "HIÉROGLYPHE ÉGYPTIEN-13FBC","	* logogramme (abri) : sḥ"},
 /* 13FBD */ { "HIÉROGLYPHE ÉGYPTIEN-13FBD","	* phonémogramme : ꜥrḳ"},
@@ -38428,7 +38854,7 @@ static const struct unicode_nameannot unaFR_01_3F[] = {
 /* 13FD9 */ { "HIÉROGLYPHE ÉGYPTIEN-13FD9","	* ?"},
 /* 13FDA */ { "HIÉROGLYPHE ÉGYPTIEN-13FDA","	* classificateur obélisque : tḫn"},
 /* 13FDB */ { "HIÉROGLYPHE ÉGYPTIEN-13FDB","	* phonémogramme/logogramme (engendrer, éjaculer, créer) : bnbn"},
-/* 13FDC */ { "HIÉROGLYPHE ÉGYPTIEN-13FDC","	* classificateur temple solaire : s.t-ꞽb-rꜥ"},
+/* 13FDC */ { "HIÉROGLYPHE ÉGYPTIEN-13FDC","	* classificateur temple solaire : nḫn-rꜥ"},
 /* 13FDD */ { "HIÉROGLYPHE ÉGYPTIEN-13FDD","	* classificateur sanctuaire, chapelle : ꞽtr.t"},
 /* 13FDE */ { "HIÉROGLYPHE ÉGYPTIEN-13FDE","	* logogramme (sanctuaire, rangée de sanctuaires) : ꞽtr.t"},
 /* 13FDF */ { "HIÉROGLYPHE ÉGYPTIEN-13FDF","	* phonémogramme : ꞽwn"},
@@ -43573,7 +43999,8 @@ static const struct unicode_nameannot unaFR_01_8C[] = {
 /* 18C3B */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3B",NULL},
 /* 18C3C */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3C",NULL},
 /* 18C3D */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3D",NULL},
-/* 18C3E */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3E",NULL},
+/* 18C3E */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3E","	* utilisé dans la petite écriture jürchen et possiblement dans la petite écriture khitane\n"
+	"	* le glyphe reflète la forme de la petite écriture jürchen avec des pieds inclinés"},
 /* 18C3F */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C3F",NULL},
 /* 18C40 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C40",NULL},
 /* 18C41 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18C41",NULL},
@@ -43725,11 +44152,11 @@ static const struct unicode_nameannot unaFR_01_8C[] = {
 /* 18CD3 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD3",NULL},
 /* 18CD4 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD4",NULL},
 /* 18CD5 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD5",NULL},
-/* 18CD6 */ { NULL,NULL},
-/* 18CD7 */ { NULL,NULL},
-/* 18CD8 */ { NULL,NULL},
-/* 18CD9 */ { NULL,NULL},
-/* 18CDA */ { NULL,NULL},
+/* 18CD6 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD6",NULL},
+/* 18CD7 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD7",NULL},
+/* 18CD8 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD8",NULL},
+/* 18CD9 */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CD9",NULL},
+/* 18CDA */ { "CARACTÈRE PETITE ÉCRITURE KHITANE-18CDA",NULL},
 /* 18CDB */ { NULL,NULL},
 /* 18CDC */ { NULL,NULL},
 /* 18CDD */ { NULL,NULL},
@@ -44027,6 +44454,266 @@ static const struct unicode_nameannot unaFR_01_8D[] = {
 /* 18DFD */ { NULL,NULL},
 /* 18DFE */ { NULL,NULL},
 /* 18DFF */ { NULL,NULL}
+};
+
+UN_DLL_LOCAL
+static const struct unicode_nameannot unaFR_01_91[] = {
+/* 19100 */ { NULL,NULL},
+/* 19101 */ { NULL,NULL},
+/* 19102 */ { NULL,NULL},
+/* 19103 */ { NULL,NULL},
+/* 19104 */ { NULL,NULL},
+/* 19105 */ { NULL,NULL},
+/* 19106 */ { NULL,NULL},
+/* 19107 */ { NULL,NULL},
+/* 19108 */ { NULL,NULL},
+/* 19109 */ { NULL,NULL},
+/* 1910A */ { NULL,NULL},
+/* 1910B */ { NULL,NULL},
+/* 1910C */ { NULL,NULL},
+/* 1910D */ { NULL,NULL},
+/* 1910E */ { NULL,NULL},
+/* 1910F */ { NULL,NULL},
+/* 19110 */ { NULL,NULL},
+/* 19111 */ { NULL,NULL},
+/* 19112 */ { NULL,NULL},
+/* 19113 */ { NULL,NULL},
+/* 19114 */ { NULL,NULL},
+/* 19115 */ { NULL,NULL},
+/* 19116 */ { NULL,NULL},
+/* 19117 */ { NULL,NULL},
+/* 19118 */ { NULL,NULL},
+/* 19119 */ { NULL,NULL},
+/* 1911A */ { NULL,NULL},
+/* 1911B */ { NULL,NULL},
+/* 1911C */ { NULL,NULL},
+/* 1911D */ { NULL,NULL},
+/* 1911E */ { NULL,NULL},
+/* 1911F */ { NULL,NULL},
+/* 19120 */ { NULL,NULL},
+/* 19121 */ { NULL,NULL},
+/* 19122 */ { NULL,NULL},
+/* 19123 */ { NULL,NULL},
+/* 19124 */ { NULL,NULL},
+/* 19125 */ { NULL,NULL},
+/* 19126 */ { NULL,NULL},
+/* 19127 */ { NULL,NULL},
+/* 19128 */ { NULL,NULL},
+/* 19129 */ { NULL,NULL},
+/* 1912A */ { NULL,NULL},
+/* 1912B */ { NULL,NULL},
+/* 1912C */ { NULL,NULL},
+/* 1912D */ { NULL,NULL},
+/* 1912E */ { NULL,NULL},
+/* 1912F */ { NULL,NULL},
+/* 19130 */ { NULL,NULL},
+/* 19131 */ { NULL,NULL},
+/* 19132 */ { NULL,NULL},
+/* 19133 */ { NULL,NULL},
+/* 19134 */ { NULL,NULL},
+/* 19135 */ { NULL,NULL},
+/* 19136 */ { NULL,NULL},
+/* 19137 */ { NULL,NULL},
+/* 19138 */ { NULL,NULL},
+/* 19139 */ { NULL,NULL},
+/* 1913A */ { NULL,NULL},
+/* 1913B */ { NULL,NULL},
+/* 1913C */ { NULL,NULL},
+/* 1913D */ { NULL,NULL},
+/* 1913E */ { NULL,NULL},
+/* 1913F */ { NULL,NULL},
+/* 19140 */ { NULL,NULL},
+/* 19141 */ { NULL,NULL},
+/* 19142 */ { NULL,NULL},
+/* 19143 */ { NULL,NULL},
+/* 19144 */ { NULL,NULL},
+/* 19145 */ { NULL,NULL},
+/* 19146 */ { NULL,NULL},
+/* 19147 */ { NULL,NULL},
+/* 19148 */ { NULL,NULL},
+/* 19149 */ { NULL,NULL},
+/* 1914A */ { NULL,NULL},
+/* 1914B */ { NULL,NULL},
+/* 1914C */ { NULL,NULL},
+/* 1914D */ { NULL,NULL},
+/* 1914E */ { NULL,NULL},
+/* 1914F */ { NULL,NULL},
+/* 19150 */ { NULL,NULL},
+/* 19151 */ { NULL,NULL},
+/* 19152 */ { NULL,NULL},
+/* 19153 */ { NULL,NULL},
+/* 19154 */ { NULL,NULL},
+/* 19155 */ { NULL,NULL},
+/* 19156 */ { NULL,NULL},
+/* 19157 */ { NULL,NULL},
+/* 19158 */ { NULL,NULL},
+/* 19159 */ { NULL,NULL},
+/* 1915A */ { NULL,NULL},
+/* 1915B */ { NULL,NULL},
+/* 1915C */ { NULL,NULL},
+/* 1915D */ { NULL,NULL},
+/* 1915E */ { NULL,NULL},
+/* 1915F */ { NULL,NULL},
+/* 19160 */ { NULL,NULL},
+/* 19161 */ { NULL,NULL},
+/* 19162 */ { NULL,NULL},
+/* 19163 */ { NULL,NULL},
+/* 19164 */ { NULL,NULL},
+/* 19165 */ { NULL,NULL},
+/* 19166 */ { NULL,NULL},
+/* 19167 */ { NULL,NULL},
+/* 19168 */ { NULL,NULL},
+/* 19169 */ { NULL,NULL},
+/* 1916A */ { NULL,NULL},
+/* 1916B */ { NULL,NULL},
+/* 1916C */ { NULL,NULL},
+/* 1916D */ { NULL,NULL},
+/* 1916E */ { NULL,NULL},
+/* 1916F */ { NULL,NULL},
+/* 19170 */ { NULL,NULL},
+/* 19171 */ { NULL,NULL},
+/* 19172 */ { NULL,NULL},
+/* 19173 */ { NULL,NULL},
+/* 19174 */ { NULL,NULL},
+/* 19175 */ { NULL,NULL},
+/* 19176 */ { NULL,NULL},
+/* 19177 */ { NULL,NULL},
+/* 19178 */ { NULL,NULL},
+/* 19179 */ { NULL,NULL},
+/* 1917A */ { NULL,NULL},
+/* 1917B */ { NULL,NULL},
+/* 1917C */ { NULL,NULL},
+/* 1917D */ { NULL,NULL},
+/* 1917E */ { NULL,NULL},
+/* 1917F */ { NULL,NULL},
+/* 19180 */ { NULL,NULL},
+/* 19181 */ { NULL,NULL},
+/* 19182 */ { NULL,NULL},
+/* 19183 */ { NULL,NULL},
+/* 19184 */ { NULL,NULL},
+/* 19185 */ { NULL,NULL},
+/* 19186 */ { NULL,NULL},
+/* 19187 */ { NULL,NULL},
+/* 19188 */ { NULL,NULL},
+/* 19189 */ { NULL,NULL},
+/* 1918A */ { NULL,NULL},
+/* 1918B */ { NULL,NULL},
+/* 1918C */ { NULL,NULL},
+/* 1918D */ { NULL,NULL},
+/* 1918E */ { NULL,NULL},
+/* 1918F */ { NULL,NULL},
+/* 19190 */ { NULL,NULL},
+/* 19191 */ { NULL,NULL},
+/* 19192 */ { NULL,NULL},
+/* 19193 */ { NULL,NULL},
+/* 19194 */ { NULL,NULL},
+/* 19195 */ { NULL,NULL},
+/* 19196 */ { NULL,NULL},
+/* 19197 */ { NULL,NULL},
+/* 19198 */ { NULL,NULL},
+/* 19199 */ { NULL,NULL},
+/* 1919A */ { NULL,NULL},
+/* 1919B */ { NULL,NULL},
+/* 1919C */ { NULL,NULL},
+/* 1919D */ { NULL,NULL},
+/* 1919E */ { NULL,NULL},
+/* 1919F */ { NULL,NULL},
+/* 191A0 */ { "CLÉ-01 JÜRCHEN",NULL},
+/* 191A1 */ { "CLÉ-02 JÜRCHEN",NULL},
+/* 191A2 */ { "CLÉ-03 JÜRCHEN",NULL},
+/* 191A3 */ { "CLÉ-04 JÜRCHEN",NULL},
+/* 191A4 */ { "CLÉ-05 JÜRCHEN",NULL},
+/* 191A5 */ { "CLÉ-06 JÜRCHEN",NULL},
+/* 191A6 */ { "CLÉ-07 JÜRCHEN",NULL},
+/* 191A7 */ { "CLÉ-08 JÜRCHEN",NULL},
+/* 191A8 */ { "CLÉ-09 JÜRCHEN",NULL},
+/* 191A9 */ { "CLÉ-10 JÜRCHEN",NULL},
+/* 191AA */ { "CLÉ-11 JÜRCHEN",NULL},
+/* 191AB */ { "CLÉ-12 JÜRCHEN",NULL},
+/* 191AC */ { "CLÉ-13 JÜRCHEN",NULL},
+/* 191AD */ { "CLÉ-14 JÜRCHEN",NULL},
+/* 191AE */ { "CLÉ-15 JÜRCHEN",NULL},
+/* 191AF */ { "CLÉ-16 JÜRCHEN",NULL},
+/* 191B0 */ { "CLÉ-17 JÜRCHEN",NULL},
+/* 191B1 */ { "CLÉ-18 JÜRCHEN",NULL},
+/* 191B2 */ { "CLÉ-19 JÜRCHEN",NULL},
+/* 191B3 */ { "CLÉ-20 JÜRCHEN",NULL},
+/* 191B4 */ { "CLÉ-21 JÜRCHEN",NULL},
+/* 191B5 */ { "CLÉ-22 JÜRCHEN",NULL},
+/* 191B6 */ { "CLÉ-23 JÜRCHEN",NULL},
+/* 191B7 */ { "CLÉ-24 JÜRCHEN",NULL},
+/* 191B8 */ { "CLÉ-25 JÜRCHEN",NULL},
+/* 191B9 */ { "CLÉ-26 JÜRCHEN",NULL},
+/* 191BA */ { "CLÉ-27 JÜRCHEN",NULL},
+/* 191BB */ { "CLÉ-28 JÜRCHEN",NULL},
+/* 191BC */ { "CLÉ-29 JÜRCHEN",NULL},
+/* 191BD */ { "CLÉ-30 JÜRCHEN",NULL},
+/* 191BE */ { "CLÉ-31 JÜRCHEN",NULL},
+/* 191BF */ { "CLÉ-32 JÜRCHEN",NULL},
+/* 191C0 */ { "CLÉ-33 JÜRCHEN",NULL},
+/* 191C1 */ { "CLÉ-34 JÜRCHEN",NULL},
+/* 191C2 */ { "CLÉ-35 JÜRCHEN",NULL},
+/* 191C3 */ { "CLÉ-36 JÜRCHEN",NULL},
+/* 191C4 */ { "CLÉ-37 JÜRCHEN",NULL},
+/* 191C5 */ { "CLÉ-38 JÜRCHEN",NULL},
+/* 191C6 */ { "CLÉ-39 JÜRCHEN",NULL},
+/* 191C7 */ { "CLÉ-40 JÜRCHEN",NULL},
+/* 191C8 */ { "CLÉ-41 JÜRCHEN",NULL},
+/* 191C9 */ { "CLÉ-42 JÜRCHEN",NULL},
+/* 191CA */ { "CLÉ-43 JÜRCHEN",NULL},
+/* 191CB */ { "CLÉ-44 JÜRCHEN",NULL},
+/* 191CC */ { "CLÉ-45 JÜRCHEN",NULL},
+/* 191CD */ { "CLÉ-46 JÜRCHEN",NULL},
+/* 191CE */ { "CLÉ-47 JÜRCHEN",NULL},
+/* 191CF */ { "CLÉ-48 JÜRCHEN",NULL},
+/* 191D0 */ { "CLÉ-49 JÜRCHEN",NULL},
+/* 191D1 */ { "CLÉ-50 JÜRCHEN",NULL},
+/* 191D2 */ { "CLÉ-51 JÜRCHEN",NULL},
+/* 191D3 */ { NULL,NULL},
+/* 191D4 */ { NULL,NULL},
+/* 191D5 */ { NULL,NULL},
+/* 191D6 */ { NULL,NULL},
+/* 191D7 */ { NULL,NULL},
+/* 191D8 */ { NULL,NULL},
+/* 191D9 */ { NULL,NULL},
+/* 191DA */ { NULL,NULL},
+/* 191DB */ { NULL,NULL},
+/* 191DC */ { NULL,NULL},
+/* 191DD */ { NULL,NULL},
+/* 191DE */ { NULL,NULL},
+/* 191DF */ { NULL,NULL},
+/* 191E0 */ { NULL,NULL},
+/* 191E1 */ { NULL,NULL},
+/* 191E2 */ { NULL,NULL},
+/* 191E3 */ { NULL,NULL},
+/* 191E4 */ { NULL,NULL},
+/* 191E5 */ { NULL,NULL},
+/* 191E6 */ { NULL,NULL},
+/* 191E7 */ { NULL,NULL},
+/* 191E8 */ { NULL,NULL},
+/* 191E9 */ { NULL,NULL},
+/* 191EA */ { NULL,NULL},
+/* 191EB */ { NULL,NULL},
+/* 191EC */ { NULL,NULL},
+/* 191ED */ { NULL,NULL},
+/* 191EE */ { NULL,NULL},
+/* 191EF */ { NULL,NULL},
+/* 191F0 */ { NULL,NULL},
+/* 191F1 */ { NULL,NULL},
+/* 191F2 */ { NULL,NULL},
+/* 191F3 */ { NULL,NULL},
+/* 191F4 */ { NULL,NULL},
+/* 191F5 */ { NULL,NULL},
+/* 191F6 */ { NULL,NULL},
+/* 191F7 */ { NULL,NULL},
+/* 191F8 */ { NULL,NULL},
+/* 191F9 */ { NULL,NULL},
+/* 191FA */ { NULL,NULL},
+/* 191FB */ { NULL,NULL},
+/* 191FC */ { NULL,NULL},
+/* 191FD */ { NULL,NULL},
+/* 191FE */ { NULL,NULL},
+/* 191FF */ { NULL,NULL}
 };
 
 UN_DLL_LOCAL
@@ -44587,12 +45274,16 @@ static const struct unicode_nameannot unaFR_01_B1[] = {
 /* 1B120 */ { "CARACTÈRE KATAKANA YI ARCHAÏQUE",NULL},
 /* 1B121 */ { "CARACTÈRE KATAKANA YE ARCHAÏQUE",NULL},
 /* 1B122 */ { "CARACTÈRE KATAKANA WU ARCHAÏQUE",NULL},
-/* 1B123 */ { NULL,NULL},
-/* 1B124 */ { NULL,NULL},
-/* 1B125 */ { NULL,NULL},
-/* 1B126 */ { NULL,NULL},
-/* 1B127 */ { NULL,NULL},
-/* 1B128 */ { NULL,NULL},
+/* 1B123 */ { "DIGRAMME HIRAGANA KOTO","	* représente le mot japonais « koto » (« chose »)\n"
+	"	# <verticale> 3053 3068"},
+/* 1B124 */ { "DIGRAMME KATAKANA TOKI","	* représente le mot japonais « toki » (« quand », « moment », « temps »)\n"
+	"	# <verticale> 30C8 30AD"},
+/* 1B125 */ { "DIGRAMME KATAKANA TOTE","	* représente le mot japonais « tote » (« mais », « bien que »)\n"
+	"	# <verticale> 30C8 30C6"},
+/* 1B126 */ { "DIGRAMME KATAKANA YORI","	* représente le mot japonais « yori », particule signifiant « depuis », et servant aussi de marqueur comparatif (« que »)\n"
+	"	# <verticale> 30E8 30EA"},
+/* 1B127 */ { "CARACTÈRE KATAKANA VARIANTE DE NE",NULL},
+/* 1B128 */ { "CARACTÈRE KATAKANA VARIANTE DE WI",NULL},
 /* 1B129 */ { NULL,NULL},
 /* 1B12A */ { NULL,NULL},
 /* 1B12B */ { NULL,NULL},
@@ -44656,7 +45347,8 @@ static const struct unicode_nameannot unaFR_01_B1[] = {
 /* 1B165 */ { "CARACTÈRE KATAKANA PETIT WE",NULL},
 /* 1B166 */ { "CARACTÈRE KATAKANA PETIT WO",NULL},
 /* 1B167 */ { "CARACTÈRE KATAKANA PETIT N",NULL},
-/* 1B168 */ { NULL,NULL},
+/* 1B168 */ { "CARACTÈRE KATAKANA PETIT YE ARCHAÏQUE","	* utilisé pour la translittération du marshallais\n"
+	"	x (caractère katakana ye archaïque - 1B121)"},
 /* 1B169 */ { NULL,NULL},
 /* 1B16A */ { NULL,NULL},
 /* 1B16B */ { NULL,NULL},
@@ -46083,7 +46775,7 @@ static const struct unicode_nameannot unaFR_01_CE[] = {
 /* 1CE42 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE DEMI-SOMMET INFÉRIEUR DE W",NULL},
 /* 1CE43 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE CROSSE INFÉRIEURE DROITE",NULL},
 /* 1CE44 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE COIN INFÉRIEUR DROIT",NULL},
-/* 1CE45 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE CROSSE INFÉRIEURE DROITE AVEC QUEUE",NULL},
+/* 1CE45 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE CROSSE INFÉRIEURE DROITE À QUEUE",NULL},
 /* 1CE46 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE ANGLE INTÉRIEUR INFÉRIEUR DROIT",NULL},
 /* 1CE47 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE HAMPE-45",NULL},
 /* 1CE48 */ { "GRAND ÉLÉMENT TYPOGRAPHIQUE HAMPE-2345",NULL},
@@ -46225,9 +46917,9 @@ static const struct unicode_nameannot unaFR_01_CE[] = {
 /* 1CECF */ { "AMPHITRITE",NULL},
 /* 1CED0 */ { "LEUCOTHÉE",NULL},
 /* 1CED1 */ { NULL,NULL},
-/* 1CED2 */ { NULL,NULL},
-/* 1CED3 */ { NULL,NULL},
-/* 1CED4 */ { NULL,NULL},
+/* 1CED2 */ { "SYMBOLE ALCHIMIQUE DE L'HUILE RENVERSÉ","	x (symbole alchimique de l'huile - 1F746)"},
+/* 1CED3 */ { "SYMBOLE ALCHIMIQUE LUNE-JUPITER","	x (jupiter - 2643)"},
+/* 1CED4 */ { "SYMBOLE ALCHIMIQUE DU SEL DE TARTRE","	x (symbole alchimique du tartre - 1F73F)"},
 /* 1CED5 */ { NULL,NULL},
 /* 1CED6 */ { NULL,NULL},
 /* 1CED7 */ { NULL,NULL},
@@ -46236,9 +46928,9 @@ static const struct unicode_nameannot unaFR_01_CE[] = {
 /* 1CEDA */ { NULL,NULL},
 /* 1CEDB */ { NULL,NULL},
 /* 1CEDC */ { NULL,NULL},
-/* 1CEDD */ { NULL,NULL},
-/* 1CEDE */ { NULL,NULL},
-/* 1CEDF */ { NULL,NULL},
+/* 1CEDD */ { "RACINE CARRÉE DE RACINE CARRÉE","	x (racine carrée - 221A)"},
+/* 1CEDE */ { "RACINE CARRÉE DE RACINE CARRÉE DE RACINE CARRÉE",NULL},
+/* 1CEDF */ { "RACINE CARRÉE DE RACINE CARRÉE DE RACINE CARRÉE DE RACINE CARRÉE",NULL},
 /* 1CEE0 */ { "FIGURE GÉOMANTIQUE POPULUS","	= Le Peuple"},
 /* 1CEE1 */ { "FIGURE GÉOMANTIQUE TRISTITIA","	= La Tristesse"},
 /* 1CEE2 */ { "FIGURE GÉOMANTIQUE ALBUS","	= Le Blanc"},
@@ -46257,19 +46949,31 @@ static const struct unicode_nameannot unaFR_01_CE[] = {
 /* 1CEEF */ { "FIGURE GÉOMANTIQUE VIA","	= La Voie"},
 /* 1CEF0 */ { "CERCLE BLANC MODÉRÉMENT PETIT AVEC BARRE HORIZONTALE","	* on utilise la forme en exposant pour désigner l'état standard (en chimie)\n"
 	"	x (cercle avec barre horizontale - 29B5)"},
-/* 1CEF1 */ { NULL,NULL},
-/* 1CEF2 */ { NULL,NULL},
-/* 1CEF3 */ { NULL,NULL},
-/* 1CEF4 */ { NULL,NULL},
-/* 1CEF5 */ { NULL,NULL},
-/* 1CEF6 */ { NULL,NULL},
-/* 1CEF7 */ { NULL,NULL},
-/* 1CEF8 */ { NULL,NULL},
-/* 1CEF9 */ { NULL,NULL},
-/* 1CEFA */ { NULL,NULL},
-/* 1CEFB */ { NULL,NULL},
-/* 1CEFC */ { NULL,NULL},
-/* 1CEFD */ { NULL,NULL},
+/* 1CEF1 */ { "SIGNE DE DIVISION LEIBNIZIEN","	= division\n"
+	"	x (signe de division - 00F7)\n"
+	"	x (barre oblique de division - 2215)\n"
+	"	x (brève métrique - 23D1)\n"
+	"	x (demi-cercle inférieur - 25E1)"},
+/* 1CEF2 */ { "SIGNE DE MULTIPLICATION LEIBNIZIEN","	= multiplication\n"
+	"	x (signe de multiplication - 00D7)\n"
+	"	x (arc - 2312)\n"
+	"	x (demi-cercle supérieur - 25E0)"},
+/* 1CEF3 */ { "SIGNE DE MULTIPLICATION-DIVISION LEIBNIZIEN","	* signe ambigu\n"
+	"	x (signe plus-ou-moins - 00B1)\n"
+	"	x (resserrer - 2050)\n"
+	"	x (divisé multiplié - 22C7)"},
+/* 1CEF4 */ { "SIGNE DE RÉDUCTION DE FRACTION LEIBNIZIEN 1","	= division\n"
+	"	* indique comment le numérateur et le dénominateur sont divisés également pour réduire une fraction"},
+/* 1CEF5 */ { "SIGNE DE RÉDUCTION DE FRACTION LEIBNIZIEN 2","	= division\n"
+	"	* indique comment le numérateur et le dénominateur sont divisés également pour réduire une fraction"},
+/* 1CEF6 */ { "SECTEUR À CORDE","	x (secteur - 2314)"},
+/* 1CEF7 */ { "SECTEUR À DOUBLE ARC",NULL},
+/* 1CEF8 */ { "SECTEUR À CORDE ET ARC POINTILLÉ",NULL},
+/* 1CEF9 */ { "ANGLE MESURÉ À DOUBLE ARC","	x (angle mesuré - 2221)"},
+/* 1CEFA */ { "ANGLE MESURÉ À ARC CONCAVE",NULL},
+/* 1CEFB */ { "ANGLE MESURÉ À DOUBLE ARC CONCAVE",NULL},
+/* 1CEFC */ { "ANGLE S'OUVRANT VERS LE HAUT","	x (angle oblique s'ouvrant vers le haut - 29A6)"},
+/* 1CEFD */ { "HYPERBOLE",NULL},
 /* 1CEFE */ { NULL,NULL},
 /* 1CEFF */ { NULL,NULL}
 };
@@ -46828,21 +47532,21 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D11B */ { "SYMBOLE MUSICAL PORTÉE DE SIX LIGNES",NULL},
 /* 1D11C */ { "SYMBOLE MUSICAL TOUCHE À SIX CORDES",NULL},
 /* 1D11D */ { "SYMBOLE MUSICAL TOUCHE À QUATRE CORDES",NULL},
-/* 1D11E */ { "SYMBOLE MUSICAL CLÉ DE SOL","	x (partition musicale - 1F3BC)"},
-/* 1D11F */ { "SYMBOLE MUSICAL CLÉ DE SOL OCTAVIANTE SUPÉRIEURE",NULL},
-/* 1D120 */ { "SYMBOLE MUSICAL CLÉ DE SOL OCTAVIANTE INFÉRIEURE",NULL},
-/* 1D121 */ { "SYMBOLE MUSICAL CLÉ D'UT",NULL},
-/* 1D122 */ { "SYMBOLE MUSICAL CLÉ DE FA",NULL},
-/* 1D123 */ { "SYMBOLE MUSICAL CLÉ DE FA OCTAVIANTE SUPÉRIEURE",NULL},
-/* 1D124 */ { "SYMBOLE MUSICAL CLÉ DE FA OCTAVIANTE INFÉRIEURE",NULL},
-/* 1D125 */ { "SYMBOLE MUSICAL CLÉ DE PERCUSSION-1",NULL},
-/* 1D126 */ { "SYMBOLE MUSICAL CLÉ DE PERCUSSION-2",NULL},
-/* 1D127 */ { NULL,NULL},
-/* 1D128 */ { NULL,NULL},
+/* 1D11E */ { "SYMBOLE MUSICAL CLEF DE SOL","	x (partition musicale - 1F3BC)"},
+/* 1D11F */ { "SYMBOLE MUSICAL CLEF DE SOL OCTAVIANTE SUPÉRIEURE",NULL},
+/* 1D120 */ { "SYMBOLE MUSICAL CLEF DE SOL OCTAVIANTE INFÉRIEURE",NULL},
+/* 1D121 */ { "SYMBOLE MUSICAL CLEF D'UT",NULL},
+/* 1D122 */ { "SYMBOLE MUSICAL CLEF DE FA",NULL},
+/* 1D123 */ { "SYMBOLE MUSICAL CLEF DE FA OCTAVIANTE SUPÉRIEURE",NULL},
+/* 1D124 */ { "SYMBOLE MUSICAL CLEF DE FA OCTAVIANTE INFÉRIEURE",NULL},
+/* 1D125 */ { "SYMBOLE MUSICAL CLEF DE PERCUSSION 1",NULL},
+/* 1D126 */ { "SYMBOLE MUSICAL CLEF DE PERCUSSION 2",NULL},
+/* 1D127 */ { "DIACRITIQUE MUSICAL TEMPS FORT","	x (diacritique accent aigu - 0301)"},
+/* 1D128 */ { "DIACRITIQUE MUSICAL TEMPS FAIBLE","	x (diacritique brève - 0306)"},
 /* 1D129 */ { "SYMBOLE MUSICAL BÂTON DE MESURE","	* sert à représenter une pause sur plusieurs mesures\n"
 	"	x (symbole musical bâton de pause - 1D13A)"},
 /* 1D12A */ { "SYMBOLE MUSICAL DOUBLE DIÈSE",NULL},
-/* 1D12B */ { "SYMBOLE MUSICAL DOUBLE BÉMOL",NULL},
+/* 1D12B */ { "SYMBOLE MUSICAL DOUBLE BÉMOL","	x (symbole musical triple bémol - 1D260)"},
 /* 1D12C */ { "SYMBOLE MUSICAL BÉMOL ÉLEVÉ",NULL},
 /* 1D12D */ { "SYMBOLE MUSICAL BÉMOL ABAISSÉ",NULL},
 /* 1D12E */ { "SYMBOLE MUSICAL BÉCARRE ÉLEVÉ",NULL},
@@ -46851,12 +47555,12 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D131 */ { "SYMBOLE MUSICAL DIÈSE ABAISSÉ",NULL},
 /* 1D132 */ { "SYMBOLE MUSICAL QUART DE DIÈSE ÉLEVÉ",NULL},
 /* 1D133 */ { "SYMBOLE MUSICAL QUART DE BÉMOL ABAISSÉ",NULL},
-/* 1D134 */ { "SYMBOLE MUSICAL MESURE À QUATRE-QUATRE",NULL},
-/* 1D135 */ { "SYMBOLE MUSICAL MESURE À DEUX-DEUX",NULL},
-/* 1D136 */ { "SYMBOLE MUSICAL OTTAVA ALTA",NULL},
-/* 1D137 */ { "SYMBOLE MUSICAL OTTAVA BASSA",NULL},
-/* 1D138 */ { "SYMBOLE MUSICAL QUINDICESIMA ALTA",NULL},
-/* 1D139 */ { "SYMBOLE MUSICAL QUINDICESIMA BASSA",NULL},
+/* 1D134 */ { "SYMBOLE MUSICAL MESURE À QUATRE-QUATRE","	= symbole mesure à quatre temps"},
+/* 1D135 */ { "SYMBOLE MUSICAL MESURE À DEUX-DEUX","	= symbole mesure barrée"},
+/* 1D136 */ { "SYMBOLE MUSICAL OTTAVA ALTA","	= symbole octave supérieure"},
+/* 1D137 */ { "SYMBOLE MUSICAL OTTAVA BASSA","	= symbole octave inférieure"},
+/* 1D138 */ { "SYMBOLE MUSICAL QUINDICESIMA ALTA","	= symbole double octave supérieure"},
+/* 1D139 */ { "SYMBOLE MUSICAL QUINDICESIMA BASSA","	= symbole double octave inférieure"},
 /* 1D13A */ { "SYMBOLE MUSICAL BÂTON DE PAUSE","	* surmonté d'un nombre, le bâton de pause indique un nombre égal de mesures en silence consécutives à compter\n"
 	"	x (symbole musical bâton de mesure - 1D129)"},
 /* 1D13B */ { "SYMBOLE MUSICAL PAUSE",NULL},
@@ -46907,10 +47611,10 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D166 */ { "DIACRITIQUE MUSICAL HAMPE SPRECHGESANG","	= hampe chant parlé"},
 /* 1D167 */ { "DIACRITIQUE MUSICAL TRÉMOLO-1",NULL},
 /* 1D168 */ { "DIACRITIQUE MUSICAL TRÉMOLO-2",NULL},
-/* 1D169 */ { "DIACRITIQUE MUSICAL TRÉMOLO-3",NULL},
+/* 1D169 */ { "DIACRITIQUE MUSICAL TRÉMOLO-3","	x (diacritique musical trémolo-4 - 1D25B)"},
 /* 1D16A */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-1",NULL},
 /* 1D16B */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-2",NULL},
-/* 1D16C */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-3",NULL},
+/* 1D16C */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-3","	x (symbole musical trémolo-trille-4 - 1D25D)"},
 /* 1D16D */ { "DIACRITIQUE MUSICAL POINT D'AUGMENTATION",NULL},
 /* 1D16E */ { "DIACRITIQUE MUSICAL CROCHET-1",NULL},
 /* 1D16F */ { "DIACRITIQUE MUSICAL CROCHET-2",NULL},
@@ -47012,8 +47716,8 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D1CD */ { "SYMBOLE MUSICAL TEMPS IMPARFAIT PROLATION MINEURE DIMINUTION-2","	= tempus imperfectum cum prolatione imperfecta diminution-2"},
 /* 1D1CE */ { "SYMBOLE MUSICAL TEMPS IMPARFAIT PROLATION MINEURE DIMINUTION-3","	= tempus imperfectum cum prolatione imperfecta diminution-3"},
 /* 1D1CF */ { "SYMBOLE MUSICAL CROIX",NULL},
-/* 1D1D0 */ { "SYMBOLE MUSICAL GRÉGORIEN CLÉ DE DO",NULL},
-/* 1D1D1 */ { "SYMBOLE MUSICAL GRÉGORIEN CLÉ DE FA",NULL},
+/* 1D1D0 */ { "SYMBOLE MUSICAL GRÉGORIEN CLEF DE DO",NULL},
+/* 1D1D1 */ { "SYMBOLE MUSICAL GRÉGORIEN CLEF DE FA",NULL},
 /* 1D1D2 */ { "SYMBOLE MUSICAL B CARRÉ",NULL},
 /* 1D1D3 */ { "SYMBOLE MUSICAL VIRGA",NULL},
 /* 1D1D4 */ { "SYMBOLE MUSICAL PODATUS","	= pes"},
@@ -47026,7 +47730,7 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D1DB */ { "SYMBOLE MUSICAL SCANDICUS FLEXUS",NULL},
 /* 1D1DC */ { "SYMBOLE MUSICAL TORCULUS RESUPINUS",NULL},
 /* 1D1DD */ { "SYMBOLE MUSICAL PES SUBPUNCTIS",NULL},
-/* 1D1DE */ { "SYMBOLE MUSICAL KIÉVIEN CLÉ D'UT","	* clé de Tsefaut (ut ou fa)"},
+/* 1D1DE */ { "SYMBOLE MUSICAL KIÉVIEN CLEF D'UT","	* clef de Tsefaut (ut ou fa)"},
 /* 1D1DF */ { "SYMBOLE MUSICAL KIÉVIEN FIN DE MORCEAU",NULL},
 /* 1D1E0 */ { "SYMBOLE MUSICAL KIÉVIEN NOTE FINALE","	* la note nominale se trouve entre les deux rectangles"},
 /* 1D1E1 */ { "SYMBOLE MUSICAL KIÉVIEN SIGNE DE RÉCITATIF","	* la note nominale se trouve entre les deux rectangles"},
@@ -47039,27 +47743,30 @@ static const struct unicode_nameannot unaFR_01_D1[] = {
 /* 1D1E8 */ { "SYMBOLE MUSICAL KIÉVIEN BÉMOL",NULL},
 /* 1D1E9 */ { "SYMBOLE MUSICAL SORI",NULL},
 /* 1D1EA */ { "SYMBOLE MUSICAL KORON",NULL},
-/* 1D1EB */ { NULL,NULL},
-/* 1D1EC */ { NULL,NULL},
-/* 1D1ED */ { NULL,NULL},
-/* 1D1EE */ { NULL,NULL},
-/* 1D1EF */ { NULL,NULL},
-/* 1D1F0 */ { NULL,NULL},
-/* 1D1F1 */ { NULL,NULL},
-/* 1D1F2 */ { NULL,NULL},
-/* 1D1F3 */ { NULL,NULL},
-/* 1D1F4 */ { NULL,NULL},
-/* 1D1F5 */ { NULL,NULL},
-/* 1D1F6 */ { NULL,NULL},
-/* 1D1F7 */ { NULL,NULL},
-/* 1D1F8 */ { NULL,NULL},
-/* 1D1F9 */ { NULL,NULL},
-/* 1D1FA */ { NULL,NULL},
-/* 1D1FB */ { NULL,NULL},
-/* 1D1FC */ { NULL,NULL},
-/* 1D1FD */ { NULL,NULL},
-/* 1D1FE */ { NULL,NULL},
-/* 1D1FF */ { NULL,NULL}
+/* 1D1EB */ { "SYMBOLE MUSICAL DEMI-DIÈSE","	= dièse d'un quart de ton"},
+/* 1D1EC */ { "SYMBOLE MUSICAL UN DIÈSE ET DEMI","	= dièse de trois quarts de ton"},
+/* 1D1ED */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI","	= bémol d'un quart de ton"},
+/* 1D1EE */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI ET BÉMOL","	= bémol de trois quarts de ton"},
+/* 1D1EF */ { "SYMBOLE MUSICAL DEMI-DIÈSE ÉLEVÉ",NULL},
+/* 1D1F0 */ { "SYMBOLE MUSICAL DEMI-DIÈSE ABAISSÉ",NULL},
+/* 1D1F1 */ { "SYMBOLE MUSICAL UN DIÈSE ET DEMI ÉLEVÉ",NULL},
+/* 1D1F2 */ { "SYMBOLE MUSICAL UN DIÈSE ET DEMI ABAISSÉ",NULL},
+/* 1D1F3 */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI ÉLEVÉ",NULL},
+/* 1D1F4 */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI ABAISSÉ",NULL},
+/* 1D1F5 */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI ET BÉMOL ÉLEVÉ",NULL},
+/* 1D1F6 */ { "SYMBOLE MUSICAL BÉMOL RÉFLÉCHI ET BÉMOL ABAISSÉ",NULL},
+/* 1D1F7 */ { "SYMBOLE MUSICAL CHIFFRE DEUX À BARRE","	= seconde augmentée\n"
+	"	x (lettre majuscule latine rum rotunda - A75C)"},
+/* 1D1F8 */ { "SYMBOLE MUSICAL CHIFFRE QUATRE À BARRE","	= quarte augmentée"},
+/* 1D1F9 */ { "SYMBOLE MUSICAL CHIFFRE CINQ À BARRE","	= quinte augmentée"},
+/* 1D1FA */ { "SYMBOLE MUSICAL CHIFFRE SIX À BARRE","	= sixte augmentée"},
+/* 1D1FB */ { "SYMBOLE MUSICAL CHIFFRE SEPT À BARRE","	= septième augmentée"},
+/* 1D1FC */ { "SYMBOLE MUSICAL CHIFFRE NEUF À BARRE","	= neuvième augmentée"},
+/* 1D1FD */ { "SYMBOLE MUSICAL CHIFFRE CINQ À BARRE BASSE","	= quinte diminuée"},
+/* 1D1FE */ { "SYMBOLE MUSICAL CHIFFRE SEPT À BARRE BASSE","	= septième abaissée\n"
+	"	* non approprié pour la forme barrée du chiffre 7 utilisée dans une grande partie de l'Europe"},
+/* 1D1FF */ { "SYMBOLE MUSICAL SILENCE DE LONGUE","	= bâton de quatre pauses\n"
+	"	x (symbole musical silence de longue imparfaite - 1D1C2)"}
 };
 
 UN_DLL_LOCAL
@@ -47168,56 +47875,57 @@ static const struct unicode_nameannot unaFR_01_D2[] = {
 /* 1D24D */ { NULL,NULL},
 /* 1D24E */ { NULL,NULL},
 /* 1D24F */ { NULL,NULL},
-/* 1D250 */ { NULL,NULL},
-/* 1D251 */ { NULL,NULL},
-/* 1D252 */ { NULL,NULL},
-/* 1D253 */ { NULL,NULL},
-/* 1D254 */ { NULL,NULL},
-/* 1D255 */ { NULL,NULL},
-/* 1D256 */ { NULL,NULL},
-/* 1D257 */ { NULL,NULL},
-/* 1D258 */ { NULL,NULL},
-/* 1D259 */ { NULL,NULL},
-/* 1D25A */ { NULL,NULL},
-/* 1D25B */ { NULL,NULL},
-/* 1D25C */ { NULL,NULL},
-/* 1D25D */ { NULL,NULL},
-/* 1D25E */ { NULL,NULL},
-/* 1D25F */ { NULL,NULL},
-/* 1D260 */ { NULL,NULL},
-/* 1D261 */ { NULL,NULL},
-/* 1D262 */ { NULL,NULL},
-/* 1D263 */ { NULL,NULL},
-/* 1D264 */ { NULL,NULL},
-/* 1D265 */ { NULL,NULL},
-/* 1D266 */ { NULL,NULL},
-/* 1D267 */ { NULL,NULL},
-/* 1D268 */ { NULL,NULL},
-/* 1D269 */ { NULL,NULL},
-/* 1D26A */ { NULL,NULL},
-/* 1D26B */ { NULL,NULL},
-/* 1D26C */ { NULL,NULL},
-/* 1D26D */ { NULL,NULL},
-/* 1D26E */ { NULL,NULL},
-/* 1D26F */ { NULL,NULL},
-/* 1D270 */ { NULL,NULL},
-/* 1D271 */ { NULL,NULL},
-/* 1D272 */ { NULL,NULL},
-/* 1D273 */ { NULL,NULL},
-/* 1D274 */ { NULL,NULL},
-/* 1D275 */ { NULL,NULL},
-/* 1D276 */ { NULL,NULL},
-/* 1D277 */ { NULL,NULL},
-/* 1D278 */ { NULL,NULL},
-/* 1D279 */ { NULL,NULL},
-/* 1D27A */ { NULL,NULL},
-/* 1D27B */ { NULL,NULL},
-/* 1D27C */ { NULL,NULL},
-/* 1D27D */ { NULL,NULL},
-/* 1D27E */ { NULL,NULL},
-/* 1D27F */ { NULL,NULL},
-/* 1D280 */ { NULL,NULL},
-/* 1D281 */ { NULL,NULL},
+/* 1D250 */ { "DIACRITIQUE MUSICAL CROCHET-6","	* produit une sextuple-croche (1/256 de ronde)"},
+/* 1D251 */ { "DIACRITIQUE MUSICAL CROCHET-7","	* produit une septuple-croche (1/512 de ronde)"},
+/* 1D252 */ { "DIACRITIQUE MUSICAL CROCHET-8","	* produit une octuple-croche (1/1024 de ronde)"},
+/* 1D253 */ { "SYMBOLE MUSICAL SOIXANTE-QUATRIÈME DE SOUPIR",NULL},
+/* 1D254 */ { "SYMBOLE MUSICAL CENT VINGT-HUITIÈME DE SOUPIR",NULL},
+/* 1D255 */ { "SYMBOLE MUSICAL DEUX CENT CINQUANTE-SIXIÈME DE SOUPIR",NULL},
+/* 1D256 */ { "SYMBOLE MUSICAL BÉMOL BARRÉ","	= bémol bakiye\n"
+	"	= bémol arabe d'un quart de ton"},
+/* 1D257 */ { "SYMBOLE MUSICAL BÉMOL À DOUBLE BARRE","	= bémol büyük mücenneb"},
+/* 1D258 */ { "SYMBOLE MUSICAL BÉMOL À DOUBLE HAMPE","	= bémol arabe de trois quarts de ton"},
+/* 1D259 */ { "SYMBOLE MUSICAL DEMI-DIÈSE BARRÉ","	= dièse küçük mücenneb"},
+/* 1D25A */ { "SYMBOLE MUSICAL DIÈSE BARRÉ","	= dièse büyük mücenneb"},
+/* 1D25B */ { "DIACRITIQUE MUSICAL TRÉMOLO-4","	x (diacritique musical trémolo-3 - 1D169)"},
+/* 1D25C */ { "DIACRITIQUE MUSICAL TRÉMOLO-5",NULL},
+/* 1D25D */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-4","	x (symbole musical trémolo-trille-3 - 1D16C)"},
+/* 1D25E */ { "SYMBOLE MUSICAL TRÉMOLO-TRILLE-5",NULL},
+/* 1D25F */ { "DIACRITIQUE MUSICAL ROULEMENT ÉCRASÉ SUR HAMPE",NULL},
+/* 1D260 */ { "SYMBOLE MUSICAL TRIPLE BÉMOL","	x (symbole musical double bémol - 1D12B)"},
+/* 1D261 */ { "SYMBOLE MUSICAL SUSPENSION",NULL},
+/* 1D262 */ { "SYMBOLE MUSICAL DOUBLE BARRE DE MESURE ÉPAISSE",NULL},
+/* 1D263 */ { "SYMBOLE MUSICAL SÉPARATEUR DE SYSTÈMES",NULL},
+/* 1D264 */ { "SYMBOLE MUSICAL NIENTE",NULL},
+/* 1D265 */ { "SYMBOLE MUSICAL CRESCENDO AVEC ROND",NULL},
+/* 1D266 */ { "SYMBOLE MUSICAL DECRESCENDO AVEC ROND",NULL},
+/* 1D267 */ { "SYMBOLE MUSICAL TÊTE DE NOTE EN LOSANGE DE RONDE",NULL},
+/* 1D268 */ { "SYMBOLE MUSICAL TÊTE DE NOTE EN LOSANGE BLANCHE","	= tête de note en losange évidée"},
+/* 1D269 */ { "SYMBOLE MUSICAL TÊTE DE NOTE EN LOSANGE NOIRE","	= tête de note en losange pleine"},
+/* 1D26A */ { "SYMBOLE MUSICAL TÊTE DE NOTE EN LOSANGE MI-PLEINE",NULL},
+/* 1D26B */ { "SYMBOLE MUSICAL POINT D'ORGUE TRIANGULAIRE",NULL},
+/* 1D26C */ { "SYMBOLE MUSICAL DOUBLE POINT D'ORGUE TRIANGULAIRE",NULL},
+/* 1D26D */ { "SYMBOLE MUSICAL POINT D'ORGUE CARRÉ",NULL},
+/* 1D26E */ { "SYMBOLE MUSICAL DOUBLE POINT D'ORGUE CARRÉ",NULL},
+/* 1D26F */ { "SYMBOLE MUSICAL POINT D'ORGUE LONG DE HENZE",NULL},
+/* 1D270 */ { "SYMBOLE MUSICAL POINT D'ORGUE COURT DE HENZE",NULL},
+/* 1D271 */ { "SYMBOLE MUSICAL COURLIS",NULL},
+/* 1D272 */ { "SYMBOLE MUSICAL SIGNE DE RESPIRATION DE SALZEDO",NULL},
+/* 1D273 */ { "SYMBOLE MUSICAL TALON POUR PÉDALE D'ORGUE",NULL},
+/* 1D274 */ { "SYMBOLE MUSICAL POINTE POUR PÉDALE D'ORGUE",NULL},
+/* 1D275 */ { "SYMBOLE MUSICAL CLEF DE SOL OPTIONNELLEMENT OTTAVA BASSA","	= symbole clef de sol octave inférieure optionnelle"},
+/* 1D276 */ { "SYMBOLE MUSICAL DOUBLE CLEF DE SOL",NULL},
+/* 1D277 */ { "SYMBOLE MUSICAL CLEF DE SOL OTTAVA BASSA AVEC CLEF D'UT","	= symbole clef de sol octave inférieure avec clef d'ut"},
+/* 1D278 */ { "SYMBOLE MUSICAL CLEF D'UT OTTAVA BASSA","	= symbole clef d'ut octave inférieure"},
+/* 1D279 */ { "SYMBOLE MUSICAL CLEF DE SOL QUINDICESIMA ALTA","	= symbole clef de sol double octave supérieure"},
+/* 1D27A */ { "SYMBOLE MUSICAL CLEF DE SOL QUINDICESIMA BASSA","	= symbole clef de sol double octave inférieure"},
+/* 1D27B */ { "SYMBOLE MUSICAL CLEF DE FA QUINDICESIMA ALTA","	= symbole clef de fa double octave supérieure"},
+/* 1D27C */ { "SYMBOLE MUSICAL CLEF DE FA QUINDICESIMA BASSA","	= symbole clef de fa double octave inférieure"},
+/* 1D27D */ { "SYMBOLE MUSICAL CLEF D'UT QUINDICESIMA BASSA","	= symbole clef d'ut double octave inférieure"},
+/* 1D27E */ { "SYMBOLE MUSICAL CLEF DE TABLATURE",NULL},
+/* 1D27F */ { "SYMBOLE MUSICAL ARPÈGE ASCENDANT AVEC FLÈCHE",NULL},
+/* 1D280 */ { "DIACRITIQUE MUSICAL ARCHET DERRIÈRE CHEVALET SUR HAMPE",NULL},
+/* 1D281 */ { "DIACRITIQUE MUSICAL ARCHET SUR CHEVALET SUR HAMPE",NULL},
 /* 1D282 */ { NULL,NULL},
 /* 1D283 */ { NULL,NULL},
 /* 1D284 */ { NULL,NULL},
@@ -47856,7 +48564,8 @@ static const struct unicode_nameannot unaFR_01_D4[] = {
 /* 1D4CC */ { "MINUSCULE MATHÉMATIQUE W DE RONDE","	# <police> 0077 lettre minuscule latine w"},
 /* 1D4CD */ { "MINUSCULE MATHÉMATIQUE X DE RONDE","	# <police> 0078 lettre minuscule latine x"},
 /* 1D4CE */ { "MINUSCULE MATHÉMATIQUE Y DE RONDE","	# <police> 0079 lettre minuscule latine y"},
-/* 1D4CF */ { "MINUSCULE MATHÉMATIQUE Z DE RONDE","	# <police> 007A lettre minuscule latine z"},
+/* 1D4CF */ { "MINUSCULE MATHÉMATIQUE Z DE RONDE","	~ 1D4CF FE02 style Kurrent\n"
+	"	# <police> 007A lettre minuscule latine z"},
 /* 1D4D0 */ { "MAJUSCULE MATHÉMATIQUE GRASSE A DE RONDE","	# <police> 0041 lettre majuscule latine a"},
 /* 1D4D1 */ { "MAJUSCULE MATHÉMATIQUE GRASSE B DE RONDE","	# <police> 0042 lettre majuscule latine b"},
 /* 1D4D2 */ { "MAJUSCULE MATHÉMATIQUE GRASSE C DE RONDE","	# <police> 0043 lettre majuscule latine c"},
@@ -48344,7 +49053,10 @@ static const struct unicode_nameannot unaFR_01_D6[] = {
 	"	x (lettre minuscule latine j sans point - 0237)\n"
 	"	x (minuscule mathématique italique j - 1D457)\n"
 	"	# <police> 0237 lettre minuscule latine j sans point"},
-/* 1D6A6 */ { NULL,NULL},
+/* 1D6A6 */ { "LIGATURE MINUSCULE MATHÉMATIQUE ITALIQUE S LONG À S DESCENDANT","	= sursolidum\n"
+	"	* désigne la cinquième puissance de l'inconnue en mathématiques historiques\n"
+	"	x (ligature minuscule latine s long à s descendant - 1DF95)\n"
+	"	# <police> 1DF95 ligature minuscule latine s long à s descendant"},
 /* 1D6A7 */ { NULL,NULL},
 /* 1D6A8 */ { "MAJUSCULE MATHÉMATIQUE GRASSE ALPHA","	# <police> 0391 lettre majuscule grecque alpha"},
 /* 1D6A9 */ { "MAJUSCULE MATHÉMATIQUE GRASSE BÊTA","	# <police> 0392 lettre majuscule grecque bêta"},
@@ -49477,6 +50189,266 @@ static const struct unicode_nameannot unaFR_01_DA[] = {
 };
 
 UN_DLL_LOCAL
+static const struct unicode_nameannot unaFR_01_DB[] = {
+/* 1DB00 */ { "SIGNE ÉGAL LEIBNIZIEN",NULL},
+/* 1DB01 */ { "SIGNE ÉGAL LEIBNIZIEN À DEUX VERTICALES",NULL},
+/* 1DB02 */ { "SIGNE ÉGAL LEIBNIZIEN AVEC PETIT S",NULL},
+/* 1DB03 */ { "SUPÉRIEUR À LEIBNIZIEN",NULL},
+/* 1DB04 */ { "INFÉRIEUR À LEIBNIZIEN",NULL},
+/* 1DB05 */ { "SUPÉRIEUR À LEIBNIZIEN AVEC PETIT P",NULL},
+/* 1DB06 */ { "INFÉRIEUR À LEIBNIZIEN AVEC PETIT P",NULL},
+/* 1DB07 */ { "SUPÉRIEUR À OU INFÉRIEUR À LEIBNIZIEN",NULL},
+/* 1DB08 */ { "OPÉRATEUR BOÎTE CARRÉE OUVERTE GAUCHE RÉFLÉCHI",NULL},
+/* 1DB09 */ { "OPÉRATEUR BOÎTE CARRÉE OUVERTE DROITE RÉFLÉCHI",NULL},
+/* 1DB0A */ { "SUPÉRIEUR À EN DEUX LIGNES",NULL},
+/* 1DB0B */ { "INFÉRIEUR À EN DEUX LIGNES",NULL},
+/* 1DB0C */ { "COMMENSURABILITÉ",NULL},
+/* 1DB0D */ { "INCOMMENSURABILITÉ",NULL},
+/* 1DB0E */ { "COMMENSURABILITÉ DANS UN CARRÉ",NULL},
+/* 1DB0F */ { "INCOMMENSURABILITÉ DANS UN CARRÉ",NULL},
+/* 1DB10 */ { "SIGNE ÉGAL CARTÉSIEN","	~ 1DB10 FE00 avec hampe descendante"},
+/* 1DB11 */ { "CONGRUENCE LEIBNIZIENNE",NULL},
+/* 1DB12 */ { "CONGRUENCE LEIBNIZIENNE À BARRE VERTICALE",NULL},
+/* 1DB13 */ { "CONGRUENCE-2 LEIBNIZIENNE",NULL},
+/* 1DB14 */ { "CONGRUENCE-2 LEIBNIZIENNE CULBUTÉE",NULL},
+/* 1DB15 */ { "CONGRUENCE-2 LEIBNIZIENNE À BARRE HORIZONTALE",NULL},
+/* 1DB16 */ { "CONGRUENCE-2 LEIBNIZIENNE À BARRE HORIZONTALE ET BARRE VERTICALE",NULL},
+/* 1DB17 */ { "COÏNCIDENCE LEIBNIZIENNE",NULL},
+/* 1DB18 */ { "S COUCHÉ RENVERSÉ SUR S COUCHÉ",NULL},
+/* 1DB19 */ { "SIMILARITÉ LEIBNIZIENNE",NULL},
+/* 1DB1A */ { "SIMILARITÉ-2 LEIBNIZIENNE",NULL},
+/* 1DB1B */ { "DISSIMILARITÉ LEIBNIZIENNE",NULL},
+/* 1DB1C */ { "SYMBOLE FACIT",NULL},
+/* 1DB1D */ { NULL,NULL},
+/* 1DB1E */ { NULL,NULL},
+/* 1DB1F */ { NULL,NULL},
+/* 1DB20 */ { NULL,NULL},
+/* 1DB21 */ { NULL,NULL},
+/* 1DB22 */ { NULL,NULL},
+/* 1DB23 */ { NULL,NULL},
+/* 1DB24 */ { NULL,NULL},
+/* 1DB25 */ { NULL,NULL},
+/* 1DB26 */ { NULL,NULL},
+/* 1DB27 */ { NULL,NULL},
+/* 1DB28 */ { NULL,NULL},
+/* 1DB29 */ { NULL,NULL},
+/* 1DB2A */ { NULL,NULL},
+/* 1DB2B */ { NULL,NULL},
+/* 1DB2C */ { NULL,NULL},
+/* 1DB2D */ { NULL,NULL},
+/* 1DB2E */ { NULL,NULL},
+/* 1DB2F */ { NULL,NULL},
+/* 1DB30 */ { NULL,NULL},
+/* 1DB31 */ { NULL,NULL},
+/* 1DB32 */ { NULL,NULL},
+/* 1DB33 */ { NULL,NULL},
+/* 1DB34 */ { NULL,NULL},
+/* 1DB35 */ { NULL,NULL},
+/* 1DB36 */ { NULL,NULL},
+/* 1DB37 */ { NULL,NULL},
+/* 1DB38 */ { NULL,NULL},
+/* 1DB39 */ { NULL,NULL},
+/* 1DB3A */ { NULL,NULL},
+/* 1DB3B */ { NULL,NULL},
+/* 1DB3C */ { NULL,NULL},
+/* 1DB3D */ { NULL,NULL},
+/* 1DB3E */ { NULL,NULL},
+/* 1DB3F */ { NULL,NULL},
+/* 1DB40 */ { NULL,NULL},
+/* 1DB41 */ { NULL,NULL},
+/* 1DB42 */ { NULL,NULL},
+/* 1DB43 */ { NULL,NULL},
+/* 1DB44 */ { NULL,NULL},
+/* 1DB45 */ { NULL,NULL},
+/* 1DB46 */ { NULL,NULL},
+/* 1DB47 */ { NULL,NULL},
+/* 1DB48 */ { NULL,NULL},
+/* 1DB49 */ { NULL,NULL},
+/* 1DB4A */ { NULL,NULL},
+/* 1DB4B */ { NULL,NULL},
+/* 1DB4C */ { NULL,NULL},
+/* 1DB4D */ { NULL,NULL},
+/* 1DB4E */ { NULL,NULL},
+/* 1DB4F */ { NULL,NULL},
+/* 1DB50 */ { NULL,NULL},
+/* 1DB51 */ { NULL,NULL},
+/* 1DB52 */ { NULL,NULL},
+/* 1DB53 */ { NULL,NULL},
+/* 1DB54 */ { NULL,NULL},
+/* 1DB55 */ { NULL,NULL},
+/* 1DB56 */ { NULL,NULL},
+/* 1DB57 */ { NULL,NULL},
+/* 1DB58 */ { NULL,NULL},
+/* 1DB59 */ { NULL,NULL},
+/* 1DB5A */ { NULL,NULL},
+/* 1DB5B */ { NULL,NULL},
+/* 1DB5C */ { NULL,NULL},
+/* 1DB5D */ { NULL,NULL},
+/* 1DB5E */ { NULL,NULL},
+/* 1DB5F */ { NULL,NULL},
+/* 1DB60 */ { NULL,NULL},
+/* 1DB61 */ { NULL,NULL},
+/* 1DB62 */ { NULL,NULL},
+/* 1DB63 */ { NULL,NULL},
+/* 1DB64 */ { NULL,NULL},
+/* 1DB65 */ { NULL,NULL},
+/* 1DB66 */ { NULL,NULL},
+/* 1DB67 */ { NULL,NULL},
+/* 1DB68 */ { NULL,NULL},
+/* 1DB69 */ { NULL,NULL},
+/* 1DB6A */ { NULL,NULL},
+/* 1DB6B */ { NULL,NULL},
+/* 1DB6C */ { NULL,NULL},
+/* 1DB6D */ { NULL,NULL},
+/* 1DB6E */ { NULL,NULL},
+/* 1DB6F */ { NULL,NULL},
+/* 1DB70 */ { NULL,NULL},
+/* 1DB71 */ { NULL,NULL},
+/* 1DB72 */ { NULL,NULL},
+/* 1DB73 */ { NULL,NULL},
+/* 1DB74 */ { NULL,NULL},
+/* 1DB75 */ { NULL,NULL},
+/* 1DB76 */ { NULL,NULL},
+/* 1DB77 */ { NULL,NULL},
+/* 1DB78 */ { NULL,NULL},
+/* 1DB79 */ { NULL,NULL},
+/* 1DB7A */ { NULL,NULL},
+/* 1DB7B */ { NULL,NULL},
+/* 1DB7C */ { NULL,NULL},
+/* 1DB7D */ { NULL,NULL},
+/* 1DB7E */ { NULL,NULL},
+/* 1DB7F */ { NULL,NULL},
+/* 1DB80 */ { NULL,NULL},
+/* 1DB81 */ { NULL,NULL},
+/* 1DB82 */ { NULL,NULL},
+/* 1DB83 */ { NULL,NULL},
+/* 1DB84 */ { NULL,NULL},
+/* 1DB85 */ { NULL,NULL},
+/* 1DB86 */ { NULL,NULL},
+/* 1DB87 */ { NULL,NULL},
+/* 1DB88 */ { NULL,NULL},
+/* 1DB89 */ { NULL,NULL},
+/* 1DB8A */ { NULL,NULL},
+/* 1DB8B */ { NULL,NULL},
+/* 1DB8C */ { NULL,NULL},
+/* 1DB8D */ { NULL,NULL},
+/* 1DB8E */ { NULL,NULL},
+/* 1DB8F */ { NULL,NULL},
+/* 1DB90 */ { NULL,NULL},
+/* 1DB91 */ { NULL,NULL},
+/* 1DB92 */ { NULL,NULL},
+/* 1DB93 */ { NULL,NULL},
+/* 1DB94 */ { NULL,NULL},
+/* 1DB95 */ { NULL,NULL},
+/* 1DB96 */ { NULL,NULL},
+/* 1DB97 */ { NULL,NULL},
+/* 1DB98 */ { NULL,NULL},
+/* 1DB99 */ { NULL,NULL},
+/* 1DB9A */ { NULL,NULL},
+/* 1DB9B */ { NULL,NULL},
+/* 1DB9C */ { NULL,NULL},
+/* 1DB9D */ { NULL,NULL},
+/* 1DB9E */ { NULL,NULL},
+/* 1DB9F */ { NULL,NULL},
+/* 1DBA0 */ { NULL,NULL},
+/* 1DBA1 */ { NULL,NULL},
+/* 1DBA2 */ { NULL,NULL},
+/* 1DBA3 */ { NULL,NULL},
+/* 1DBA4 */ { NULL,NULL},
+/* 1DBA5 */ { NULL,NULL},
+/* 1DBA6 */ { NULL,NULL},
+/* 1DBA7 */ { NULL,NULL},
+/* 1DBA8 */ { NULL,NULL},
+/* 1DBA9 */ { NULL,NULL},
+/* 1DBAA */ { NULL,NULL},
+/* 1DBAB */ { NULL,NULL},
+/* 1DBAC */ { NULL,NULL},
+/* 1DBAD */ { NULL,NULL},
+/* 1DBAE */ { NULL,NULL},
+/* 1DBAF */ { NULL,NULL},
+/* 1DBB0 */ { NULL,NULL},
+/* 1DBB1 */ { NULL,NULL},
+/* 1DBB2 */ { NULL,NULL},
+/* 1DBB3 */ { NULL,NULL},
+/* 1DBB4 */ { NULL,NULL},
+/* 1DBB5 */ { NULL,NULL},
+/* 1DBB6 */ { NULL,NULL},
+/* 1DBB7 */ { NULL,NULL},
+/* 1DBB8 */ { NULL,NULL},
+/* 1DBB9 */ { NULL,NULL},
+/* 1DBBA */ { NULL,NULL},
+/* 1DBBB */ { NULL,NULL},
+/* 1DBBC */ { NULL,NULL},
+/* 1DBBD */ { NULL,NULL},
+/* 1DBBE */ { NULL,NULL},
+/* 1DBBF */ { NULL,NULL},
+/* 1DBC0 */ { NULL,NULL},
+/* 1DBC1 */ { NULL,NULL},
+/* 1DBC2 */ { NULL,NULL},
+/* 1DBC3 */ { NULL,NULL},
+/* 1DBC4 */ { NULL,NULL},
+/* 1DBC5 */ { NULL,NULL},
+/* 1DBC6 */ { NULL,NULL},
+/* 1DBC7 */ { NULL,NULL},
+/* 1DBC8 */ { NULL,NULL},
+/* 1DBC9 */ { NULL,NULL},
+/* 1DBCA */ { NULL,NULL},
+/* 1DBCB */ { NULL,NULL},
+/* 1DBCC */ { NULL,NULL},
+/* 1DBCD */ { NULL,NULL},
+/* 1DBCE */ { NULL,NULL},
+/* 1DBCF */ { NULL,NULL},
+/* 1DBD0 */ { NULL,NULL},
+/* 1DBD1 */ { NULL,NULL},
+/* 1DBD2 */ { NULL,NULL},
+/* 1DBD3 */ { NULL,NULL},
+/* 1DBD4 */ { NULL,NULL},
+/* 1DBD5 */ { NULL,NULL},
+/* 1DBD6 */ { NULL,NULL},
+/* 1DBD7 */ { NULL,NULL},
+/* 1DBD8 */ { NULL,NULL},
+/* 1DBD9 */ { NULL,NULL},
+/* 1DBDA */ { NULL,NULL},
+/* 1DBDB */ { NULL,NULL},
+/* 1DBDC */ { NULL,NULL},
+/* 1DBDD */ { NULL,NULL},
+/* 1DBDE */ { NULL,NULL},
+/* 1DBDF */ { NULL,NULL},
+/* 1DBE0 */ { NULL,NULL},
+/* 1DBE1 */ { NULL,NULL},
+/* 1DBE2 */ { NULL,NULL},
+/* 1DBE3 */ { NULL,NULL},
+/* 1DBE4 */ { NULL,NULL},
+/* 1DBE5 */ { NULL,NULL},
+/* 1DBE6 */ { NULL,NULL},
+/* 1DBE7 */ { NULL,NULL},
+/* 1DBE8 */ { NULL,NULL},
+/* 1DBE9 */ { NULL,NULL},
+/* 1DBEA */ { NULL,NULL},
+/* 1DBEB */ { NULL,NULL},
+/* 1DBEC */ { NULL,NULL},
+/* 1DBED */ { NULL,NULL},
+/* 1DBEE */ { NULL,NULL},
+/* 1DBEF */ { NULL,NULL},
+/* 1DBF0 */ { NULL,NULL},
+/* 1DBF1 */ { NULL,NULL},
+/* 1DBF2 */ { NULL,NULL},
+/* 1DBF3 */ { NULL,NULL},
+/* 1DBF4 */ { NULL,NULL},
+/* 1DBF5 */ { NULL,NULL},
+/* 1DBF6 */ { NULL,NULL},
+/* 1DBF7 */ { NULL,NULL},
+/* 1DBF8 */ { NULL,NULL},
+/* 1DBF9 */ { NULL,NULL},
+/* 1DBFA */ { NULL,NULL},
+/* 1DBFB */ { NULL,NULL},
+/* 1DBFC */ { NULL,NULL},
+/* 1DBFD */ { NULL,NULL},
+/* 1DBFE */ { NULL,NULL},
+/* 1DBFF */ { NULL,NULL}
+};
+
+UN_DLL_LOCAL
 static const struct unicode_nameannot unaFR_01_DF[] = {
 /* 1DF00 */ { "LETTRE MINUSCULE LATINE DIGRAMME FENG AVEC TRILLE","	x (lettre minuscule latine digramme feng - 02A9)"},
 /* 1DF01 */ { "LETTRE MINUSCULE LATINE G CURSIF RÉFLÉCHI",NULL},
@@ -49488,10 +50460,10 @@ static const struct unicode_nameannot unaFR_01_DF[] = {
 /* 1DF07 */ { "LETTRE MINUSCULE LATINE ENG RÉFLÉCHI",NULL},
 /* 1DF08 */ { "LETTRE MINUSCULE LATINE R CULBUTÉ À LONG FÛT HAMEÇON RÉTROFLEXE",NULL},
 /* 1DF09 */ { "LETTRE MINUSCULE LATINE T CROSSE ET HAMEÇON RÉTROFLEXE","	x (lettre minuscule latine t crosse - 01AD)"},
-/* 1DF0A */ { "LETTRE LATINE CLIC RÉTROFLEXE AVEC HAMEÇON RÉTROFLEXE","	x (lettre modificative point d'exclamation haut - A71D)\n"
-	"	x (lettre modificative clic rétroflexe avec hameçon rétroflexe - 107B9)"},
-/* 1DF0B */ { "LETTRE MINUSCULE LATINE ECH DOUBLE BARRE","	x (intégrale avec deux barres horizontales - 2A0E)"},
-/* 1DF0C */ { "LETTRE MINUSCULE LATINE ECH BOUCLÉ DOUBLE BARRE",NULL},
+/* 1DF0A */ { "LETTRE LATINE CLIC RÉTROFLEXE À HAMEÇON RÉTROFLEXE","	x (lettre modificative point d'exclamation haut - A71D)\n"
+	"	x (lettre modificative clic rétroflexe à hameçon rétroflexe - 107B9)"},
+/* 1DF0B */ { "LETTRE MINUSCULE LATINE ECH À DOUBLE BARRE","	x (intégrale avec deux barres horizontales - 2A0E)"},
+/* 1DF0C */ { "LETTRE MINUSCULE LATINE ECH BOUCLÉ À DOUBLE BARRE",NULL},
 /* 1DF0D */ { "LETTRE MINUSCULE LATINE T BOUCLÉ CULBUTÉ",NULL},
 /* 1DF0E */ { "LETTRE LATINE COUP DE GLOTTE BOUCLÉ RÉFLÉCHI",NULL},
 /* 1DF0F */ { "LETTRE LATINE C BOUCLÉ ÉTIRÉ",NULL},
@@ -49511,105 +50483,120 @@ static const struct unicode_nameannot unaFR_01_DF[] = {
 /* 1DF1C */ { "LETTRE MINUSCULE LATINE DIGRAMME TECH HAMEÇON RÉTROFLEXE",NULL},
 /* 1DF1D */ { "LETTRE MINUSCULE LATINE C HAMEÇON RÉTROFLEXE",NULL},
 /* 1DF1E */ { "LETTRE MINUSCULE LATINE S BOUCLÉ",NULL},
-/* 1DF1F */ { NULL,NULL},
-/* 1DF20 */ { NULL,NULL},
-/* 1DF21 */ { NULL,NULL},
-/* 1DF22 */ { NULL,NULL},
-/* 1DF23 */ { NULL,NULL},
-/* 1DF24 */ { NULL,NULL},
+/* 1DF1F */ { "LETTRE MINUSCULE LATINE DIGRAMME D-ED",NULL},
+/* 1DF20 */ { "LETTRE MINUSCULE LATINE DIGRAMME D-LEJ",NULL},
+/* 1DF21 */ { "LETTRE MINUSCULE LATINE DIGRAMME D-LEJ HAMEÇON RÉTROFLEXE",NULL},
+/* 1DF22 */ { "LETTRE MINUSCULE LATINE DIGRAMME TL SANGLÉ",NULL},
+/* 1DF23 */ { "LETTRE MINUSCULE LATINE DIGRAMME TL SANGLÉ HAMEÇON RÉTROFLEXE",NULL},
+/* 1DF24 */ { "LETTRE MINUSCULE LATINE DIGRAMME T-THÊTA",NULL},
 /* 1DF25 */ { "LETTRE MINUSCULE LATINE D CROSSE À GAUCHE À MI-HAUTEUR",NULL},
 /* 1DF26 */ { "LETTRE MINUSCULE LATINE L CROSSE À GAUCHE À MI-HAUTEUR",NULL},
 /* 1DF27 */ { "LETTRE MINUSCULE LATINE N CROSSE À GAUCHE À MI-HAUTEUR",NULL},
 /* 1DF28 */ { "LETTRE MINUSCULE LATINE R CROSSE À GAUCHE À MI-HAUTEUR",NULL},
 /* 1DF29 */ { "LETTRE MINUSCULE LATINE S CROSSE À GAUCHE À MI-HAUTEUR",NULL},
 /* 1DF2A */ { "LETTRE MINUSCULE LATINE T CROSSE À GAUCHE À MI-HAUTEUR",NULL},
-/* 1DF2B */ { NULL,NULL},
-/* 1DF2C */ { NULL,NULL},
-/* 1DF2D */ { NULL,NULL},
-/* 1DF2E */ { NULL,NULL},
-/* 1DF2F */ { NULL,NULL},
-/* 1DF30 */ { NULL,NULL},
-/* 1DF31 */ { NULL,NULL},
-/* 1DF32 */ { NULL,NULL},
-/* 1DF33 */ { NULL,NULL},
-/* 1DF34 */ { NULL,NULL},
-/* 1DF35 */ { NULL,NULL},
-/* 1DF36 */ { NULL,NULL},
-/* 1DF37 */ { NULL,NULL},
-/* 1DF38 */ { NULL,NULL},
-/* 1DF39 */ { NULL,NULL},
-/* 1DF3A */ { NULL,NULL},
-/* 1DF3B */ { NULL,NULL},
-/* 1DF3C */ { NULL,NULL},
-/* 1DF3D */ { NULL,NULL},
-/* 1DF3E */ { NULL,NULL},
-/* 1DF3F */ { NULL,NULL},
-/* 1DF40 */ { NULL,NULL},
-/* 1DF41 */ { NULL,NULL},
-/* 1DF42 */ { NULL,NULL},
-/* 1DF43 */ { NULL,NULL},
-/* 1DF44 */ { NULL,NULL},
-/* 1DF45 */ { NULL,NULL},
-/* 1DF46 */ { NULL,NULL},
-/* 1DF47 */ { NULL,NULL},
-/* 1DF48 */ { NULL,NULL},
-/* 1DF49 */ { NULL,NULL},
-/* 1DF4A */ { NULL,NULL},
-/* 1DF4B */ { NULL,NULL},
-/* 1DF4C */ { NULL,NULL},
-/* 1DF4D */ { NULL,NULL},
-/* 1DF4E */ { NULL,NULL},
-/* 1DF4F */ { NULL,NULL},
-/* 1DF50 */ { NULL,NULL},
-/* 1DF51 */ { NULL,NULL},
-/* 1DF52 */ { NULL,NULL},
-/* 1DF53 */ { NULL,NULL},
-/* 1DF54 */ { NULL,NULL},
-/* 1DF55 */ { NULL,NULL},
-/* 1DF56 */ { NULL,NULL},
-/* 1DF57 */ { NULL,NULL},
-/* 1DF58 */ { NULL,NULL},
-/* 1DF59 */ { NULL,NULL},
-/* 1DF5A */ { NULL,NULL},
-/* 1DF5B */ { NULL,NULL},
-/* 1DF5C */ { NULL,NULL},
-/* 1DF5D */ { NULL,NULL},
-/* 1DF5E */ { NULL,NULL},
-/* 1DF5F */ { NULL,NULL},
-/* 1DF60 */ { NULL,NULL},
-/* 1DF61 */ { NULL,NULL},
-/* 1DF62 */ { NULL,NULL},
-/* 1DF63 */ { NULL,NULL},
-/* 1DF64 */ { NULL,NULL},
-/* 1DF65 */ { NULL,NULL},
-/* 1DF66 */ { NULL,NULL},
-/* 1DF67 */ { NULL,NULL},
-/* 1DF68 */ { NULL,NULL},
-/* 1DF69 */ { NULL,NULL},
-/* 1DF6A */ { NULL,NULL},
-/* 1DF6B */ { NULL,NULL},
-/* 1DF6C */ { NULL,NULL},
-/* 1DF6D */ { NULL,NULL},
-/* 1DF6E */ { NULL,NULL},
-/* 1DF6F */ { NULL,NULL},
-/* 1DF70 */ { NULL,NULL},
-/* 1DF71 */ { NULL,NULL},
-/* 1DF72 */ { NULL,NULL},
-/* 1DF73 */ { NULL,NULL},
-/* 1DF74 */ { NULL,NULL},
-/* 1DF75 */ { NULL,NULL},
-/* 1DF76 */ { NULL,NULL},
-/* 1DF77 */ { NULL,NULL},
-/* 1DF78 */ { NULL,NULL},
-/* 1DF79 */ { NULL,NULL},
-/* 1DF7A */ { NULL,NULL},
-/* 1DF7B */ { NULL,NULL},
-/* 1DF7C */ { NULL,NULL},
-/* 1DF7D */ { NULL,NULL},
-/* 1DF7E */ { NULL,NULL},
-/* 1DF7F */ { NULL,NULL},
-/* 1DF80 */ { NULL,NULL},
-/* 1DF81 */ { NULL,NULL},
+/* 1DF2B */ { "LETTRE MINUSCULE LATINE DIGRAMME DEJ BOUCLÉ",NULL},
+/* 1DF2C */ { "LETTRE MINUSCULE LATINE DIGRAMME TECH BOUCLÉ",NULL},
+/* 1DF2D */ { "LETTRE MINUSCULE LATINE D CROSSE HAMEÇON PALATAL",NULL},
+/* 1DF2E */ { "LETTRE MINUSCULE LATINE DIGRAMME DZ HAMEÇON PALATAL",NULL},
+/* 1DF2F */ { "LETTRE MINUSCULE LATINE ED HAMEÇON PALATAL",NULL},
+/* 1DF30 */ { "LETTRE LATINE PETITE CAPITALE G HAMEÇON PALATAL",NULL},
+/* 1DF31 */ { "LETTRE MINUSCULE LATINE GAMMA HAMEÇON PALATAL",NULL},
+/* 1DF32 */ { "LETTRE MINUSCULE LATINE H HAMEÇON PALATAL BARRÉ",NULL},
+/* 1DF33 */ { "LETTRE MINUSCULE LATINE PHI HAMEÇON PALATAL",NULL},
+/* 1DF34 */ { "LETTRE MINUSCULE LATINE Q HAMEÇON PALATAL",NULL},
+/* 1DF35 */ { "LETTRE LATINE PETITE CAPITALE R HAMEÇON PALATAL",NULL},
+/* 1DF36 */ { "LETTRE LATINE PETITE CAPITALE R RENVERSÉ HAMEÇON PALATAL",NULL},
+/* 1DF37 */ { "LETTRE MINUSCULE LATINE R HAMEÇON RÉTROFLEXE ET HAMEÇON PALATAL",NULL},
+/* 1DF38 */ { "LETTRE MINUSCULE LATINE DIGRAMME TS HAMEÇON PALATAL",NULL},
+/* 1DF39 */ { "LETTRE MINUSCULE LATINE V CROSSE ET HAMEÇON PALATAL",NULL},
+/* 1DF3A */ { "LETTRE LATINE FRICATIVE PHARYNGALE SONORE HAMEÇON PALATAL",NULL},
+/* 1DF3B */ { "LETTRE MINUSCULE LATINE BÊTA HAMEÇON PALATAL",NULL},
+/* 1DF3C */ { "LETTRE MINUSCULE LATINE THÊTA HAMEÇON PALATAL",NULL},
+/* 1DF3D */ { "LETTRE MINUSCULE LATINE KHI HAMEÇON PALATAL",NULL},
+/* 1DF3E */ { "LETTRE MINUSCULE LATINE H CULBUTÉ BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF3F */ { "LETTRE MINUSCULE LATINE W BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF40 */ { "LETTRE MAJUSCULE LATINE A BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF41 */ { "LETTRE MINUSCULE LATINE A BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF42 */ { "LETTRE MINUSCULE LATINE O OUVERT BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF43 */ { "LETTRE LATINE PETITE CAPITALE E BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF44 */ { "LETTRE MINUSCULE LATINE E OUVERT BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF45 */ { "LETTRE MINUSCULE LATINE G HAMEÇON PALATAL BARRÉ",NULL},
+/* 1DF46 */ { "LETTRE MINUSCULE LATINE H BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF47 */ { "LETTRE MINUSCULE LATINE H CROSSE BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF48 */ { "LETTRE MAJUSCULE LATINE K BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF49 */ { "LETTRE MINUSCULE LATINE K BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4A */ { "LETTRE MAJUSCULE LATINE M BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4B */ { "LETTRE MINUSCULE LATINE M BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4C */ { "LETTRE MINUSCULE LATINE M HAMEÇON BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4D */ { "LETTRE MAJUSCULE LATINE N BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4E */ { "LETTRE MINUSCULE LATINE N BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF4F */ { "LETTRE MINUSCULE LATINE ENG BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF50 */ { "LETTRE MINUSCULE LATINE R CULBUTÉ BARRÉ",NULL},
+/* 1DF51 */ { "LETTRE MAJUSCULE LATINE V BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF52 */ { "LETTRE MINUSCULE LATINE V BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF53 */ { "LETTRE MINUSCULE LATINE OMÉGA FERMÉ BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF54 */ { "LETTRE MINUSCULE LATINE KHI BARRÉ HORIZONTALEMENT",NULL},
+/* 1DF55 */ { "LETTRE MINUSCULE LATINE Y À BARRE BASSE",NULL},
+/* 1DF56 */ { "LETTRE LATINE COUP DE GLOTTE À DOUBLE BARRE",NULL},
+/* 1DF57 */ { "LETTRE MINUSCULE LATINE R CROSSE À GAUCHE À MI-HAUTEUR CULBUTÉ","	x (lettre minuscule latine r crosse à gauche à mi-hauteur - 1DF28)"},
+/* 1DF58 */ { "LETTRE MINUSCULE LATINE O SCINDÉ","	x (lettre minuscule latine moitié supérieure de o - 1D16)\n"
+	"	x (lettre minuscule latine moitié inférieure de o - 1D17)"},
+/* 1DF59 */ { "LETTRE MINUSCULE LATINE U SCINDÉ",NULL},
+/* 1DF5A */ { "LETTRE MINUSCULE LATINE DEMI-A","	* la forme se situe entre 0061 et 0251"},
+/* 1DF5B */ { "LETTRE MINUSCULE LATINE DIGRAMME C ÉTIRÉ H",NULL},
+/* 1DF5C */ { "LETTRE MINUSCULE LATINE EE LUNAIRE",NULL},
+/* 1DF5D */ { "LETTRE MINUSCULE LATINE IE",NULL},
+/* 1DF5E */ { "LETTRE MINUSCULE LATINE DIGRAMME OI","	x (lettre minuscule latine gha - 01A3)"},
+/* 1DF5F */ { "LETTRE MINUSCULE LATINE DIGRAMME OU","	x (lettre minuscule latine ou - 0223)"},
+/* 1DF60 */ { "LETTRE MINUSCULE LATINE OMÉGA À ŒILLET","	x (lettre minuscule latine oo - A74F)"},
+/* 1DF61 */ { "LETTRE MINUSCULE LATINE R À LIAISON GAUCHE",NULL},
+/* 1DF62 */ { "LETTRE MINUSCULE LATINE DIGRAMME ECH-H",NULL},
+/* 1DF63 */ { "LETTRE MINUSCULE LATINE DIGRAMME T ÉTIRÉ H",NULL},
+/* 1DF64 */ { "LETTRE MINUSCULE LATINE DIGRAMME T RÉFLÉCHI H",NULL},
+/* 1DF65 */ { "LETTRE MINUSCULE LATINE DIGRAMME WH",NULL},
+/* 1DF66 */ { "LETTRE MINUSCULE LATINE Z RÉFLÉCHI",NULL},
+/* 1DF67 */ { "LETTRE MINUSCULE LATINE LEJ BOUCLÉ",NULL},
+/* 1DF68 */ { "LETTRE MAJUSCULE LATINE A PHONOTYPIQUE À VOLUTE",NULL},
+/* 1DF69 */ { "LETTRE MINUSCULE LATINE A PHONOTYPIQUE À VOLUTE","	= lettre minuscule latine a à queue en crochet\n"
+	"	* les variantes de glyphe peuvent présenter un œillet supérieur au lieu d'une queue en crochet\n"
+	"	x (lettre minuscule latine a hameçon rétroflexe - 1D8F)"},
+/* 1DF6A */ { "LETTRE MAJUSCULE LATINE A PHONOTYPIQUE À SOMMET ARRONDI",NULL},
+/* 1DF6B */ { "LETTRE MINUSCULE LATINE A PHONOTYPIQUE À SOMMET ARRONDI","	* les formes italique et manuscrite ne présentent généralement pas de « a » réfléchi\n"
+	"	* également pour le malayalam romanisé"},
+/* 1DF6C */ { "LETTRE MAJUSCULE LATINE SCRUPULE RÉFLÉCHI","	* désigne le son [tʃ] dans l'alphabet phonotypique anglais\n"
+	"	* désigne le son [e] dans l'alphabet de Metelko (pour l'écriture du slovène)\n"
+	"	x (lettre majuscule cyrillique ié ukrainien - 0404)\n"
+	"	x (scrupule - 2108)\n"
+	"	x (lettre majuscule latine c rayé - A792)"},
+/* 1DF6D */ { "LETTRE MINUSCULE LATINE SCRUPULE RÉFLÉCHI","	x (symbole grec epsilon lunaire - 03F5)"},
+/* 1DF6E */ { "LETTRE MAJUSCULE LATINE DIPHTONGUE AÏ PHONOTYPIQUE","	x (lettre majuscule latine i barré - 0197)\n"
+	"	x (croix de jérusalem - 2629)\n"
+	"	x (croix de malte - 2720)"},
+/* 1DF6F */ { "LETTRE MINUSCULE LATINE DIPHTONGUE AÏ PHONOTYPIQUE","	* également pour le malayalam romanisé\n"
+	"	* les variantes de glyphe peuvent présenter une queue en crochet au lieu d'un jambage courbe\n"
+	"	* les formes manuscrites peuvent présenter une grande barre transversale comme la forme majuscule"},
+/* 1DF70 */ { "LETTRE MINUSCULE LATINE I À QUEUE ENROULÉE INFÉRIEURE","	* la forme italique peut présenter la queue enroulée en bas à droite\n"
+	"	x (lettre minuscule latine r culbuté - 0279)"},
+/* 1DF71 */ { "LETTRE MINUSCULE LATINE I ÉTIRÉ","	* également utilisée dans la transcription phonétique Dania"},
+/* 1DF72 */ { "LETTRE MAJUSCULE LATINE O À BOUCLE","	* la forme italique peut avoir la boucle dirigée vers la gauche"},
+/* 1DF73 */ { "LETTRE MINUSCULE LATINE O À BOUCLE","	* également pour le malayalam romanisé"},
+/* 1DF74 */ { "LETTRE MAJUSCULE LATINE OMÉGA FERMÉ À LONGUE HAMPE","	x (lettre majuscule latine oo - A74E)\n"
+	"	x (lettre majuscule latine oméga fermé - A7DD)"},
+/* 1DF75 */ { "LETTRE MINUSCULE LATINE OMÉGA FERMÉ À LONGUE HAMPE","	x (lettre minuscule latine oméga fermé - 0277)"},
+/* 1DF76 */ { "LETTRE MAJUSCULE LATINE OMÉGA FERMÉ RENVERSÉ",NULL},
+/* 1DF77 */ { "LETTRE MINUSCULE LATINE OMÉGA FERMÉ RENVERSÉ",NULL},
+/* 1DF78 */ { "LETTRE MAJUSCULE LATINE TH PHONOTYPIQUE",NULL},
+/* 1DF79 */ { "LETTRE MINUSCULE LATINE TH PHONOTYPIQUE",NULL},
+/* 1DF7A */ { "LETTRE MAJUSCULE LATINE U À QUEUE EN CROCHET","	* la queue en crochet peut prendre la forme de la queue d'un Q majuscule"},
+/* 1DF7B */ { "LETTRE MINUSCULE LATINE U À QUEUE EN CROCHET","	x (lettre minuscule latine u hameçon rétroflexe - 1D99)\n"
+	"	* également pour le malayalam romanisé"},
+/* 1DF7C */ { "LETTRE MAJUSCULE LATINE U À ENCOCHE INFÉRIEURE",NULL},
+/* 1DF7D */ { "LETTRE MINUSCULE LATINE U À ENCOCHE INFÉRIEURE","	x (lettre minuscule latine ui - AB50)"},
+/* 1DF7E */ { "LETTRE MAJUSCULE LATINE U RÉFLÉCHI",NULL},
+/* 1DF7F */ { "LETTRE MINUSCULE LATINE U RÉFLÉCHI",NULL},
+/* 1DF80 */ { "LETTRE MAJUSCULE LATINE A À BARRE SUPÉRIEURE",NULL},
+/* 1DF81 */ { "LETTRE MAJUSCULE LATINE E À BARRE SUPÉRIEURE COURBE",NULL},
 /* 1DF82 */ { NULL,NULL},
 /* 1DF83 */ { NULL,NULL},
 /* 1DF84 */ { NULL,NULL},
@@ -49624,13 +50611,36 @@ static const struct unicode_nameannot unaFR_01_DF[] = {
 /* 1DF8D */ { NULL,NULL},
 /* 1DF8E */ { NULL,NULL},
 /* 1DF8F */ { NULL,NULL},
-/* 1DF90 */ { NULL,NULL},
-/* 1DF91 */ { NULL,NULL},
-/* 1DF92 */ { NULL,NULL},
-/* 1DF93 */ { NULL,NULL},
-/* 1DF94 */ { NULL,NULL},
-/* 1DF95 */ { NULL,NULL},
-/* 1DF96 */ { NULL,NULL},
+/* 1DF90 */ { "LETTRE MINUSCULE LATINE C À PETITE BARRE OBLIQUE","	= cubus\n"
+	"	* désigne le cube de l'inconnue"},
+/* 1DF91 */ { "LETTRE MINUSCULE LATINE C À CÉDILLE ŒILLETÉE","	= census\n"
+	"	* désigne le carré de l'inconnue"},
+/* 1DF92 */ { "LETTRE MINUSCULE LATINE C À ŒILLET DROIT","	= cubus\n"
+	"	* désigne le cube de l'inconnue\n"
+	"	x (lettre minuscule latine is - A76D)"},
+/* 1DF93 */ { "LETTRE MINUSCULE LATINE D ROTUNDA À ŒILLET CROISÉ DESCENDANT","	= dragma\n"
+	"	* désigne le nombre ou la constante\n"
+	"	x (lettre minuscule latine delta - 1E9F)\n"
+	"	x (symbole pfennig - 20B0)\n"
+	"	x (lettre minuscule latine d insulaire - A77A)"},
+/* 1DF94 */ { "LETTRE MINUSCULE LATINE R ROTUNDA À ŒILLET","	= res, radix\n"
+	"	* désigne l'inconnue\n"
+	"	x (racine carrée - 221A)\n"
+	"	x (lettre minuscule latine r rotunda - A75B)\n"
+	"	x (lettre minuscule latine rum rotunda - A75D)\n"
+	"	x (lettre latine petite capitale rum - A776)"},
+/* 1DF95 */ { "LIGATURE MINUSCULE LATINE S LONG À S DESCENDANT","	= sursolidum\n"
+	"	* désigne la cinquième puissance de l'inconnue\n"
+	"	x (lettre minuscule latine s dur - 00DF)\n"
+	"	x (lettre minuscule latine s long - 017F)\n"
+	"	x (lettre minuscule latine s moyen scots - A7D7)\n"
+	"	x (ligature minuscule mathématique italique s long à s descendant - 1D6A6)\n"
+	"	# 00DF lettre minuscule latine s dur"},
+/* 1DF96 */ { "LETTRE MINUSCULE LATINE S LONG À ŒILLET SUPÉRIEUR","	= sursolidum\n"
+	"	* désigne la cinquième puissance de l'inconnue\n"
+	"	x (lettre minuscule latine s long - 017F)\n"
+	"	x (lettre minuscule latine s long à barre diagonale - 1E9C)\n"
+	"	x (lettre minuscule latine s long à barre haute - 1E9D)"},
 /* 1DF97 */ { NULL,NULL},
 /* 1DF98 */ { NULL,NULL},
 /* 1DF99 */ { NULL,NULL},
@@ -49685,57 +50695,58 @@ static const struct unicode_nameannot unaFR_01_DF[] = {
 /* 1DFCA */ { NULL,NULL},
 /* 1DFCB */ { NULL,NULL},
 /* 1DFCC */ { NULL,NULL},
-/* 1DFCD */ { NULL,NULL},
-/* 1DFCE */ { NULL,NULL},
-/* 1DFCF */ { NULL,NULL},
-/* 1DFD0 */ { NULL,NULL},
-/* 1DFD1 */ { NULL,NULL},
-/* 1DFD2 */ { NULL,NULL},
-/* 1DFD3 */ { NULL,NULL},
-/* 1DFD4 */ { NULL,NULL},
-/* 1DFD5 */ { NULL,NULL},
-/* 1DFD6 */ { NULL,NULL},
-/* 1DFD7 */ { NULL,NULL},
-/* 1DFD8 */ { NULL,NULL},
-/* 1DFD9 */ { NULL,NULL},
-/* 1DFDA */ { NULL,NULL},
-/* 1DFDB */ { NULL,NULL},
-/* 1DFDC */ { NULL,NULL},
-/* 1DFDD */ { NULL,NULL},
-/* 1DFDE */ { NULL,NULL},
-/* 1DFDF */ { NULL,NULL},
-/* 1DFE0 */ { NULL,NULL},
-/* 1DFE1 */ { NULL,NULL},
-/* 1DFE2 */ { NULL,NULL},
-/* 1DFE3 */ { NULL,NULL},
-/* 1DFE4 */ { NULL,NULL},
-/* 1DFE5 */ { NULL,NULL},
-/* 1DFE6 */ { NULL,NULL},
-/* 1DFE7 */ { NULL,NULL},
-/* 1DFE8 */ { NULL,NULL},
-/* 1DFE9 */ { NULL,NULL},
-/* 1DFEA */ { NULL,NULL},
-/* 1DFEB */ { NULL,NULL},
-/* 1DFEC */ { NULL,NULL},
-/* 1DFED */ { NULL,NULL},
-/* 1DFEE */ { NULL,NULL},
-/* 1DFEF */ { NULL,NULL},
-/* 1DFF0 */ { NULL,NULL},
-/* 1DFF1 */ { NULL,NULL},
-/* 1DFF2 */ { NULL,NULL},
-/* 1DFF3 */ { NULL,NULL},
-/* 1DFF4 */ { NULL,NULL},
-/* 1DFF5 */ { NULL,NULL},
-/* 1DFF6 */ { NULL,NULL},
-/* 1DFF7 */ { NULL,NULL},
-/* 1DFF8 */ { NULL,NULL},
-/* 1DFF9 */ { NULL,NULL},
-/* 1DFFA */ { NULL,NULL},
-/* 1DFFB */ { NULL,NULL},
-/* 1DFFC */ { NULL,NULL},
-/* 1DFFD */ { NULL,NULL},
-/* 1DFFE */ { NULL,NULL},
-/* 1DFFF */ { NULL,NULL}
+/* 1DFCD */ { "LETTRE MODIFICATIVE R CULBUTÉ À CROCHET GAUCHE MÉDIAN MINUSCULE","	# <exp> 1DF57"},
+/* 1DFCE */ { "LETTRE MODIFICATIVE O SCINDÉ MINUSCULE","	# <exp> 1DF58"},
+/* 1DFCF */ { "LETTRE MODIFICATIVE U SCINDÉ MINUSCULE","	# <exp> 1DF59"},
+/* 1DFD0 */ { "INDICE LETTRE MINUSCULE GAMMA SOUSCRIT","	# <indice> 0263"},
+/* 1DFD1 */ { "LETTRE MODIFICATIVE P PETITE CAPITALE","	# <exp> 1D18"},
+/* 1DFD2 */ { "LETTRE MODIFICATIVE B BARRÉ MINUSCULE","	# <exp> 0180"},
+/* 1DFD3 */ { "LETTRE MODIFICATIVE D BARRÉ MINUSCULE","	# <exp> 0111"},
+/* 1DFD4 */ { "LETTRE MODIFICATIVE G BARRÉ MINUSCULE","	# <exp> 01E5"},
+/* 1DFD5 */ { "LETTRE MODIFICATIVE L BARRÉ MINUSCULE","	# <exp> 0142"},
+/* 1DFD6 */ { "LETTRE MODIFICATIVE L RAYÉ MINUSCULE","	# <exp> 019A"},
+/* 1DFD7 */ { "LETTRE MODIFICATIVE R CULBUTÉ BARRÉ MINUSCULE","	# <exp> 1DF50"},
+/* 1DFD8 */ { "LETTRE MODIFICATIVE H CULBUTÉ BARRÉ HORIZONTALEMENT MINUSCULE","	# <exp> 1DF3E"},
+/* 1DFD9 */ { "LETTRE MODIFICATIVE J BARRÉ MINUSCULE","	# <exp> 0249"},
+/* 1DFDA */ { "LETTRE MODIFICATIVE UPSILON BARRÉ MINUSCULE","	# <exp> 1D7F"},
+/* 1DFDB */ { "LETTRE MODIFICATIVE W BARRÉ HORIZONTALEMENT MINUSCULE","	# <exp> 1DF3F"},
+/* 1DFDC */ { "LETTRE MODIFICATIVE N À LONG FÛT À DROITE MINUSCULE","	# <exp> 019E"},
+/* 1DFDD */ { "LETTRE MODIFICATIVE R À LONG FÛT MINUSCULE","	# <exp> 027C"},
+/* 1DFDE */ { "LETTRE MODIFICATIVE DIGRAMME DB MINUSCULE","	# <exp> 0238"},
+/* 1DFDF */ { "LETTRE MODIFICATIVE DIGRAMME QP MINUSCULE","	# <exp> 0239"},
+/* 1DFE0 */ { "LETTRE MODIFICATIVE DIGRAMME DEJ BOUCLÉ MINUSCULE","	# <exp> 1DF2B"},
+/* 1DFE1 */ { "LETTRE MODIFICATIVE DIGRAMME DEJ HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1DF19"},
+/* 1DFE2 */ { "LETTRE MODIFICATIVE ECH BOUCLÉ MINUSCULE","	# <exp> 0286"},
+/* 1DFE3 */ { "LETTRE MODIFICATIVE ECH HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1D98"},
+/* 1DFE4 */ { "LETTRE MODIFICATIVE DIGRAMME TECH BOUCLÉ MINUSCULE","	# <exp> 1DF2C"},
+/* 1DFE5 */ { "LETTRE MODIFICATIVE DIGRAMME TECH HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1DF1C"},
+/* 1DFE6 */ { "LETTRE MODIFICATIVE EJ BOUCLÉ MINUSCULE","	# <exp> 0293"},
+/* 1DFE7 */ { "LETTRE MODIFICATIVE EJ HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1D9A"},
+/* 1DFE8 */ { "LETTRE MODIFICATIVE D PETITE CAPITALE","	# <exp> 1D05"},
+/* 1DFE9 */ { "LETTRE MODIFICATIVE A PETITE CAPITALE","	# <exp> 1D00"},
+/* 1DFEA */ { "LETTRE MODIFICATIVE E PETITE CAPITALE","	# <exp> 1D07"},
+/* 1DFEB */ { "LETTRE MODIFICATIVE R SANS OBIT RÉFLÉCHI MINUSCULE","	# <exp> 027F"},
+/* 1DFEC */ { "LETTRE MODIFICATIVE R SANS OBIT RÉFLÉCHI HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 0285"},
+/* 1DFED */ { "LETTRE MODIFICATIVE H HAMEÇON RÉTROFLEXE CULBUTÉ MINUSCULE","	# <exp> 02AE"},
+/* 1DFEE */ { "LETTRE MODIFICATIVE H HAMEÇON RÉTROFLEXE ET CROSSE CULBUTÉ MINUSCULE","	# <exp> 02AF"},
+/* 1DFEF */ { "LETTRE MODIFICATIVE D BOUCLÉ MINUSCULE","	# <exp> 0221"},
+/* 1DFF0 */ { "LETTRE MODIFICATIVE L BOUCLÉ MINUSCULE","	# <exp> 0234"},
+/* 1DFF1 */ { "LETTRE MODIFICATIVE N BOUCLÉ MINUSCULE","	# <exp> 0235"},
+/* 1DFF2 */ { "LETTRE MODIFICATIVE T BOUCLÉ MINUSCULE","	# <exp> 0236"},
+/* 1DFF3 */ { "LETTRE MODIFICATIVE PSI GREC MINUSCULE","	x (lettre modificative clic rétroflexe à hameçon rétroflexe - 107B9)\n"
+	"	# <exp> 03C8"},
+/* 1DFF4 */ { "LETTRE MODIFICATIVE OMÉGA GREC MINUSCULE","	# <exp> 03C9"},
+/* 1DFF5 */ { "LETTRE MODIFICATIVE D HAMEÇON PALATAL MINUSCULE","	# <exp> 1D81"},
+/* 1DFF6 */ { "LETTRE MODIFICATIVE H HAMEÇON PALATAL MINUSCULE","	# <exp> A795"},
+/* 1DFF7 */ { "LETTRE MODIFICATIVE N HAMEÇON PALATAL MINUSCULE","	# <exp> 1D87"},
+/* 1DFF8 */ { "LETTRE MODIFICATIVE S HAMEÇON PALATAL MINUSCULE","	# <exp> 1D8A"},
+/* 1DFF9 */ { "LETTRE MODIFICATIVE Z HAMEÇON PALATAL MINUSCULE","	# <exp> 1D8E"},
+/* 1DFFA */ { "LETTRE MODIFICATIVE C CROSSE MINUSCULE","	# <exp> 0188"},
+/* 1DFFB */ { "LETTRE MODIFICATIVE K CROSSE MINUSCULE","	# <exp> 0199"},
+/* 1DFFC */ { "LETTRE MODIFICATIVE P CROSSE MINUSCULE","	# <exp> 01A5"},
+/* 1DFFD */ { "LETTRE MODIFICATIVE Q CROSSE MINUSCULE","	# <exp> 02A0"},
+/* 1DFFE */ { "LETTRE MODIFICATIVE T CROSSE MINUSCULE","	# <exp> 01AD"},
+/* 1DFFF */ { "LETTRE MODIFICATIVE T CROSSE ET HAMEÇON RÉTROFLEXE MINUSCULE","	# <exp> 1DF09"}
 };
 
 UN_DLL_LOCAL
@@ -49788,68 +50799,68 @@ static const struct unicode_nameannot unaFR_01_E0[] = {
 /* 1E02D */ { NULL,NULL},
 /* 1E02E */ { NULL,NULL},
 /* 1E02F */ { NULL,NULL},
-/* 1E030 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE A","	# <exp> 0430"},
-/* 1E031 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE BÉ","	# <exp> 0431"},
-/* 1E032 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE VÉ","	# <exp> 0432"},
-/* 1E033 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE GUÉ","	# <exp> 0433"},
-/* 1E034 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE DÉ","	# <exp> 0434"},
-/* 1E035 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE IÉ","	# <exp> 0435"},
-/* 1E036 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE JÉ","	# <exp> 0436"},
-/* 1E037 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE ZÉ","	# <exp> 0437"},
-/* 1E038 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE I","	# <exp> 0438"},
-/* 1E039 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE KA","	# <exp> 043A"},
-/* 1E03A */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE ELLE","	# <exp> 043B"},
-/* 1E03B */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE EMME","	# <exp> 043C"},
-/* 1E03C */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE O","	# <exp> 043E"},
-/* 1E03D */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE PÉ","	# <exp> 043F"},
-/* 1E03E */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE ERRE","	# <exp> 0440"},
-/* 1E03F */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE ESSE","	# <exp> 0441"},
-/* 1E040 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE TÉ","	# <exp> 0442"},
-/* 1E041 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE OU","	# <exp> 0443"},
-/* 1E042 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE EFFE","	# <exp> 0444"},
-/* 1E043 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE KHA","	# <exp> 0445"},
-/* 1E044 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE TSÉ","	# <exp> 0446"},
-/* 1E045 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE TCHÉ","	# <exp> 0447"},
-/* 1E046 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE CHA","	# <exp> 0448"},
-/* 1E047 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE YÉROU","	# <exp> 044B"},
-/* 1E048 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE É","	# <exp> 044D"},
-/* 1E049 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE IOU","	# <exp> 044E"},
-/* 1E04A */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE DZZÉ","	# <exp> A689"},
-/* 1E04B */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE SCHWA","	# <exp> 04D9"},
-/* 1E04C */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE I BIÉLORUSSE-UKRAINIEN","	# <exp> 0456"},
-/* 1E04D */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE YÉ","	# <exp> 0458"},
-/* 1E04E */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE O BARRÉ","	# <exp> 04E9"},
-/* 1E04F */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE OU DROIT","	# <exp> 04AF"},
-/* 1E050 */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE PALOTCHKA","	# <exp> 04CF"},
-/* 1E051 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE A","	# <souscrite> 0430"},
-/* 1E052 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE BÉ","	# <souscrite> 0431"},
-/* 1E053 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE VÉ","	# <souscrite> 0432"},
-/* 1E054 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE GUÉ","	# <souscrite> 0433"},
-/* 1E055 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DÉ","	# <souscrite> 0434"},
-/* 1E056 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE IÉ","	# <souscrite> 0435"},
-/* 1E057 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE JÉ","	# <souscrite> 0436"},
-/* 1E058 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ZÉ","	# <souscrite> 0437"},
-/* 1E059 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE I","	# <souscrite> 0438"},
-/* 1E05A */ { "INDICE LETTRE MINUSCULE CYRILLIQUE KA","	# <souscrite> 043A"},
-/* 1E05B */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ELLE","	# <souscrite> 043B"},
-/* 1E05C */ { "INDICE LETTRE MINUSCULE CYRILLIQUE O","	# <souscrite> 043E"},
-/* 1E05D */ { "INDICE LETTRE MINUSCULE CYRILLIQUE PÉ","	# <souscrite> 043F"},
-/* 1E05E */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ESSE","	# <souscrite> 0441"},
-/* 1E05F */ { "INDICE LETTRE MINUSCULE CYRILLIQUE OU","	# <souscrite> 0443"},
-/* 1E060 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE EFFE","	# <souscrite> 0444"},
-/* 1E061 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE KHA","	# <souscrite> 0445"},
-/* 1E062 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE TSÉ","	# <souscrite> 0446"},
-/* 1E063 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE TCHÉ","	# <souscrite> 0447"},
-/* 1E064 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE CHA","	# <souscrite> 0448"},
-/* 1E065 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE SIGNE DUR","	# <souscrite> 044A"},
-/* 1E066 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE YÉROU","	# <souscrite> 044B"},
-/* 1E067 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE GUÉ HAMPÉ","	# <souscrite> 0491"},
-/* 1E068 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE I BIÉLORUSSE-UKRAINIEN","	# <souscrite> 0456"},
-/* 1E069 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DZÉ","	# <souscrite> 0455"},
-/* 1E06A */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DJÉ","	# <souscrite> 045F"},
-/* 1E06B */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE ESSE CRAMPON","	# <exp> 04AB"},
-/* 1E06C */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE YÉROU À YER POSTÉRIEUR","	# <exp> A651"},
-/* 1E06D */ { "LETTRE MODIFICATIVE CYRILLIQUE MINUSCULE OU DROIT BARRÉ","	# <exp> 04B1"},
+/* 1E030 */ { "LETTRE MODIFICATIVE A MINUSCULE CYRILLIQUE","	# <exp> 0430"},
+/* 1E031 */ { "LETTRE MODIFICATIVE BÉ MINUSCULE CYRILLIQUE","	# <exp> 0431"},
+/* 1E032 */ { "LETTRE MODIFICATIVE VÉ MINUSCULE CYRILLIQUE","	# <exp> 0432"},
+/* 1E033 */ { "LETTRE MODIFICATIVE GUÉ MINUSCULE CYRILLIQUE","	# <exp> 0433"},
+/* 1E034 */ { "LETTRE MODIFICATIVE DÉ MINUSCULE CYRILLIQUE","	# <exp> 0434"},
+/* 1E035 */ { "LETTRE MODIFICATIVE IÉ MINUSCULE CYRILLIQUE","	# <exp> 0435"},
+/* 1E036 */ { "LETTRE MODIFICATIVE JÉ MINUSCULE CYRILLIQUE","	# <exp> 0436"},
+/* 1E037 */ { "LETTRE MODIFICATIVE ZÉ MINUSCULE CYRILLIQUE","	# <exp> 0437"},
+/* 1E038 */ { "LETTRE MODIFICATIVE I MINUSCULE CYRILLIQUE","	# <exp> 0438"},
+/* 1E039 */ { "LETTRE MODIFICATIVE KA MINUSCULE CYRILLIQUE","	# <exp> 043A"},
+/* 1E03A */ { "LETTRE MODIFICATIVE ELLE MINUSCULE CYRILLIQUE","	# <exp> 043B"},
+/* 1E03B */ { "LETTRE MODIFICATIVE EMME MINUSCULE CYRILLIQUE","	# <exp> 043C"},
+/* 1E03C */ { "LETTRE MODIFICATIVE O MINUSCULE CYRILLIQUE","	# <exp> 043E"},
+/* 1E03D */ { "LETTRE MODIFICATIVE PÉ MINUSCULE CYRILLIQUE","	# <exp> 043F"},
+/* 1E03E */ { "LETTRE MODIFICATIVE ERRE MINUSCULE CYRILLIQUE","	# <exp> 0440"},
+/* 1E03F */ { "LETTRE MODIFICATIVE ESSE MINUSCULE CYRILLIQUE","	# <exp> 0441"},
+/* 1E040 */ { "LETTRE MODIFICATIVE TÉ MINUSCULE CYRILLIQUE","	# <exp> 0442"},
+/* 1E041 */ { "LETTRE MODIFICATIVE OU MINUSCULE CYRILLIQUE","	# <exp> 0443"},
+/* 1E042 */ { "LETTRE MODIFICATIVE EFFE MINUSCULE CYRILLIQUE","	# <exp> 0444"},
+/* 1E043 */ { "LETTRE MODIFICATIVE KHA MINUSCULE CYRILLIQUE","	# <exp> 0445"},
+/* 1E044 */ { "LETTRE MODIFICATIVE TSÉ MINUSCULE CYRILLIQUE","	# <exp> 0446"},
+/* 1E045 */ { "LETTRE MODIFICATIVE TCHÉ MINUSCULE CYRILLIQUE","	# <exp> 0447"},
+/* 1E046 */ { "LETTRE MODIFICATIVE CHA MINUSCULE CYRILLIQUE","	# <exp> 0448"},
+/* 1E047 */ { "LETTRE MODIFICATIVE YÉROU MINUSCULE CYRILLIQUE","	# <exp> 044B"},
+/* 1E048 */ { "LETTRE MODIFICATIVE É MINUSCULE CYRILLIQUE","	# <exp> 044D"},
+/* 1E049 */ { "LETTRE MODIFICATIVE IOU MINUSCULE CYRILLIQUE","	# <exp> 044E"},
+/* 1E04A */ { "LETTRE MODIFICATIVE DZZÉ MINUSCULE CYRILLIQUE","	# <exp> A689"},
+/* 1E04B */ { "LETTRE MODIFICATIVE SCHWA MINUSCULE CYRILLIQUE","	# <exp> 04D9"},
+/* 1E04C */ { "LETTRE MODIFICATIVE I BIÉLORUSSE-UKRAINIEN MINUSCULE CYRILLIQUE","	# <exp> 0456"},
+/* 1E04D */ { "LETTRE MODIFICATIVE YÉ MINUSCULE CYRILLIQUE","	# <exp> 0458"},
+/* 1E04E */ { "LETTRE MODIFICATIVE O BARRÉ MINUSCULE CYRILLIQUE","	# <exp> 04E9"},
+/* 1E04F */ { "LETTRE MODIFICATIVE OU DROIT MINUSCULE CYRILLIQUE","	# <exp> 04AF"},
+/* 1E050 */ { "LETTRE MODIFICATIVE PALOTCHKA MINUSCULE CYRILLIQUE","	# <exp> 04CF"},
+/* 1E051 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE A","	# <indice> 0430"},
+/* 1E052 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE BÉ","	# <indice> 0431"},
+/* 1E053 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE VÉ","	# <indice> 0432"},
+/* 1E054 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE GUÉ","	# <indice> 0433"},
+/* 1E055 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DÉ","	# <indice> 0434"},
+/* 1E056 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE IÉ","	# <indice> 0435"},
+/* 1E057 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE JÉ","	# <indice> 0436"},
+/* 1E058 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ZÉ","	# <indice> 0437"},
+/* 1E059 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE I","	# <indice> 0438"},
+/* 1E05A */ { "INDICE LETTRE MINUSCULE CYRILLIQUE KA","	# <indice> 043A"},
+/* 1E05B */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ELLE","	# <indice> 043B"},
+/* 1E05C */ { "INDICE LETTRE MINUSCULE CYRILLIQUE O","	# <indice> 043E"},
+/* 1E05D */ { "INDICE LETTRE MINUSCULE CYRILLIQUE PÉ","	# <indice> 043F"},
+/* 1E05E */ { "INDICE LETTRE MINUSCULE CYRILLIQUE ESSE","	# <indice> 0441"},
+/* 1E05F */ { "INDICE LETTRE MINUSCULE CYRILLIQUE OU","	# <indice> 0443"},
+/* 1E060 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE EFFE","	# <indice> 0444"},
+/* 1E061 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE KHA","	# <indice> 0445"},
+/* 1E062 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE TSÉ","	# <indice> 0446"},
+/* 1E063 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE TCHÉ","	# <indice> 0447"},
+/* 1E064 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE CHA","	# <indice> 0448"},
+/* 1E065 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE SIGNE DUR","	# <indice> 044A"},
+/* 1E066 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE YÉROU","	# <indice> 044B"},
+/* 1E067 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE GUÉ HAMPÉ","	# <indice> 0491"},
+/* 1E068 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE I BIÉLORUSSE-UKRAINIEN","	# <indice> 0456"},
+/* 1E069 */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DZÉ","	# <indice> 0455"},
+/* 1E06A */ { "INDICE LETTRE MINUSCULE CYRILLIQUE DJÉ","	# <indice> 045F"},
+/* 1E06B */ { "LETTRE MODIFICATIVE ESSE CRAMPON MINUSCULE CYRILLIQUE","	# <exp> 04AB"},
+/* 1E06C */ { "LETTRE MODIFICATIVE YÉROU À YER POSTÉRIEUR MINUSCULE CYRILLIQUE","	# <exp> A651"},
+/* 1E06D */ { "LETTRE MODIFICATIVE OU DROIT BARRÉ MINUSCULE CYRILLIQUE","	# <exp> 04B1"},
 /* 1E06E */ { NULL,NULL},
 /* 1E06F */ { NULL,NULL},
 /* 1E070 */ { NULL,NULL},
@@ -52805,7 +53816,8 @@ static const struct unicode_nameannot unaFR_01_EE[] = {
 /* 1EE82 */ { "SYMBOLE MATHÉMATIQUE ARABE DJÎM BOUCLÉ","	# <police> 062C lettre arabe djîm"},
 /* 1EE83 */ { "SYMBOLE MATHÉMATIQUE ARABE DAL BOUCLÉ","	# <police> 062F lettre arabe dal"},
 /* 1EE84 */ { "SYMBOLE MATHÉMATIQUE ARABE HÉ' BOUCLÉ","	# <police> 0647 lettre arabe hé'"},
-/* 1EE85 */ { "SYMBOLE MATHÉMATIQUE ARABE WAW BOUCLÉ","	# <police> 0648 lettre arabe waw"},
+/* 1EE85 */ { "SYMBOLE MATHÉMATIQUE ARABE WAW BOUCLÉ","	x (lettre arabe waw rond - 06C4)\n"
+	"	# <police> 0648 lettre arabe waw"},
 /* 1EE86 */ { "SYMBOLE MATHÉMATIQUE ARABE ZAÏN BOUCLÉ","	# <police> 0632 lettre arabe zaïn"},
 /* 1EE87 */ { "SYMBOLE MATHÉMATIQUE ARABE HA' BOUCLÉ","	# <police> 062D lettre arabe ha'"},
 /* 1EE88 */ { "SYMBOLE MATHÉMATIQUE ARABE TA' BOUCLÉ","	# <police> 0637 lettre arabe ta'"},
@@ -53413,7 +54425,8 @@ static const struct unicode_nameannot unaFR_01_F1[] = {
 /* 1F1AD */ { "SYMBOLE DE TOPOGRAPHIE DE CIRCUIT INTÉGRÉ","	* signale la protection de la propriété intellectuelle pour les configurations des circuits électroniques (topographies) incorporés dans des produits de circuits intégrés ou des schémas de montage ; en anglais, ces configurations sont appelées « mask work » du fait que les multiples couches gravées dans les circuits intégrés sont créées en utilisant un masque photographique\n"
 	"	x (symbole copyright - 00A9)\n"
 	"	x (lettre majuscule latine m cerclée - 24C2)"},
-/* 1F1AE */ { NULL,NULL},
+/* 1F1AE */ { "SYMBOLE TOMOBIKI","	* deuxième jour\n"
+	"	* le glyphe peut être représenté avec une barre en forme de T ou de Y à l'intérieur du cercle"},
 /* 1F1AF */ { NULL,NULL},
 /* 1F1B0 */ { NULL,NULL},
 /* 1F1B1 */ { NULL,NULL},
@@ -54057,7 +55070,7 @@ static const struct unicode_nameannot unaFR_01_F3[] = {
 /* 1F3B9 */ { "CLAVIER MUSICAL","	x (clavier musical avec câbles - 1F398)"},
 /* 1F3BA */ { "TROMPETTE",NULL},
 /* 1F3BB */ { "VIOLON",NULL},
-/* 1F3BC */ { "PARTITION MUSICALE","	x (symbole musical clé de sol - 1D11E)"},
+/* 1F3BC */ { "PARTITION MUSICALE","	x (symbole musical clef de sol - 1D11E)"},
 /* 1F3BD */ { "MAILLOT DE COURSE AVEC ÉCHARPE","	= relais ekiden (japonais)\n"
 	"	* un maillot de course avec une écharpe isolée renvoie au relais longue distance\n"
 	"	* symbole générique représentant l'athlétisme\n"
@@ -54394,7 +55407,7 @@ static const struct unicode_nameannot unaFR_01_F4[] = {
 /* 1F4D4 */ { "CARNET AVEC COUVERTURE DÉCORATIVE",NULL},
 /* 1F4D5 */ { "LIVRE FERMÉ",NULL},
 /* 1F4D6 */ { "LIVRE OUVERT","	= lire le guide d'utilisation\n"
-	"	* semblable à ISO/CEI 7000-0790 « Lire le guide d'utilisation »\n"
+	"	* semblable à ISO 7000-0790 « Lire le guide d'utilisation »\n"
 	"	x (livre - 1F56E)"},
 /* 1F4D7 */ { "LIVRE VERT",NULL},
 /* 1F4D8 */ { "LIVRE BLEU",NULL},
@@ -55018,7 +56031,7 @@ static const struct unicode_nameannot unaFR_01_F6[] = {
 /* 1F6D6 */ { "HUTTE",NULL},
 /* 1F6D7 */ { "ASCENSEUR",NULL},
 /* 1F6D8 */ { "GLISSEMENT DE TERRAIN","	= avalanche, danger, catastrophe"},
-/* 1F6D9 */ { NULL,NULL},
+/* 1F6D9 */ { "PHARE",NULL},
 /* 1F6DA */ { NULL,NULL},
 /* 1F6DB */ { NULL,NULL},
 /* 1F6DC */ { "SANS FIL",NULL},
@@ -55150,7 +56163,8 @@ static const struct unicode_nameannot unaFR_01_F7[] = {
 /* 1F73D */ { "SYMBOLE ALCHIMIQUE DE L'ORPIMENT","	= trisulfure d'arsenic"},
 /* 1F73E */ { "SYMBOLE ALCHIMIQUE DU MINERAI DE BISMUTH","	= étain de glace\n"
 	"	x (neptune - 2646)"},
-/* 1F73F */ { "SYMBOLE ALCHIMIQUE DU TARTRE","	= tartrate de potassium impur"},
+/* 1F73F */ { "SYMBOLE ALCHIMIQUE DU TARTRE","	= tartrate de potassium impur\n"
+	"	x (symbole alchimique du sel de tartre - 1CED4)"},
 /* 1F740 */ { "SYMBOLE ALCHIMIQUE DU TARTRE-2","	= tartrate de potassium impur"},
 /* 1F741 */ { "SYMBOLE ALCHIMIQUE DE LA CHAUX VIVE","	= calx viva\n"
 	"	= oxyde de calcium"},
@@ -55158,7 +56172,8 @@ static const struct unicode_nameannot unaFR_01_F7[] = {
 /* 1F743 */ { "SYMBOLE ALCHIMIQUE DU BORAX-2",NULL},
 /* 1F744 */ { "SYMBOLE ALCHIMIQUE DU BORAX-3",NULL},
 /* 1F745 */ { "SYMBOLE ALCHIMIQUE DE L'ALUN",NULL},
-/* 1F746 */ { "SYMBOLE ALCHIMIQUE DE L'HUILE","	x (signe tibétain rdel dkar gsoum - 0F1C)"},
+/* 1F746 */ { "SYMBOLE ALCHIMIQUE DE L'HUILE","	x (signe tibétain rdel dkar gsoum - 0F1C)\n"
+	"	x (symbole alchimique de l'huile renversé - 1CED2)"},
 /* 1F747 */ { "SYMBOLE ALCHIMIQUE DE L'ESPRIT",NULL},
 /* 1F748 */ { "SYMBOLE ALCHIMIQUE DE LA TEINTURE",NULL},
 /* 1F749 */ { "SYMBOLE ALCHIMIQUE DE LA GOMME",NULL},
@@ -55204,7 +56219,8 @@ static const struct unicode_nameannot unaFR_01_F7[] = {
 /* 1F76B */ { "SYMBOLE ALCHIMIQUE DU BAIN-MARIE","	= balneum mariae"},
 /* 1F76C */ { "SYMBOLE ALCHIMIQUE DU BAIN DE VAPEUR","	= balneum vaporis"},
 /* 1F76D */ { "SYMBOLE ALCHIMIQUE DE LA CORNUE","	x (alambic - 2697)"},
-/* 1F76E */ { "SYMBOLE ALCHIMIQUE DE L'HEURE","	x (sablier - 231B)\n"
+/* 1F76E */ { "SYMBOLE ALCHIMIQUE DE L'HEURE","	* la forme simple est 29D6\n"
+	"	x (sablier - 231B)\n"
 	"	x (sablier blanc - 29D6)"},
 /* 1F76F */ { "SYMBOLE ALCHIMIQUE DE LA NUIT",NULL},
 /* 1F770 */ { "SYMBOLE ALCHIMIQUE JOUR-NUIT",NULL},
@@ -55323,8 +56339,8 @@ static const struct unicode_nameannot unaFR_01_F7[] = {
 /* 1F7D7 */ { "CARRÉ CERCLÉ",NULL},
 /* 1F7D8 */ { "CARRÉ CERCLÉ NOIR AU BLANC",NULL},
 /* 1F7D9 */ { "ÉTOILE BLANCHE À NEUF BRANCHES","	* utilisée communément par les membres de la communauté religieuse bahaïe"},
-/* 1F7DA */ { NULL,NULL},
-/* 1F7DB */ { NULL,NULL},
+/* 1F7DA */ { "CERCLE NOIR À BARRE VERTICALE BLANCHE","	* sixième jour (shakkō)"},
+/* 1F7DB */ { "PUCE DANS UN DOUBLE CERCLE",NULL},
 /* 1F7DC */ { NULL,NULL},
 /* 1F7DD */ { NULL,NULL},
 /* 1F7DE */ { NULL,NULL},
@@ -55351,21 +56367,21 @@ static const struct unicode_nameannot unaFR_01_F7[] = {
 	"	x (signe plus épais - 2795)\n"
 	"	x (signe geta - 3013)\n"
 	"	x (symbole romain sextant - 10190)"},
-/* 1F7F1 */ { NULL,NULL},
-/* 1F7F2 */ { NULL,NULL},
-/* 1F7F3 */ { NULL,NULL},
-/* 1F7F4 */ { NULL,NULL},
-/* 1F7F5 */ { NULL,NULL},
-/* 1F7F6 */ { NULL,NULL},
-/* 1F7F7 */ { NULL,NULL},
-/* 1F7F8 */ { NULL,NULL},
-/* 1F7F9 */ { NULL,NULL},
-/* 1F7FA */ { NULL,NULL},
-/* 1F7FB */ { NULL,NULL},
-/* 1F7FC */ { NULL,NULL},
-/* 1F7FD */ { NULL,NULL},
-/* 1F7FE */ { NULL,NULL},
-/* 1F7FF */ { NULL,NULL}
+/* 1F7F1 */ { "CERCLE À DOUBLE BARRE VERTICALE ET BARRE HORIZONTALE",NULL},
+/* 1F7F2 */ { "DOUBLE CERCLE À DOUBLE BARRE HORIZONTALE",NULL},
+/* 1F7F3 */ { "DEMI-CERCLE NOIR OBLIQUE INFÉRIEUR DROIT ENCERCLÉ",NULL},
+/* 1F7F4 */ { "DEMI-CERCLE BLANC GAUCHE",NULL},
+/* 1F7F5 */ { "DEMI-CERCLE BLANC DROIT",NULL},
+/* 1F7F6 */ { "CUBE TRANSPARENT",NULL},
+/* 1F7F7 */ { "CUBE BLANC",NULL},
+/* 1F7F8 */ { "DEUX PETITS CARRÉS BLANCS CÔTE À CÔTE",NULL},
+/* 1F7F9 */ { "DEUX PETITS CARRÉS BLANCS SUPERPOSÉS",NULL},
+/* 1F7FA */ { "CARRÉ BLANC À MOITIÉ INFÉRIEURE COUPÉE EN DEUX",NULL},
+/* 1F7FB */ { "CARRÉ BLANC À MOITIÉ SUPÉRIEURE COUPÉE EN DEUX",NULL},
+/* 1F7FC */ { "CARRÉ BLANC À LIGNES MÉDIANES HORIZONTALE ET VERTICALE",NULL},
+/* 1F7FD */ { "TRIANGLE RECTANGLE APLATI INFÉRIEUR GAUCHE",NULL},
+/* 1F7FE */ { "TRIANGLE RECTANGLE APLATI INFÉRIEUR DROIT",NULL},
+/* 1F7FF */ { "LOSANGE",NULL}
 };
 
 UN_DLL_LOCAL
@@ -55784,7 +56800,7 @@ static const struct unicode_nameannot unaFR_01_F9[] = {
 /* 1F988 */ { "REQUIN",NULL},
 /* 1F989 */ { "HIBOU",NULL},
 /* 1F98A */ { "FACE DE RENARD",NULL},
-/* 1F98B */ { "PAPILLON",NULL},
+/* 1F98B */ { "PAPILLON","	x (papillon monarque - 1FACC)"},
 /* 1F98C */ { "CERF",NULL},
 /* 1F98D */ { "GORILLE",NULL},
 /* 1F98E */ { "LÉZARD",NULL},
@@ -56084,9 +57100,9 @@ static const struct unicode_nameannot unaFR_01_FA[] = {
 /* 1FA88 */ { "FLÛTE",NULL},
 /* 1FA89 */ { "HARPE",NULL},
 /* 1FA8A */ { "TROMBONE À COULISSE",NULL},
-/* 1FA8B */ { NULL,NULL},
-/* 1FA8C */ { NULL,NULL},
-/* 1FA8D */ { NULL,NULL},
+/* 1FA8B */ { "MÉTÉORE",NULL},
+/* 1FA8C */ { "GOMME À EFFACER","	= efface (Canada)"},
+/* 1FA8D */ { "ÉPUISETTE",NULL},
 /* 1FA8E */ { "COFFRE AU TRÉSOR",NULL},
 /* 1FA8F */ { "PELLE",NULL},
 /* 1FA90 */ { "PLANÈTE À ANNEAUX",NULL},
@@ -56150,7 +57166,7 @@ static const struct unicode_nameannot unaFR_01_FA[] = {
 /* 1FAC9 */ { NULL,NULL},
 /* 1FACA */ { NULL,NULL},
 /* 1FACB */ { NULL,NULL},
-/* 1FACC */ { NULL,NULL},
+/* 1FACC */ { "PAPILLON MONARQUE","	x (papillon - 1F98B)"},
 /* 1FACD */ { "ORQUE",NULL},
 /* 1FACE */ { "ORIGNAL","	= élan\n"
 	"	* l'animal est appelé « élan » en Europe et « orignal » en Amérique du Nord"},
@@ -56168,7 +57184,7 @@ static const struct unicode_nameannot unaFR_01_FA[] = {
 /* 1FADA */ { "RACINE DE GINGEMBRE",NULL},
 /* 1FADB */ { "POIS MANGE-TOUT","	= pois gourmand, pois sans parchemin"},
 /* 1FADC */ { "LÉGUME-RACINE",NULL},
-/* 1FADD */ { NULL,NULL},
+/* 1FADD */ { "CORNICHON",NULL},
 /* 1FADE */ { NULL,NULL},
 /* 1FADF */ { "ÉCLABOUSSURE",NULL},
 /* 1FAE0 */ { "VISAGE FONDANT",NULL},
@@ -56182,7 +57198,7 @@ static const struct unicode_nameannot unaFR_01_FA[] = {
 /* 1FAE8 */ { "VISAGE TREMBLANT",NULL},
 /* 1FAE9 */ { "VISAGE AVEC DES POCHES SOUS LES YEUX",NULL},
 /* 1FAEA */ { "VISAGE DÉFORMÉ",NULL},
-/* 1FAEB */ { NULL,NULL},
+/* 1FAEB */ { "VISAGE FISSURÉ",NULL},
 /* 1FAEC */ { NULL,NULL},
 /* 1FAED */ { NULL,NULL},
 /* 1FAEE */ { NULL,NULL},
@@ -56196,8 +57212,8 @@ static const struct unicode_nameannot unaFR_01_FA[] = {
 /* 1FAF6 */ { "MAINS FORMANT UN CŒUR","	= cœur avec les mains, mains en cœur"},
 /* 1FAF7 */ { "MAIN POUSSANT VERS LA GAUCHE",NULL},
 /* 1FAF8 */ { "MAIN POUSSANT VERS LA DROITE",NULL},
-/* 1FAF9 */ { NULL,NULL},
-/* 1FAFA */ { NULL,NULL},
+/* 1FAF9 */ { "POUCE VERS LA GAUCHE",NULL},
+/* 1FAFA */ { "POUCE VERS LA DROITE",NULL},
 /* 1FAFB */ { NULL,NULL},
 /* 1FAFC */ { NULL,NULL},
 /* 1FAFD */ { NULL,NULL},
@@ -56294,17 +57310,17 @@ static const struct unicode_nameannot unaFR_01_FB[] = {
 /* 1FB54 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU CENTRE INFÉRIEUR",NULL},
 /* 1FB55 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU COIN INFÉRIEUR DROIT",NULL},
 /* 1FB56 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU COIN GAUCHE SUPÉRIEUR AU CENTRE INFÉRIEUR",NULL},
-/* 1FB57 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU CENTRE SUPÉRIEUR",NULL},
-/* 1FB58 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU COIN SUPÉRIEUR DROIT",NULL},
-/* 1FB59 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU CENTRE SUPÉRIEUR",NULL},
-/* 1FB5A */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU COIN SUPÉRIEUR DROIT",NULL},
-/* 1FB5B */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU GAUCHE INFÉRIEURE AU CENTRE SUPÉRIEUR",NULL},
-/* 1FB5C */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU MILIEU SUPÉRIEUR DROIT",NULL},
-/* 1FB5D */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU CENTRE INFÉRIEUR AU MILIEU INFÉRIEUR DROIT",NULL},
-/* 1FB5E */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU COIN INFÉRIEUR GAUCHE AU MILIEU INFÉRIEUR DROIT",NULL},
-/* 1FB5F */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU CENTRE INFÉRIEUR AU MILIEU SUPÉRIEUR DROIT",NULL},
-/* 1FB60 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU COIN INFÉRIEUR GAUCHE AU MILIEU SUPÉRIEUR DROIT",NULL},
-/* 1FB61 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU CENTRE INFÉRIEUR AU COIN SUPÉRIEUR DROIT",NULL},
+/* 1FB57 */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU CENTRE SUPÉRIEUR",NULL},
+/* 1FB58 */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU MILIEU SUPÉRIEUR GAUCHE AU COIN SUPÉRIEUR DROIT",NULL},
+/* 1FB59 */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU CENTRE SUPÉRIEUR",NULL},
+/* 1FB5A */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU COIN SUPÉRIEUR DROIT",NULL},
+/* 1FB5B */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU COIN GAUCHE INFÉRIEUR AU CENTRE SUPÉRIEUR",NULL},
+/* 1FB5C */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU MILIEU INFÉRIEUR GAUCHE AU MILIEU SUPÉRIEUR DROIT",NULL},
+/* 1FB5D */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU CENTRE INFÉRIEUR AU MILIEU INFÉRIEUR DROIT",NULL},
+/* 1FB5E */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU COIN INFÉRIEUR GAUCHE AU MILIEU INFÉRIEUR DROIT",NULL},
+/* 1FB5F */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU CENTRE INFÉRIEUR AU MILIEU SUPÉRIEUR DROIT",NULL},
+/* 1FB60 */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU COIN INFÉRIEUR GAUCHE AU MILIEU SUPÉRIEUR DROIT",NULL},
+/* 1FB61 */ { "PAVÉ SUPÉRIEUR GAUCHE À DIAGONALE DU CENTRE INFÉRIEUR AU COIN SUPÉRIEUR DROIT",NULL},
 /* 1FB62 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU CENTRE SUPÉRIEUR AU MILIEU SUPÉRIEUR DROIT",NULL},
 /* 1FB63 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU COIN GAUCHE SUPÉRIEUR AU MILIEU SUPÉRIEUR DROIT",NULL},
 /* 1FB64 */ { "PAVÉ SUPÉRIEUR DROIT À DIAGONALE DU CENTRE SUPÉRIEUR AU MILIEU INFÉRIEUR DROIT",NULL},
@@ -56524,7 +57540,8 @@ static const struct unicode_nameannot unaFR_02_F8[] = {
 /* 2F81A */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81A","	: 51AC"},
 /* 2F81B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81B","	: 51B5"},
 /* 2F81C */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81C","	: 291DF"},
-/* 2F81D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81D","	: 51F5"},
+/* 2F81D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81D","	x 20674\n"
+	"	: 51F5"},
 /* 2F81E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81E","	: 5203"},
 /* 2F81F */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F81F","	: 34DF"},
 /* 2F820 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F820","	: 523B"},
@@ -56541,7 +57558,8 @@ static const struct unicode_nameannot unaFR_02_F8[] = {
 /* 2F82B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82B","	: 5317"},
 /* 2F82C */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82C","	x 20984\n"
 	"	: 5349"},
-/* 2F82D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82D","	: 5351"},
+/* 2F82D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82D","	x 2D161\n"
+	"	: 5351"},
 /* 2F82E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82E","	: 535A"},
 /* 2F82F */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F82F","	: 5373"},
 /* 2F830 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F830","	: 537D"},
@@ -56592,7 +57610,8 @@ static const struct unicode_nameannot unaFR_02_F8[] = {
 /* 2F85B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85B","	x 21533\n"
 	"	: 58F7"},
 /* 2F85C */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85C","	: 5906"},
-/* 2F85D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85D","	: 591A"},
+/* 2F85D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85D","	x 21587\n"
+	"	: 591A"},
 /* 2F85E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85E","	: 5922"},
 /* 2F85F */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F85F","	: 5962"},
 /* 2F860 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F860","	x 216A7\n"
@@ -56812,7 +57831,8 @@ static const struct unicode_nameannot unaFR_02_F9[] = {
 /* 2F928 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F928","	: 737A"},
 /* 2F929 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F929","	: 738B"},
 /* 2F92A */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92A","	: 3EAC"},
-/* 2F92B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92B","	: 73A5"},
+/* 2F92B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92B","	x 248FD\n"
+	"	: 73A5"},
 /* 2F92C */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92C","	: 3EB8"},
 /* 2F92D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92D","	: 3EB8"},
 /* 2F92E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F92E","	: 7447"},
@@ -56897,7 +57917,8 @@ static const struct unicode_nameannot unaFR_02_F9[] = {
 /* 2F97B */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97B","	: 264DA"},
 /* 2F97C */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97C","	: 26523"},
 /* 2F97D */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97D","	: 8060"},
-/* 2F97E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97E","	: 265A8"},
+/* 2F97E */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97E","	x 2659D\n"
+	"	: 265A8"},
 /* 2F97F */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F97F","	: 8070"},
 /* 2F980 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F980","	: 2335F"},
 /* 2F981 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F981","	: 43D5"},
@@ -56935,7 +57956,8 @@ static const struct unicode_nameannot unaFR_02_F9[] = {
 /* 2F9A1 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A1","	: 83CA"},
 /* 2F9A2 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A2","	: 83CC"},
 /* 2F9A3 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A3","	: 83DC"},
-/* 2F9A4 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A4","	: 26C36"},
+/* 2F9A4 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A4","	x 26D06\n"
+	"	: 26C36"},
 /* 2F9A5 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A5","	: 26D6B"},
 /* 2F9A6 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A6","	: 26CD5"},
 /* 2F9A7 */ { "IDÉOGRAMME DE COMPATIBILITÉ CJC-2F9A7","	: 452B"},
@@ -58115,7 +59137,7 @@ static const struct unicode_nameannot * const unaFR_01[] = {
 	unaFR_01_23,
 	unaFR_01_24,
 	unaFR_01_25,
-	nullarrayFR,
+	unaFR_01_26,
 	nullarrayFR,
 	nullarrayFR,
 	nullarrayFR,
@@ -58222,7 +59244,7 @@ static const struct unicode_nameannot * const unaFR_01[] = {
 	nullarrayFR,
 	nullarrayFR,
 	nullarrayFR,
-	nullarrayFR,
+	unaFR_01_91,
 	nullarrayFR,
 	nullarrayFR,
 	nullarrayFR,
@@ -58296,7 +59318,7 @@ static const struct unicode_nameannot * const unaFR_01[] = {
 	unaFR_01_D8,
 	unaFR_01_D9,
 	unaFR_01_DA,
-	nullarrayFR,
+	unaFR_01_DB,
 	nullarrayFR,
 	nullarrayFR,
 	nullarrayFR,

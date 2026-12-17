@@ -41,21 +41,20 @@ static const char *lgb[2] = { "UNICODE_EN_BLOCK_MAX", "UNICODE_FR_BLOCK_MAX" };
 static const char *lgv[2] = { NL_VERSION, NFR_VERSION };
 
 static int printcopyright2credits(FILE *out) {
-    fprintf( out, "; Date : 2025-10-04, 11:41:38 UTC\n;\n");
-    fprintf( out, "; Standard Unicode 17.0.0\n");
+    fprintf( out, "; Date : 2026-11-08, 10:42:31 UTC\n;\n");
+    fprintf( out, "; Standard Unicode 18.0.0\n");
     fprintf( out, "; Liste des noms des caractères (version en langue française)\n;\n");
-    fprintf( out, "; Le Consortium Unicode entretient une collaboration étroite\n");
-    fprintf( out, ";\tet une liaison officielle avec le groupe de travail qui élabore\n");
-    fprintf( out, ";\tla norme internationale ISO/CEI 10646. La version 17.0 du standard Unicode\n");
-    fprintf( out, ";\tintègre 4.803 nouveaux caractères (dont 4.316 idéogrammes CJC),\n");
-    fprintf( out, ";\tportant le total à 159.801 caractères.\n;\n");
+    fprintf( out, "; Le Consortium Unicode entretient une collaboration étroite et une liaison\n");
+    fprintf( out, ";\tofficielle avec le groupe de travail qui élabore la norme internationale\n");
+    fprintf( out, ";\tISO/CEI 10646. La version 18.0 du standard Unicode intègre 13.007 nouveaux\n");
+    fprintf( out, ";\tcaractères, portant le total à 172.808 caractères.\n;\n");
     fprintf( out, "; Le présent fichier peut être utilisé librement. Toutefois, aucune\n");
     fprintf( out, ";\tmodification n’y est autorisée ; toutes les copies doivent être\n");
     fprintf( out, ";\trigoureusement identiques au fichier original.\n;\n");
-    fprintf( out, "; Le Consortium Unicode n’est pas responsable des erreurs ou omissions\n");
-    fprintf( out, ";\tdans ce fichier.\n;\n");
+    fprintf( out, "; Le Consortium Unicode n’est pas responsable des erreurs ou omissions dans\n");
+    fprintf( out, ";\tce fichier.\n;\n");
     fprintf( out, "; Version originale (en anglais) de la liste des noms des caractères :\n");
-    fprintf( out, ";\thttps://www.unicode.org/Public/17.0.0/ucd/NamesList.txt\n;\n");
+    fprintf( out, ";\thttps://www.unicode.org/Public/18.0.0/ucd/NamesList.txt\n;\n");
     fprintf( out, "; Contributions à la version en langue française :\n;\n");
     fprintf( out, ";\tJacques André, France\n");
     fprintf( out, ";\tPatrick Andries, Canada (Québec)\n");
@@ -64,7 +63,7 @@ static int printcopyright2credits(FILE *out) {
     fprintf( out, ";\tAlain LaBonté, Canada (Québec)\n");
     fprintf( out, ";\tMarc Lodewijck, Belgique\n");
     fprintf( out, ";\tMichel Suignard, États-Unis d’Amérique\n");
-    fprintf( out, ";\tFrançois Yergeau, Canada (Québec)\n");
+    fprintf( out, ";\tFrançois Yergeau, Canada (Québec)\n;\n");
     return( 1 );
 }
 
@@ -176,7 +175,7 @@ static int ReadNamesList(void) {
     static char *nameslistfiles[] = { "NamesList.txt", "ListeDesNoms.txt", NULL };
     static char *nameslistlocs[] = {
 	"https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt",
-	"https://hapax.qc.ca/ListeNoms-17.0.0.txt (charset=UTF-8)"
+	"https://hapax.qc.ca/ListeNoms-18.0.0.txt (charset=UTF-8)"
     };
 
     buffer[sizeof(buffer)-1]=0;

@@ -76,7 +76,7 @@ NamesList.txt:
 	$(WGET) "https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt" -O NamesList.txt
 
 ListeDesNoms.txt:
-	$(WGET) "https://hapax.qc.ca/ListeNoms-17.0.0.txt" -O ListeDesNoms.txt
+	$(WGET) "https://hapax.qc.ca/ListeNoms-18.0.0.txt" -O ListeDesNoms.txt
 
 
 strip:
